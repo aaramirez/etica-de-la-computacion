@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Caso integrador · Ética y sociedad de la computación · Ética y sociedad de la computación</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Marcos éticos aplicados, ética profesional, propiedad intelectual y licencias de software, privacidad y vigilancia, poder de las plataformas, trabajo y automatización, accesibilidad, divulgación de vulnerabilidades y sostenibilidad, con casos reales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="caso-integrador">
+<header class="topbar"><a class="brand" href="index.html"><b>Ética</b> y sociedad de la computación</a><span class="eyebrow">Curso visual e interactivo · Computación</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 12 DE 12</span><h1>Caso integrador: el informe ético de la app de reparto</h1><p class="lede">Un martes, Mauricio Quiroga presenta una idea al equipo: que la app de Reparto Ejemplo registre la ubicación de los 8.000 repartidores y de los clientes cada 5 segundos, también fuera de turno y con la app cerrada, la guarde dos años y la use para predecir pedidos y vender publicidad por zona. Es técnicamente fácil, tiene un caso de negocio y mañana alguien tiene que decir sí, no o «depende». Este capítulo no trae un caso nuevo: junta los once anteriores en un informe ético de una página y medio, y te deja armarlo paso a paso.</p></header>
+<p class="aviso-curado" role="note">El material de Computación está en proceso de curado: puede tener errores.</p>
+<section><h2>La decisión: lanzar el rastreo continuo de repartidores y clientes</h2><div class="prose"><p>Hasta aquí el curso fue de piezas: un caso, un marco, una ley, un laboratorio. Una decisión de verdad llega entera y sin etiquetas. Nadie dice «este es un problema del capítulo 6»: dice «¿podemos lanzar esto el mes que viene?». Lo que sigue es el ejercicio final: aplicar todo, con método, a la decisión que enfrenta Reparto Ejemplo.</p></div><div class="analogia"><b>Imagínalo así</b><p>Un informe ético se parece a la lista de comprobación de un piloto antes de despegar. El piloto experto no la necesita para saber volar: la usa porque, bajo presión y con prisa, hasta los expertos se saltan un paso. El informe es esa lista para decisiones donde lo que se salta no es una válvula sino una persona.</p></div><div class="prose"><p><b>Los hechos.</b> Hoy, la app de repartidores envía la ubicación cada 5 s mientras el repartidor está conectado, y la app de clientes la envía solo al hacer un pedido. La propuesta, que aquí llamamos <b>«rastreo continuo»</b>, cambia cuatro cosas: la ubicación de los repartidores se enviaría también fuera de turno; la de los clientes, también con la app cerrada; todo se guardaría 2 años; y se usaría para predecir pedidos y vender publicidad por zona. Quien la defiende, Mauricio, tiene argumentos reales: los tiempos de entrega serían más exactos, la empresa podría tener repartidores listos donde se espera demanda, y la publicidad por zona es un ingreso nuevo para una empresa con 420 empleados y una competidora, Rápido Ejemplo, que crece. No es un villano: empuja el crecimiento, que es su trabajo.</p><p>Este es un caso fabricado, pero la estructura es muy real. Una empresa con millones de usuarios tiene siempre un incentivo para recoger más datos, porque cada dato adicional puede valer algo en el futuro. Y siempre hay una razón buena para recogerlo. Lo que el <a href="01-por-que-etica.html">capítulo 1</a> llamó «el software encarna decisiones» se ve aquí al revés: si nadie se detiene a decidir, la decisión se toma sola, por defecto, y el defecto es «recogerlo todo».</p><p>El método es el del <a href="02-marcos-eticos.html">capítulo 2</a>: <b>hechos → partes afectadas → opciones → marcos → decisión → documentar</b>. El producto es un <b>informe ético</b> (<i>ethical impact report</i>): un documento corto que cualquiera en la empresa pueda leer y que deje por escrito quién gana, quién pierde, qué se consideró y por qué se eligió. Se parece a las evaluaciones de impacto de otras áreas: la de datos personales, que pide la ley en varios países, o la de sistemas de <b>inteligencia artificial</b> (IA), que ve <a href="https://aaramirez.github.io/ia-responsable/08-evaluacion-de-impacto.html" target="_blank" rel="noopener">IA responsable</a>. Aquí el alcance es más amplio, porque el rastreo toca a la vez la privacidad, el trabajo, la accesibilidad, la seguridad y el planeta.</p></div><figure class="fig fig-flujo" id="12-diagrama-1"><div class="lienzo"><svg viewBox="0 0 900 440" style="min-width:760px" role="img" aria-label="El informe ético de la app de reparto en seis pasos, con lo que produce cada uno. Uno, hechos: qué se propone, con qué datos y qué se sabe. Dos, partes afectadas: seis grupos con sus intereses. Tres, opciones: la propuesta completa, el rastreo solo con pedido activo y no lanzar nada. Cuatro, marcos: consecuencias, deberes, virtud, contrato y cuidado. Cinco, decisión: una opción con condiciones. Seis, documentar: quién gana, quién pierde, qué se consideró y por qué se eligió." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e12a-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e12a-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e12a-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">EL INFORME ÉTICO EN SEIS PASOS (EL MÉTODO DEL CAPÍTULO 2)</text>
+<rect x="20" y="50" width="134" height="200" rx="8" class="c-fis" style="fill-opacity:.6"/>
+<circle cx="40" cy="74" r="12" class="caja"/>
+<text x="40" y="78.5" class="t t-s t-b" text-anchor="middle">1</text>
+<text x="58" y="79" class="t t-b" text-anchor="start">Hechos</text>
+<text x="30" y="110" class="t t-s" text-anchor="start">Qué se propone, con</text>
+<text x="30" y="125" class="t t-s" text-anchor="start">qué datos y qué se</text>
+<text x="30" y="140" class="t t-s" text-anchor="start">sabe: ubicación cada 5</text>
+<text x="30" y="155" class="t t-s" text-anchor="start">s, 2 años, publicidad.</text>
+<rect x="20" y="280" width="134" height="62" rx="8" class="caja"/>
+<text x="30" y="298" class="t t-xs t-b t-m" text-anchor="start">Produce</text>
+<text x="30" y="316" class="t t-s" text-anchor="start">Una página de hechos</text>
+<path d="M155 150L163 150" class="ln" style="stroke-width:1.6" marker-end="url(#e12a-m)"/>
+<rect x="164" y="50" width="134" height="200" rx="8" class="c-enl" style="fill-opacity:.6"/>
+<circle cx="184" cy="74" r="12" class="caja"/>
+<text x="184" y="78.5" class="t t-s t-b" text-anchor="middle">2</text>
+<text x="202" y="79" class="t t-s t-b" text-anchor="start">Partes afectadas</text>
+<text x="174" y="110" class="t t-s" text-anchor="start">Repartidores,</text>
+<text x="174" y="125" class="t t-s" text-anchor="start">clientes,</text>
+<text x="174" y="140" class="t t-s" text-anchor="start">restaurantes, empresa,</text>
+<text x="174" y="155" class="t t-s" text-anchor="start">terceros y el equipo.</text>
+<rect x="164" y="280" width="134" height="62" rx="8" class="caja"/>
+<text x="174" y="298" class="t t-xs t-b t-m" text-anchor="start">Produce</text>
+<text x="174" y="316" class="t t-s" text-anchor="start">Seis grupos con su</text>
+<text x="174" y="331" class="t t-s" text-anchor="start">interés</text>
+<path d="M299 150L307 150" class="ln" style="stroke-width:1.6" marker-end="url(#e12a-m)"/>
+<rect x="308" y="50" width="134" height="200" rx="8" class="c-red" style="fill-opacity:.6"/>
+<circle cx="328" cy="74" r="12" class="caja"/>
+<text x="328" y="78.5" class="t t-s t-b" text-anchor="middle">3</text>
+<text x="346" y="79" class="t t-b" text-anchor="start">Opciones</text>
+<text x="318" y="110" class="t t-s" text-anchor="start">Las tres: propuesta</text>
+<text x="318" y="125" class="t t-s" text-anchor="start">completa, rastreo con</text>
+<text x="318" y="140" class="t t-s" text-anchor="start">pedido activo, no</text>
+<text x="318" y="155" class="t t-s" text-anchor="start">lanzar.</text>
+<rect x="308" y="280" width="134" height="62" rx="8" class="caja"/>
+<text x="318" y="298" class="t t-xs t-b t-m" text-anchor="start">Produce</text>
+<text x="318" y="316" class="t t-s" text-anchor="start">Tres caminos</text>
+<text x="318" y="331" class="t t-s" text-anchor="start">comparables</text>
+<path d="M443 150L451 150" class="ln" style="stroke-width:1.6" marker-end="url(#e12a-m)"/>
+<rect x="452" y="50" width="134" height="200" rx="8" class="c-tra" style="fill-opacity:.6"/>
+<circle cx="472" cy="74" r="12" class="caja"/>
+<text x="472" y="78.5" class="t t-s t-b" text-anchor="middle">4</text>
+<text x="490" y="79" class="t t-b" text-anchor="start">Marcos</text>
+<text x="462" y="110" class="t t-s" text-anchor="start">Consecuencias,</text>
+<text x="462" y="125" class="t t-s" text-anchor="start">deberes, virtud,</text>
+<text x="462" y="140" class="t t-s" text-anchor="start">contrato y cuidado</text>
+<text x="462" y="155" class="t t-s" text-anchor="start">sobre cada opción.</text>
+<rect x="452" y="280" width="134" height="62" rx="8" class="caja"/>
+<text x="462" y="298" class="t t-xs t-b t-m" text-anchor="start">Produce</text>
+<text x="462" y="316" class="t t-s" text-anchor="start">Una matriz de 3 por 5</text>
+<path d="M587 150L595 150" class="ln" style="stroke-width:1.6" marker-end="url(#e12a-m)"/>
+<rect x="596" y="50" width="134" height="200" rx="8" class="c-apl" style="fill-opacity:.6"/>
+<circle cx="616" cy="74" r="12" class="caja"/>
+<text x="616" y="78.5" class="t t-s t-b" text-anchor="middle">5</text>
+<text x="634" y="79" class="t t-b" text-anchor="start">Decisión</text>
+<text x="606" y="110" class="t t-s" text-anchor="start">Una opción, con las</text>
+<text x="606" y="125" class="t t-s" text-anchor="start">condiciones que la</text>
+<text x="606" y="140" class="t t-s" text-anchor="start">hacen aceptable.</text>
+<rect x="596" y="280" width="134" height="62" rx="8" class="caja"/>
+<text x="606" y="298" class="t t-xs t-b t-m" text-anchor="start">Produce</text>
+<text x="606" y="316" class="t t-s" text-anchor="start">Recomendación y</text>
+<text x="606" y="331" class="t t-s" text-anchor="start">condiciones</text>
+<path d="M731 150L739 150" class="ln" style="stroke-width:1.6" marker-end="url(#e12a-m)"/>
+<rect x="740" y="50" width="134" height="200" rx="8" class="c-enl" style="fill-opacity:.6"/>
+<circle cx="760" cy="74" r="12" class="caja"/>
+<text x="760" y="78.5" class="t t-s t-b" text-anchor="middle">6</text>
+<text x="778" y="79" class="t t-b" text-anchor="start">Documentar</text>
+<text x="750" y="110" class="t t-s" text-anchor="start">Quién gana, quién</text>
+<text x="750" y="125" class="t t-s" text-anchor="start">pierde, qué se</text>
+<text x="750" y="140" class="t t-s" text-anchor="start">consideró y por qué.</text>
+<rect x="740" y="280" width="134" height="62" rx="8" class="caja"/>
+<text x="750" y="298" class="t t-xs t-b t-m" text-anchor="start">Produce</text>
+<text x="750" y="316" class="t t-s" text-anchor="start">El informe, con fecha</text>
+<text x="750" y="331" class="t t-s" text-anchor="start">de revisión</text>
+<path d="M830 350C830 392 700 392 450 392C200 392 100 392 90 350" class="ln" style="fill:none;stroke-width:1.8;stroke:var(--warm);stroke-dasharray:5 4" marker-end="url(#e12a-w)"/>
+<text x="450" y="412" class="t t-s t-b k-warm" text-anchor="middle">a los seis meses, se revisa: el informe es un documento vivo</text>
+</svg></div><figcaption><b>El informe ético, en seis pasos.</b> Hechos (qué se propone y qué se sabe), partes afectadas (seis grupos con su interés), opciones (las tres), marcos (consecuencias, deberes, virtud, contrato y cuidado), decisión (una opción con condiciones) y documentar. Debajo de cada paso, lo que produce. Una flecha punteada devuelve del final al principio: a los seis meses el informe se revisa.</figcaption></figure></section>
+<section><h2>Partes afectadas y sus intereses</h2><div class="prose"><p>El error más frecuente en un análisis ético es contar solo las partes que están en la reunión. En la reunión están Mauricio, el equipo de tecnología y, quizá, la abogada de la empresa. No están los repartidores ni los clientes. Por eso el segundo paso es una lista deliberada, hecha con la pregunta «¿quién más resulta afectado?» hasta que no salgan más nombres. Los marcos del curso empujan en esa dirección: el <b>cuidado</b> (<i>care ethics</i>) pide mirar a quienes dependen de ti, y el <b>contrato</b> de Rawls (<i>the veil of ignorance</i>, el velo de la ignorancia) pide decidir sin saber en qué lugar te tocará.</p></div><figure class="fig fig-esquema" id="12-diagrama-2"><div class="lienzo"><svg viewBox="0 0 900 500" style="min-width:760px" role="img" aria-label="Red de partes afectadas por el rastreo continuo. En el centro, la propuesta. Alrededor, seis grupos: los 8.000 repartidores, que arriesgan privacidad y control sobre su tiempo libre; los 900.000 clientes activos al mes, que arriesgan que se sepa dónde viven, trabajan y duermen; los 6.500 restaurantes, que apenas se ven afectados y quizá se beneficien de mejores tiempos; la empresa, de 420 empleados, que gana predicción y publicidad pero arriesga reputación, multas y una brecha; los terceros con acceso, como anunciantes, autoridades y atacantes; y el equipo de desarrollo, que construye y custodia los datos." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e12b-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e12b-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e12b-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">A QUIÉN AFECTA EL RASTREO CONTINUO</text>
+<rect x="20" y="50" width="250" height="120" rx="8" class="c-enl" style="fill-opacity:.6"/>
+<text x="32" y="76" class="t t-b" text-anchor="start">Repartidores (8.000)</text>
+<text x="32" y="98" class="t t-s" text-anchor="start">Ganan: ruta y seguridad en carretera.</text>
+<text x="32" y="113" class="t t-s" text-anchor="start">Arriesgan: que se sepa dónde viven y</text>
+<text x="32" y="128" class="t t-s" text-anchor="start">descansan, y control sobre su tiempo</text>
+<text x="32" y="143" class="t t-s" text-anchor="start">libre.</text>
+<rect x="630" y="50" width="250" height="120" rx="8" class="c-fis" style="fill-opacity:.6"/>
+<text x="642" y="76" class="t t-b" text-anchor="start">Clientes (900.000 al mes)</text>
+<text x="642" y="98" class="t t-s" text-anchor="start">Ganan: tiempos de entrega más exactos.</text>
+<text x="642" y="113" class="t t-s" text-anchor="start">Arriesgan: que se infiera dónde viven,</text>
+<text x="642" y="128" class="t t-s" text-anchor="start">trabajan y duermen, con la app cerrada.</text>
+<rect x="20" y="190" width="250" height="120" rx="8" class="c-red" style="fill-opacity:.6"/>
+<text x="32" y="216" class="t t-b" text-anchor="start">Restaurantes (6.500)</text>
+<text x="32" y="238" class="t t-s" text-anchor="start">Casi no se afectan. Quizá ganen por</text>
+<text x="32" y="253" class="t t-s" text-anchor="start">mejores tiempos de recogida; no deciden</text>
+<text x="32" y="268" class="t t-s" text-anchor="start">nada.</text>
+<rect x="630" y="190" width="250" height="120" rx="8" class="c-tra" style="fill-opacity:.6"/>
+<text x="642" y="216" class="t t-b" text-anchor="start">Empresa (420 empleados)</text>
+<text x="642" y="238" class="t t-s" text-anchor="start">Gana: predicción de pedidos e ingresos</text>
+<text x="642" y="253" class="t t-s" text-anchor="start">por publicidad. Arriesga: reputación,</text>
+<text x="642" y="268" class="t t-s" text-anchor="start">multas y una brecha de datos.</text>
+<rect x="20" y="330" width="250" height="120" rx="8" class="c-apl" style="fill-opacity:.6"/>
+<text x="32" y="356" class="t t-b" text-anchor="start">Terceros con acceso</text>
+<text x="32" y="378" class="t t-s" text-anchor="start">Anunciantes, autoridades y quien robe los</text>
+<text x="32" y="393" class="t t-s" text-anchor="start">datos. Un historial de 2 años es un</text>
+<text x="32" y="408" class="t t-s" text-anchor="start">blanco valioso.</text>
+<rect x="630" y="330" width="250" height="120" rx="8" class="c-red" style="fill-opacity:.6"/>
+<text x="642" y="356" class="t t-b" text-anchor="start">El equipo de desarrollo (tú)</text>
+<text x="642" y="378" class="t t-s" text-anchor="start">Construye y custodia. Responde si algo</text>
+<text x="642" y="393" class="t t-s" text-anchor="start">sale mal y puede decir que no (capítulo</text>
+<text x="642" y="408" class="t t-s" text-anchor="start">3).</text>
+<rect x="335" y="200" width="230" height="100" rx="8" class="caja"/>
+<text x="450" y="232" class="t t-b" text-anchor="middle">Rastreo continuo</text>
+<text x="450" y="252" class="t t-s" text-anchor="middle">ubicación cada 5 s,</text>
+<text x="450" y="268" class="t t-s" text-anchor="middle">también fuera de turno y con</text>
+<text x="450" y="284" class="t t-s" text-anchor="middle">la app cerrada, 2 años</text>
+<path d="M270 110L335 230" class="ln" style="stroke-width:1.6" marker-end="url(#e12b-m)"/>
+<path d="M630 110L565 230" class="ln" style="stroke-width:1.6" marker-end="url(#e12b-m)"/>
+<path d="M270 250L335 250" class="ln" style="stroke-width:1.6" marker-end="url(#e12b-m)"/>
+<path d="M630 250L565 250" class="ln" style="stroke-width:1.6" marker-end="url(#e12b-m)"/>
+<path d="M270 390L335 280" class="ln" style="stroke-width:1.6" marker-end="url(#e12b-m)"/>
+<path d="M630 390L565 280" class="ln" style="stroke-width:1.6" marker-end="url(#e12b-m)"/>
+<text x="20" y="480" class="t t-s t-m" text-anchor="start">La lista es abierta: si falta una parte (las familias de los repartidores, el barrio), el informe está incompleto.</text>
+</svg></div><figcaption><b>A quién afecta el rastreo continuo.</b> En el centro, la propuesta. Alrededor, seis grupos con lo que ganan y lo que arriesgan: repartidores (8.000), clientes (900.000 activos al mes), restaurantes (6.500), empresa (420 empleados), terceros con acceso (anunciantes, autoridades, atacantes) y el equipo de desarrollo, que eres tú.</figcaption></figure><div class="prose"><p>Tres personas del curso ayudan a ponerles cara.</p><ul><li><b>Wilson Arteaga</b>, repartidor, trabaja unas 45 horas a la semana y vive en San Rafael. Con la ubicación solo en turno, la empresa sabe dónde está cuando trabaja. Con el rastreo continuo, sabría dónde duerme, a qué hora sale a descansar, si visita una clínica o si se reúne con otros repartidores. Nada de eso lo ha pedido la empresa, pero todo se podría inferir. Es el problema de los metadatos del <a href="06-privacidad-y-vigilancia.html">capítulo 6</a>, aplicado a una persona cuyo trabajo ya está medido por un algoritmo, como ve el <a href="08-trabajo-y-automatizacion.html">capítulo 8</a>.</li><li><b>Pilar Ugarte</b>, clienta, vive en Los Cedros y trabaja en una oficina de Centro. Con una posición cada 5 s con la app cerrada, el servidor vería sin esfuerzo que cada noche está en Los Cedros y cada mañana de lunes a jueves, en Centro. Un historial de dos años le permitiría a la empresa, a un anunciante o a quien robe la base de datos, reconstruir su vida.</li><li><b>El lector</b> (tú), una desarrolladora o un desarrollador del equipo, que construye la función y custodia los datos. Tu papel es doble: eres una parte afectada (si algo sale mal, respondes, ver el <a href="03-etica-profesional.html">capítulo 3</a>) y eres quien puede hacer visibles a las demás.</li></ul><p>Los restaurantes son una parte útil de la lista porque muestran que no todos están en el mismo lugar: casi no se ven afectados. Un buen informe lo dice en vez de omitirlos.</p></div></section>
+<section><h2>Privacidad, trabajo, accesibilidad, seguridad y sostenibilidad, uno por uno</h2><div class="prose"><p>Con los hechos y las partes sobre la mesa, se pasan las cinco dimensiones del curso, una por una. Es un recorrido de repaso: cada una ya tiene su capítulo y aquí solo se pregunta qué dice sobre este caso.</p><p><b>Privacidad (<a href="06-privacidad-y-vigilancia.html">capítulo 6</a>).</b> La <b>integridad contextual</b> (<i>contextual integrity</i>, de Helen Nissenbaum) mira si el flujo de un dato respeta las normas del contexto donde se compartió. Un cliente que da su ubicación para que le lleven un pedido ha aceptado un flujo: de su teléfono al despacho, durante unos minutos. Usar la misma ubicación, meses después y con la app cerrada, para vender publicidad, es otro flujo, con otras normas. El argumento «no tengo nada que esconder» pierde fuerza frente a lo que un historial permite inferir. Y la ley importa: los principios de finalidad y minimización (guardar lo mínimo, para algo declarado) están en <a href="https://aaramirez.github.io/proteccion-de-datos/09-principios-de-la-proteccion-de-datos.html" target="_blank" rel="noopener">Principios de la protección de datos</a> y <a href="https://aaramirez.github.io/proteccion-de-datos/12-privacidad-desde-el-diseno.html" target="_blank" rel="noopener">Privacidad desde el diseño</a>. Este curso no da asesoría legal: señala que la propuesta tropieza con esos principios.</p><p><b>Trabajo (<a href="08-trabajo-y-automatizacion.html">capítulo 8</a>).</b> En muchos países a un repartidor se le clasifica como trabajador independiente, aunque trabaje por plataforma y sea un algoritmo quien fije sus condiciones. Medirlo fuera de turno borra la frontera entre su trabajo y su vida. Además, los datos de ubicación son poder: quien los tiene puede decidir asignaciones, tarifas y desactivaciones. Que el trabajador pueda ver sus propios datos, algo que el capítulo 8 pide en general, cambia el equilibrio.</p><p><b>Accesibilidad (<a href="09-accesibilidad-e-inclusion.html">capítulo 9</a>).</b> Tres preguntas: ¿cualquier persona puede entender y rechazar el rastreo? Un consentimiento escondido en un texto largo deja fuera a quien lee con dificultad, tiene baja visión o usa un lector de pantalla (ver <a href="https://aaramirez.github.io/interaccion-humano-computador/12-accesibilidad-como-diseno.html" target="_blank" rel="noopener">Accesibilidad como diseño</a>). ¿Quien rechaza puede seguir pidiendo? Si el pedido exige ubicación continua, el rastreo deja de ser opción. ¿Quién paga el costo en batería y datos? Un teléfono viejo con un plan de datos corto, como el de algunos repartidores, sufre más con un envío constante que uno nuevo.</p><p><b>Seguridad (<a href="10-seguridad-y-divulgacion.html">capítulo 10</a>).</b> Cuanto más se guarda, más vale la base de datos para un atacante, y dos años de trayectorias de 900.000 personas valen mucho. Un historial así exige control de acceso por rol, registro de quién consulta, cifrado y pruebas contra fallas como la <b>referencia directa insegura a objetos</b> (<i>insecure direct object reference</i>, IDOR) que el capítulo 10 hace encontrar en la <b>interfaz de programación</b> (<i>application programming interface</i>, API) de Rápido Ejemplo: si un punto de acceso (<i>endpoint</i>) de ubicación devolviera las posiciones de cualquiera al cambiar un número, la empresa lo sabría por la prensa. La técnica está en <a href="https://aaramirez.github.io/seguridad-informatica/07-inyeccion-y-web.html" target="_blank" rel="noopener">Seguridad informática</a>, y qué hacer cuando ya ocurrió, en <a href="https://aaramirez.github.io/proteccion-de-datos/14-brechas-de-datos.html" target="_blank" rel="noopener">Brechas de datos</a>.</p><p><b>Sostenibilidad (<a href="11-sostenibilidad.html">capítulo 11</a>).</b> El rastreo continuo multiplica el tráfico de ubicación. Con las cifras del curso, hoy se envían unos 33 millones de mensajes de posición al día; en la cota superior de la propuesta (todos los repartidores y usuarios activos enviando cada 5 s las 24 horas) serían unos 15.700 millones, unas 470 veces más. Si hoy se guardara 30 días (un supuesto, para comparar), serían unos 200 GB; guardados dos años, la propuesta llegaría a unos 2,3 PB. Los sistemas operativos limitan la ubicación con la app cerrada, de modo que la cifra real sería menor, pero el orden de magnitud explica por qué «continuo» cambia de naturaleza. Con las cifras del capítulo 11, el carbono del rastreo en sí es una parte pequeña de la huella de un pedido: el costo es más de almacenamiento, de batería y de la presión a guardar más.</p></div><figure class="fig fig-comparacion" id="12-diagrama-4"><div class="lienzo"><svg viewBox="0 0 900 400" style="min-width:760px" role="img" aria-label="Mensajes de posición por día, en escala logarítmica. La app de hoy genera unos 33 millones. La opción 2, rastreo solo con pedido activo, unos 31 millones, 0,92 veces lo de hoy. La opción 1, la propuesta completa, hasta unos 15.700 millones como cota superior si todos los repartidores y usuarios activos enviaran su posición las 24 horas, unas 470 veces más. Guardados dos años serían unos 2,3 petabytes, frente a unos 200 gigabytes que serían hoy si se guardara 30 días (un supuesto)." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e12d-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e12d-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e12d-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">MENSAJES DE POSICIÓN POR DÍA (ESCALA LOGARÍTMICA)</text>
+<line x1="250.0" y1="50" x2="250.0" y2="262" class="ln ln-d"/>
+<text x="250.0" y="276" class="t t-s t-m" text-anchor="middle">10 M</text>
+<line x1="424.2857142857143" y1="50" x2="424.2857142857143" y2="262" class="ln ln-d"/>
+<text x="424.2857142857143" y="276" class="t t-s t-m" text-anchor="middle">100 M</text>
+<line x1="598.5714285714286" y1="50" x2="598.5714285714286" y2="262" class="ln ln-d"/>
+<text x="598.5714285714286" y="276" class="t t-s t-m" text-anchor="middle">1.000 M</text>
+<line x1="772.8571428571428" y1="50" x2="772.8571428571428" y2="262" class="ln ln-d"/>
+<text x="772.8571428571428" y="276" class="t t-s t-m" text-anchor="middle">10.000 M</text>
+<text x="240" y="88" class="t t-s" text-anchor="end">Hoy (repartidor conectado)</text>
+<rect x="250" y="68" width="91.16987763953557" height="30" rx="4" class="c-enl"/>
+<text x="256" y="118" class="t t-s t-b" text-anchor="start">33 M · ~200 GB si hoy se guardara 30 días</text>
+<text x="240" y="154" class="t t-s" text-anchor="end">Opción 2: con pedido activo</text>
+<rect x="250" y="134" width="85.04" height="30" rx="4" class="c-red"/>
+<text x="256" y="184" class="t t-s t-b" text-anchor="start">30,8 M (×0,92) · ~185 GB en 30 días</text>
+<text x="240" y="220" class="t t-s" text-anchor="end">Opción 1: propuesta completa</text>
+<rect x="250" y="200" width="556.9525851042903" height="30" rx="4" class="c-apl"/>
+<text x="256" y="250" class="t t-s t-b" text-anchor="start">15.700 M (×470) · ~2,3 PB en 2 años (supuesto)</text>
+<rect x="20" y="310" width="860" height="70" rx="8" class="caja"/>
+<text x="34" y="332" class="t t-s" text-anchor="start">Cota superior de la opción 1: 8.000 repartidores + 900.000 usuarios activos, 24 h, cada 5 s. En la práctica, los sistemas operativos limitan</text>
+<text x="34" y="348" class="t t-s" text-anchor="start">la ubicación con la app cerrada; aun así, el orden de magnitud explica por qué «continuo» cambia de naturaleza, no solo de cantidad.</text>
+<text x="34" y="366" class="t t-s t-m" text-anchor="start">Cálculo propio con las cifras del curso (herramientas/11-huella.py).</text>
+</svg></div><figcaption><b>Cuántos mensajes de posición por día.</b> En escala logarítmica: hoy, unos 33 millones; con la opción 2 (solo con pedido activo), unos 30,8 millones (0,92 veces lo de hoy); con la propuesta completa, hasta unos 15.700 millones (470 veces), como cota superior. Debajo de cada barra, lo que se guardaría: unos 200 GB si hoy se guardara 30 días (supuesto), unos 185 GB a 30 días y unos 2,3 PB a dos años.</figcaption></figure><div class="practica"><div class="practica-title"><span class="tag">En la terminal</span><h3>Calcula cuántos mensajes de posición generaría cada opción</h3></div><p>Hace falta Python 3 (comprueba con <code>python --version</code>; en macOS y Linux suele ser <code>python3</code>). Guarda este programa como <code>rastreo.py</code>; usa solo la biblioteca estándar y las cifras del curso (120.000 pedidos al día, 8.000 repartidores, 900.000 clientes activos, 2,6 pedidos por hora conectado).</p><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">pedidos = 120_000          # pedidos al día</span>
+<span class="ln">conectado_s = 3600 / 2.6   # segundos con pedido activo del repartidor (2,6 pedidos por hora): unos 1.385</span>
+<span class="ln">espera_s = 2100            # el cliente espera unos 35 min por su pedido</span>
+<span class="ln">bytes_guardados = 200</span>
+<span class="ln"></span>
+<span class="ln">hoy = pedidos * (conectado_s / 5 + 1)       # solo el repartidor, cada 5 s, y una posición del cliente</span>
+<span class="ln">def parte(seg):                             # opción 2: 15 s antes de los últimos 500 m (90 s), 5 s en ellos</span>
+<span class="ln">    return (seg - 90) / 15 + 90 / 5</span>
+<span class="ln">opcion2 = pedidos * (parte(conectado_s) + parte(espera_s))   # repartidor + cliente</span>
+<span class="ln">opcion1 = (8_000 + 900_000) * 86_400 / 5    # cota superior: todos, 24 h, cada 5 s</span>
+<span class="ln"></span>
+<span class="ln">for nombre, n, dias in (("hoy", hoy, 30), ("opcion 2", opcion2, 30), ("opcion 1", opcion1, 730)):</span>
+<span class="ln">    gb = n * bytes_guardados / 1e9</span>
+<span class="ln">    print(f"{nombre:9} {n:15,.0f} mensajes/dia {gb:9,.1f} GB/dia {gb * dias:12,.0f} GB guardados")</span>
+<span class="ln">print("opcion 1 / hoy =", round(opcion1 / hoy), "veces")</span></code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><p class="cmd-nota">Windows (PowerShell)</p><div class="cmd-l"><code>python rastreo.py</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>python3 rastreo.py</code><button type="button" class="copiar">Copiar</button></div></div></div><ol class="steps"><li><span>Anota los mensajes por día de las tres opciones y cuántas veces más es la opción 1 que lo de hoy.</span></li><li><span>Cambia el intervalo de la opción 1 de 5 a 30 s (el <code>/ 5</code> de la última cuenta) y mira cuánto baja. ¿Sigue siendo mucho mayor que hoy?</span></li><li><span>Cambia la retención de la opción 1 de 730 a 30 días y compara los GB guardados con los de hoy.</span></li></ol><p><b>Qué observar:</b> con los valores dados salen unos 33,4 millones de mensajes al día hoy, 30,8 millones con la opción 2 (0,92 veces lo de hoy) y 15.690 millones con la 1 (unas 470 veces más). La opción 2 deja el volumen en el mismo orden: lo que cambia es <i>cuándo</i> y <i>de quién</i> se recoge. Subir el intervalo o bajar la retención de la opción 1 reduce el volumen, pero sigue siendo órdenes de magnitud mayor, porque la mayor parte del aumento viene de recoger a quienes no tienen un pedido en curso.</p></div></section>
+<section><h2>Opciones y su análisis con los marcos del curso</h2><div class="prose"><p>Las tres opciones del brief del caso:</p><ol class="steps"><li><span><b>La propuesta completa.</b> Ubicación cada 5 s de repartidores, también fuera de turno, y de clientes, también con la app cerrada; guardada 2 años; para predecir pedidos y vender publicidad por zona.</span></li><li><span><b>Rastreo solo con pedido activo.</b> El repartidor en turno y el cliente mientras espera su pedido; cada 5 s en los últimos 500 m y cada 15 s antes; borrado a los 30 días; sin publicidad; y con un panel donde el repartidor ve sus datos.</span></li><li><span><b>No lanzar nada nuevo.</b> Seguir como hoy.</span></li></ol><p>Una advertencia de método: las tres son opciones reales, no «una buena y dos de relleno». La opción 3 es la que la dirección suele olvidar y la que da el punto de comparación. Ahora, cada una por los cinco marcos:</p><ul><li><b>Consecuencias</b> (<i>consequentialism</i>): cuenta daños y beneficios, sumando a todos. En la 1, el beneficio es de la empresa y difuso (algo de predicción, algo de publicidad) y el daño se concentra en 908.000 personas que no lo eligieron, con un riesgo bajo pero grave si hay una brecha. La 2 recoge casi todo el beneficio operativo (entregas más exactas) con un daño acotado. La 3 evita el daño nuevo pero renuncia a mejoras reales.</li><li><b>Deberes</b> (<i>deontology</i>): ¿se usa a las personas solo como un medio? En la 1, el consentimiento es débil (nadie lee un aviso con la app cerrada) y la finalidad (publicidad) no es la que motivó el dato: viola la regla de tratar a las personas como fines. La 2 se sostiene con una finalidad limitada y un aviso claro. La 3 no viola ningún deber.</li><li><b>Virtud</b> (<i>virtue ethics</i>): ¿qué haría un buen profesional? Hay virtud en la <b>proporcionalidad</b> (recoger lo que hace falta para el fin) y vicio en la codicia de guardar «por si acaso». También hay una prudencia excesiva que paraliza: la 3 puede ser temor disfrazado de cuidado.</li><li><b>Contrato</b> (<i>contractualism</i>): detrás del velo de la ignorancia, sin saber si serás repartidor, cliente o anunciante, ¿aceptarías la regla? Pocos aceptarían la 1 sabiendo que podrían ser Wilson. La 2 y la 3 sí, con límites.</li><li><b>Cuidado</b> (<i>ethics of care</i>): mira la relación y la dependencia. Los repartidores dependen de la app para trabajar y no pueden negociar sus condiciones. La 2, con panel, los trata como interlocutores; la 1, como sensores.</li></ul></div><figure class="fig fig-comparacion" id="12-diagrama-3"><div class="lienzo"><svg viewBox="0 0 900 420" style="min-width:760px" role="img" aria-label="Matriz de las tres opciones frente a los cinco marcos del capítulo 2. Opción uno, propuesta completa: rechazada por consecuencias, deberes, virtud, contrato y cuidado. Opción dos, rastreo solo con pedido activo: favorecida por consecuencias, virtud y contrato; con condiciones para deberes y cuidado. Opción tres, no lanzar nada: favorecida por deberes y contrato; dudosa en consecuencias, virtud y cuidado. Es un juicio razonado, no una puntuación." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e12c-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e12c-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e12c-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">TRES OPCIONES, CINCO LENTES (UN JUICIO RAZONADO, NO UNA SUMA)</text>
+<text x="345" y="54" class="t t-s t-b" text-anchor="middle">Consecuencias</text>
+<text x="463" y="54" class="t t-s t-b" text-anchor="middle">Deberes</text>
+<text x="581" y="54" class="t t-s t-b" text-anchor="middle">Virtud</text>
+<text x="699" y="54" class="t t-s t-b" text-anchor="middle">Contrato</text>
+<text x="817" y="54" class="t t-s t-b" text-anchor="middle">Cuidado</text>
+<text x="20" y="102" class="t t-b" text-anchor="start">1. Propuesta completa</text>
+<rect x="290" y="66" width="110" height="64" rx="6" class="c-apl"/>
+<text x="345" y="104" class="t t-s t-b" text-anchor="middle">Rechaza</text>
+<rect x="408" y="66" width="110" height="64" rx="6" class="c-apl"/>
+<text x="463" y="104" class="t t-s t-b" text-anchor="middle">Rechaza</text>
+<rect x="526" y="66" width="110" height="64" rx="6" class="c-apl"/>
+<text x="581" y="104" class="t t-s t-b" text-anchor="middle">Rechaza</text>
+<rect x="644" y="66" width="110" height="64" rx="6" class="c-apl"/>
+<text x="699" y="104" class="t t-s t-b" text-anchor="middle">Rechaza</text>
+<rect x="762" y="66" width="110" height="64" rx="6" class="c-apl"/>
+<text x="817" y="104" class="t t-s t-b" text-anchor="middle">Rechaza</text>
+<text x="20" y="178" class="t t-b" text-anchor="start">2. Solo con pedido activo</text>
+<rect x="290" y="142" width="110" height="64" rx="6" class="c-enl"/>
+<text x="345" y="180" class="t t-s t-b" text-anchor="middle">Favorece</text>
+<rect x="408" y="142" width="110" height="64" rx="6" class="c-fis"/>
+<text x="463" y="180" class="t t-s t-b" text-anchor="middle">Con condiciones</text>
+<rect x="526" y="142" width="110" height="64" rx="6" class="c-enl"/>
+<text x="581" y="180" class="t t-s t-b" text-anchor="middle">Favorece</text>
+<rect x="644" y="142" width="110" height="64" rx="6" class="c-fis"/>
+<text x="699" y="180" class="t t-s t-b" text-anchor="middle">Con condiciones</text>
+<rect x="762" y="142" width="110" height="64" rx="6" class="c-fis"/>
+<text x="817" y="180" class="t t-s t-b" text-anchor="middle">Con condiciones</text>
+<text x="20" y="254" class="t t-b" text-anchor="start">3. No lanzar nada</text>
+<rect x="290" y="218" width="110" height="64" rx="6" class="caja"/>
+<text x="345" y="256" class="t t-s t-b" text-anchor="middle">Dudoso</text>
+<rect x="408" y="218" width="110" height="64" rx="6" class="c-enl"/>
+<text x="463" y="256" class="t t-s t-b" text-anchor="middle">Favorece</text>
+<rect x="526" y="218" width="110" height="64" rx="6" class="caja"/>
+<text x="581" y="256" class="t t-s t-b" text-anchor="middle">Dudoso</text>
+<rect x="644" y="218" width="110" height="64" rx="6" class="c-enl"/>
+<text x="699" y="256" class="t t-s t-b" text-anchor="middle">Favorece</text>
+<rect x="762" y="218" width="110" height="64" rx="6" class="caja"/>
+<text x="817" y="256" class="t t-s t-b" text-anchor="middle">Dudoso</text>
+<text x="20" y="306" class="t t-s t-m" text-anchor="start">Consecuencias: el beneficio es difuso y el daño, concentrado en quienes no eligieron (opción 1); la 3 pierde mejoras reales.</text>
+<text x="20" y="324" class="t t-s t-m" text-anchor="start">Deberes: usar a las personas como un medio sin consentimiento real viola la regla de Kant; la 3 no viola ninguno.</text>
+<text x="20" y="342" class="t t-s t-m" text-anchor="start">Virtud: proporcionalidad (2) frente a codicia (1) y a una prudencia que se vuelve inacción (3).</text>
+<text x="20" y="360" class="t t-s t-m" text-anchor="start">Contrato: ¿lo aceptarías sin saber si serás repartidor, cliente o anunciante? Solo con límites (2) o sin cambios (3).</text>
+<text x="20" y="378" class="t t-s t-m" text-anchor="start">Cuidado: el vínculo con repartidores y clientes pide mirar sus necesidades; la 2 lo logra con el panel y el borrado.</text>
+</svg></div><figcaption><b>Tres opciones, cinco lentes.</b> Una matriz: la propuesta completa es rechazada por los cinco marcos; el rastreo solo con pedido activo es favorecido por consecuencias y virtud, y favorecido con condiciones por deberes, contrato y cuidado; no lanzar nada es favorecido por deberes y contrato, y dudoso en consecuencias, virtud y cuidado. Es un juicio razonado, no una suma de puntos.</figcaption></figure><div class="prose"><p>No hay un cálculo que dé «la» respuesta, y eso no quiere decir que todo sea opinión. Hay un <b>consenso profesional</b> que el curso ha ido señalando: el código de ética de la ACM (<i>Association for Computing Machinery</i>, Asociación de Maquinaria Computacional; 2018) pide evitar daño (principio 1.2), respetar la privacidad (1.6), evaluar con rigor los riesgos de un sistema (2.5) y poner el bien público como preocupación central (3.1). La propuesta completa tiene dificultades con las cuatro; la 2 y la 3 no.</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Marca qué principios del código de la ACM toca cada opción</h3></div><p>Abre <code>https://ethics.acm.org/code-of-ethics/</code> (si no carga, entra por <code>https://ethics.acm.org/</code>). Lee los principios 1.2, 1.6, 2.5 y 3.1, un párrafo cada uno. Gratis y sin registro.</p><ol class="steps"><li><span>Para cada una de las tres opciones, escribe en una tabla de tres filas qué principios de esos cuatro cumple, cuáles tensiona y cuáles viola.</span></li><li><span>Elige el principio que crees que pesa más en este caso y escribe en una frase por qué.</span></li><li><span>Busca en el código un principio que <i>no</i> hayas usado (por ejemplo, el 2.2 sobre competencia profesional, o el 2.9 sobre sistemas seguros) y piensa si cambia algo.</span></li></ol><p><b>Qué observar:</b> el código no calcula por ti, pero da vocabulario compartido: es más fácil decirle a la dirección «la propuesta viola el principio 1.6» que «me parece mal». También verás que los principios a veces compiten (1.2, evitar daño, con la lealtad al empleador): ese es el motivo del método y del informe.</p></div></section>
+<section><h2>La recomendación y cómo defenderla ante la dirección</h2><div class="prose"><p>La recomendación del informe es la <b>opción 2, con condiciones</b>. Lo que gana la empresa es lo más valioso de la propuesta (entregas más exactas, repartidores mejor ubicados y una función que la competencia tiene que copiar) con un riesgo mucho menor. Lo que pierde es real: los ingresos por publicidad de ubicación y la predicción con trayectorias individuales. El informe lo dice sin adornos.</p><p>Las condiciones son lo que hace aceptable la opción 2, y cada una debe poder comprobarse:</p><ol class="steps"><li><span><b>Propósito limitado.</b> La ubicación sirve para despacho, mapa del cliente y soporte; no para publicidad ni para venderla. Se escribe en la política y en los contratos con terceros.</span></li><li><span><b>Rastreo apagado sin pedido activo.</b> Una prueba automática verifica que fuera de un pedido el servidor no recibe posiciones.</span></li><li><span><b>Borrado automático a los 30 días</b>, con una alerta si el trabajo de borrado falla.</span></li><li><span><b>Un panel para el repartidor</b>, accesible, donde ve, descarga y consulta qué se guarda de él.</span></li><li><span><b>Aviso y consentimiento claros y separados</b>, sin condicionar el pedido a más datos y con una forma de pedir sin ubicación en vivo.</span></li><li><span><b>Acceso por rol, registro de consultas y pruebas de seguridad</b> de los puntos de acceso de ubicación, incluido el IDOR.</span></li><li><span><b>Revisión a los 6 meses.</b> Si alguien quiere ampliar el alcance (la publicidad, la retención), vuelve a pasar por un informe.</span></li></ol></div><figure class="fig fig-flujo" id="12-diagrama-5"><div class="lienzo"><svg viewBox="0 0 900 440" style="min-width:760px" role="img" aria-label="Vida de un dato de ubicación en la opción 2. Uno, un pedido activo enciende el rastreo. Dos, se registra una posición cada 15 segundos, y cada 5 en los últimos 500 metros. Tres, se usa solo para despachar y mostrar el mapa. Cuatro, al entregar, el rastreo se apaga. Cinco, se guarda 30 días para soporte y disputas. Seis, se borra automáticamente. El repartidor ve sus datos en un panel. Fuera del ciclo queda todo lo que la propuesta completa permitía: publicidad por zona, rastreo fuera de turno y con la app cerrada, y guardar dos años." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e12e-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e12e-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e12e-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">OPCIÓN 2: LA VIDA DE UN DATO DE UBICACIÓN</text>
+<rect x="20" y="50" width="130" height="160" rx="8" class="c-enl" style="fill-opacity:.6"/>
+<circle cx="40" cy="74" r="12" class="caja"/>
+<text x="40" y="78.5" class="t t-s t-b" text-anchor="middle">1</text>
+<text x="58" y="79" class="t t-b" text-anchor="start">Pedido activo</text>
+<text x="30" y="110" class="t t-s" text-anchor="start">El rastreo se</text>
+<text x="30" y="125" class="t t-s" text-anchor="start">enciende solo</text>
+<text x="30" y="140" class="t t-s" text-anchor="start">mientras hay un</text>
+<text x="30" y="155" class="t t-s" text-anchor="start">pedido.</text>
+<path d="M151 130L165 130" class="ln" style="stroke-width:2" marker-end="url(#e12e-m)"/>
+<rect x="166" y="50" width="130" height="160" rx="8" class="c-red" style="fill-opacity:.6"/>
+<circle cx="186" cy="74" r="12" class="caja"/>
+<text x="186" y="78.5" class="t t-s t-b" text-anchor="middle">2</text>
+<text x="204" y="79" class="t t-b" text-anchor="start">Posición</text>
+<text x="176" y="110" class="t t-s" text-anchor="start">Cada 15 s; cada 5 s</text>
+<text x="176" y="125" class="t t-s" text-anchor="start">en los últimos 500 m.</text>
+<path d="M297 130L311 130" class="ln" style="stroke-width:2" marker-end="url(#e12e-m)"/>
+<rect x="312" y="50" width="130" height="160" rx="8" class="c-tra" style="fill-opacity:.6"/>
+<circle cx="332" cy="74" r="12" class="caja"/>
+<text x="332" y="78.5" class="t t-s t-b" text-anchor="middle">3</text>
+<text x="350" y="79" class="t t-b" text-anchor="start">Uso</text>
+<text x="322" y="110" class="t t-s" text-anchor="start">Solo despacho y mapa</text>
+<text x="322" y="125" class="t t-s" text-anchor="start">del cliente. Nada de</text>
+<text x="322" y="140" class="t t-s" text-anchor="start">publicidad.</text>
+<path d="M443 130L457 130" class="ln" style="stroke-width:2" marker-end="url(#e12e-m)"/>
+<rect x="458" y="50" width="130" height="160" rx="8" class="c-fis" style="fill-opacity:.6"/>
+<circle cx="478" cy="74" r="12" class="caja"/>
+<text x="478" y="78.5" class="t t-s t-b" text-anchor="middle">4</text>
+<text x="496" y="79" class="t t-b" text-anchor="start">Entrega</text>
+<text x="468" y="110" class="t t-s" text-anchor="start">El rastreo se apaga.</text>
+<text x="468" y="125" class="t t-s" text-anchor="start">Fuera de turno, nada.</text>
+<path d="M589 130L603 130" class="ln" style="stroke-width:2" marker-end="url(#e12e-m)"/>
+<rect x="604" y="50" width="130" height="160" rx="8" class="c-apl" style="fill-opacity:.6"/>
+<circle cx="624" cy="74" r="12" class="caja"/>
+<text x="624" y="78.5" class="t t-s t-b" text-anchor="middle">5</text>
+<text x="642" y="79" class="t t-b" text-anchor="start">Guardado</text>
+<text x="614" y="110" class="t t-s" text-anchor="start">30 días, para soporte</text>
+<text x="614" y="125" class="t t-s" text-anchor="start">y disputas.</text>
+<path d="M735 130L749 130" class="ln" style="stroke-width:2" marker-end="url(#e12e-m)"/>
+<rect x="750" y="50" width="130" height="160" rx="8" class="c-enl" style="fill-opacity:.6"/>
+<circle cx="770" cy="74" r="12" class="caja"/>
+<text x="770" y="78.5" class="t t-s t-b" text-anchor="middle">6</text>
+<text x="788" y="79" class="t t-b" text-anchor="start">Borrado</text>
+<text x="760" y="110" class="t t-s" text-anchor="start">Automático. El</text>
+<text x="760" y="125" class="t t-s" text-anchor="start">repartidor lo ve en</text>
+<text x="760" y="140" class="t t-s" text-anchor="start">su panel.</text>
+<rect x="20" y="240" width="860" height="150" rx="8" class="caja" style="stroke:var(--warm);stroke-dasharray:5 4"/>
+<text x="36" y="266" class="t t-b k-warm" text-anchor="start">Fuera del ciclo (lo que la propuesta completa permitía y la opción 2 no)</text>
+<text x="36" y="296" class="t t-s" text-anchor="start">✕  Rastreo del repartidor fuera de turno</text>
+<text x="466" y="296" class="t t-s" text-anchor="start">✕  Rastreo del cliente con la app cerrada</text>
+<text x="36" y="320" class="t t-s" text-anchor="start">✕  Guardar la ubicación dos años</text>
+<text x="466" y="320" class="t t-s" text-anchor="start">✕  Predecir pedidos con trayectorias individuales</text>
+<text x="36" y="344" class="t t-s" text-anchor="start">✕  Vender publicidad por zona con esos datos</text>
+<text x="36" y="372" class="t t-s t-m" text-anchor="start">Cada ✕ es una condición que se escribe en el informe y que alguien puede comprobar en el código.</text>
+</svg></div><figcaption><b>La vida de un dato en la opción 2.</b> Seis etapas: un pedido activo enciende el rastreo; se registra una posición cada 15 s (cada 5 s en los últimos 500 m); se usa solo para despacho y mapa; al entregar, el rastreo se apaga; se guarda 30 días para soporte y disputas; se borra automáticamente. Debajo, en recuadro punteado, lo que queda fuera: rastreo fuera de turno o con la app cerrada, guardar dos años, predecir con trayectorias y vender publicidad por zona.</figcaption></figure><div class="prose"><p><b>Cómo defenderla.</b> Mauricio, Adriana Castillo y Rubén Mejía tienen cada uno objeciones razonables, y un buen informe las anticipa. Cuatro de las más probables:</p><ul><li><i>«Perdemos ingresos y Rápido Ejemplo no se va a frenar.»</i> Es cierto que se pierden ingresos de publicidad por ubicación. Pero esa publicidad depende de un dato que, con una brecha o con una regulación más estricta, se vuelve un pasivo. Y compite con lo que la 2 sí da: entregas más exactas, que es lo que el cliente nota. Si más adelante se quiere explorar publicidad, hay formas que no necesitan trayectorias individuales (por ejemplo, por zona del restaurante, sin historial del cliente) y pasan por un nuevo informe. Lo que la competencia haga no cambia lo que se les debe a los propios usuarios, ver el <a href="07-plataformas-y-poder.html">capítulo 7</a> sobre cómo las plataformas fijan reglas para todos los que dependen de ellas.</li><li><i>«Es solo ubicación; nadie se ha quejado.»</i> La ausencia de quejas mide lo que la gente sabe, no lo que acepta. La gente se entera de estas cosas cuando ya hay un incidente. El ejemplo de Pilar muestra que «solo ubicación» alcanza para saber dónde vive y trabaja.</li><li><i>«Es costoso construir panel, borrado y pruebas.»</i> Es trabajo real, y se paga una vez. La alternativa es pagar un día, con intereses, el costo de una brecha o una multa. El equipo lo puede estimar con la escalera del <a href="03-etica-profesional.html">capítulo 3</a>: si no se acepta, hay pasos para escalar y se documentan.</li><li><i>«Con la opción 3 nos ahorramos todo esto.»</i> Es una opción legítima y el informe dice por qué no es la recomendada: renunciar a mejoras de seguridad en ruta y de tiempos de entrega también tiene costos, que recaen en repartidores y clientes. Si la dirección elige la 3, el informe sigue sirviendo: documenta qué se consideró.</li></ul><p>Hay dos reglas para defender. <b>Habla con las cifras y los casos del informe</b>, no con adjetivos. <b>No presentes la opción 2 como la única posible</b>: presenta qué gana y qué pierde cada camino y deja claro quién decide. La decisión es de la dirección; el trabajo profesional es que decida con todo a la vista.</p></div><div class="caso"><b>Un caso real</b><p>Las trayectorias casi siempre identifican. En 2013, un equipo dirigido por Yves-Alexandre de Montjoye publicó en <i>Scientific Reports</i> un estudio con 15 meses de datos de movilidad de 1,5 millones de personas, sin nombres: bastaban cuatro puntos de lugar y hora para distinguir de forma única a cerca del 95 % de ellas. Quitar el nombre de un historial de ubicación no lo vuelve anónimo. Un caso de otro tipo: a fines de 2017 la aplicación de deporte Strava publicó un mapa de calor global con la actividad de sus usuarios, y en enero de 2018 un analista señaló que en zonas con poca actividad ese mapa dibujaba las rutas de patrulla y la forma de bases militares. Nadie había hecho nada ilegal, y la empresa recordó que cada usuario podía excluirse; la lección es que un dato agregado, sin mala intención, puede revelar algo que cada persona no pensó que revelaba. Ambos casos son la razón de que el informe trate un historial de dos años como un riesgo y no como un detalle técnico.</p></div></section>
+<section><h2>Llevar el método a tu propio trabajo</h2><div class="prose"><p>Un informe como este no se escribe para cada cambio de color de un botón. Se escribe cuando se cumple alguna de estas señales: <b>recoges más datos de los que necesitas hoy</b>; <b>afectas a personas que no están en la reunión</b>; <b>el beneficio es de la empresa y el costo es de otros</b>; <b>es difícil de deshacer</b> (un dato guardado, una función pública); o <b>no te sentirías cómodo explicándolo a quien resulta afectado</b>. Con una sola señal, vale la pena una página.</p><p>Un informe corto, de una a dos páginas, cabe en una plantilla:</p><ol class="steps"><li><span><b>Decisión y fecha.</b> Qué se propone y quién decide.</span></li><li><span><b>Hechos.</b> Lo que se sabe, con su fuente.</span></li><li><span><b>Partes afectadas.</b> Quién gana y quién arriesga, incluida la que no está en la reunión.</span></li><li><span><b>Opciones.</b> Al menos tres, una de ellas «no hacerlo».</span></li><li><span><b>Análisis.</b> Qué dice cada marco y qué dicen las cinco dimensiones del curso.</span></li><li><span><b>Recomendación y condiciones.</b> Cada una comprobable.</span></li><li><span><b>Quién pierde y qué se hace al respecto.</b></span></li><li><span><b>Dudas abiertas y fecha de revisión.</b></span></li></ol><p>Si trabajas en un equipo que ya escribe <b>registros de decisiones de arquitectura</b> (<i>architecture decision records</i>, ADR, notas cortas que documentan por qué se eligió una técnica), basta con agregar una sección de «partes afectadas y alternativas descartadas».</p><p>Tres hábitos ayudan más que cualquier plantilla. Primero, <b>nombra a las partes ausentes</b> al comienzo de cada reunión de diseño. Segundo, <b>pregunta «¿y quién paga?»</b> cuando una decisión parezca gratis. Tercero, <b>sabe cuándo escalar</b>: el <a href="03-etica-profesional.html">capítulo 3</a> da la escalera, desde hablar con tu jefe hasta los canales de denuncia; el <a href="05-comunes-digitales.html">capítulo 5</a> recuerda que una decisión local suele tener un costo en lo común; el <a href="04-propiedad-intelectual-y-licencias.html">capítulo 4</a> que a veces la pregunta es de licencia; y el <a href="10-seguridad-y-divulgacion.html">capítulo 10</a>, que a veces la pregunta es qué hacer con lo que encontraste. Y el informe no sirve si queda en un cajón: se revisa, se corrige y se cuenta.</p><p>Ahora, el ejercicio: arma tú el informe, paso a paso. Cada elección cambia los riesgos que se señalan y la recomendación final.</p></div><div class="lab" id="12-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Arma el informe ético paso a paso: cada respuesta cambia los riesgos señalados y la recomendación final</h3></div><p class="hint">Recorre los seis pasos con los botones de arriba (o con «Paso siguiente»): hechos, partes y dimensiones, opciones, marcos, decisión y documentación. El tablero muestra el riesgo de cada parte afectada con tu recomendación; las partes que no nombraste aparecen «sin analizar». La lista de abajo dice qué riesgos señalas y cuáles dejas sin señalar, y los cinco recuadros muestran cómo juzgaría cada marco tu recomendación. Prueba al menos tres caminos: la propuesta completa, la 2 sin condiciones y la 2 con las siete.</p><style>
+[id="12-lab-1"] .e12-pasos{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+[id="12-lab-1"] .e12-panel{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:10px 12px;margin:6px 0}
+[id="12-lab-1"] .e12-panel h4{margin:0 0 6px;font:700 1rem var(--f-display);color:var(--ink)}
+[id="12-lab-1"] .e12-panel p{margin:0 0 8px;font:400 .9rem var(--f-body);color:var(--muted)}
+[id="12-lab-1"] .e12-op{display:flex;gap:8px;align-items:flex-start;margin:5px 0;font:500 .92rem var(--f-body);color:var(--ink);cursor:pointer}
+[id="12-lab-1"] .e12-op input{margin-top:3px;flex:none}
+[id="12-lab-1"] .e12-sub{font:700 .78rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:10px 0 4px}
+[id="12-lab-1"] .e12-fila{display:grid;grid-template-columns:minmax(100px,170px) minmax(0,1fr) 120px;gap:8px;align-items:center;margin:4px 0;font:500 .86rem var(--f-body);color:var(--ink)}
+[id="12-lab-1"] .e12-pista{height:16px;border-radius:8px;background:var(--paper);border:1px solid var(--line);overflow:hidden}
+[id="12-lab-1"] .e12-pista i{display:block;height:100%;border-radius:8px 0 0 8px;transition:width .25s}
+[id="12-lab-1"] .e12-alto{background:var(--warm)}
+[id="12-lab-1"] .e12-medio{background:var(--c-fis)}
+[id="12-lab-1"] .e12-bajo{background:var(--good)}
+[id="12-lab-1"] .e12-sin{display:block;height:100%;background:repeating-linear-gradient(45deg,var(--line),var(--line) 4px,var(--paper) 4px,var(--paper) 8px)}
+[id="12-lab-1"] .e12-fila em{font:600 .78rem var(--f-display);font-style:normal;color:var(--muted)}
+[id="12-lab-1"] .e12-flags{margin:4px 0 0;padding-left:18px;font:400 .88rem var(--f-body);color:var(--ink)}
+[id="12-lab-1"] .e12-flags li{margin:3px 0}
+[id="12-lab-1"] .e12-flags li.bien{color:var(--good)}
+[id="12-lab-1"] .e12-marcos{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px;margin:6px 0}
+[id="12-lab-1"] .e12-marcos div{border:1px solid var(--line);border-radius:8px;padding:5px 8px;font:400 .82rem var(--f-body);background:var(--card);color:var(--ink)}
+[id="12-lab-1"] .e12-marcos b{display:block;font:700 .8rem var(--f-display)}
+[id="12-lab-1"] .e12-marcos .no{opacity:.55}
+@media (max-width:560px){[id="12-lab-1"] .e12-fila{grid-template-columns:minmax(80px,110px) minmax(0,1fr) 84px}}
+@media (prefers-reduced-motion:reduce){[id="12-lab-1"] .e12-pista i{transition:none}}
+</style>
+<div class="e12-pasos" id="e12-pasos" role="group" aria-label="Pasos del informe"></div>
+<div class="e12-panel" id="e12-panel"></div>
+<div class="btns">
+  <button type="button" id="e12-ant">Paso anterior</button>
+  <button type="button" class="primary" id="e12-sig">Paso siguiente</button>
+  <button type="button" id="e12-rei">Reiniciar</button>
+</div>
+<div class="e12-sub" id="e12-tit-tab">Riesgo por parte afectada</div>
+<div id="e12-tab"></div>
+<div class="e12-sub">Riesgos que tu informe señala o deja sin señalar</div>
+<ul class="e12-flags" id="e12-flags"></ul>
+<div class="e12-sub">Cómo la juzgaría cada marco (para tu recomendación)</div>
+<div class="e12-marcos" id="e12-marcos"></div>
+<div class="readout texto" id="e12-out" aria-live="polite"></div>
+<p class="hint">El laboratorio no te dice qué opción es «la correcta»: te muestra qué gana y qué pierde cada camino y qué dejaste fuera. El curso recomienda la opción 2 con condiciones, y el capítulo explica por qué; una recomendación distinta es defendible si el informe nombra a todos los afectados, compara las tres opciones y dice qué pierde. Los niveles de riesgo son una estimación didáctica, no una medición.</p></div></section>
+<section><h2>La idea clave</h2><div class="prose"><p>Una decisión de lanzamiento se analiza con un método y no con una intuición: hechos, partes afectadas (todas, incluidas las que no están en la reunión), al menos tres opciones, los cinco marcos, una decisión con condiciones comprobables, y un documento. En el caso de Reparto Ejemplo, la propuesta de rastreo continuo reúne las cinco dimensiones del curso (privacidad, trabajo, accesibilidad, seguridad y sostenibilidad) y pierde frente a los cinco marcos; no lanzar nada es legítimo pero renuncia a mejoras reales; y el rastreo solo con pedido activo, con propósito limitado, borrado a los 30 días, panel para el repartidor y revisión a los seis meses, gana lo esencial con un riesgo acotado. Nadie dice cuál es la única respuesta: el trabajo profesional es que quien decide tenga todo a la vista. Una decisión ética se documenta: quién gana, quién pierde, qué se consideró y por qué se eligió.</p></div></section>
+<section><h2>Pruébate</h2><div class="quiz"><h3>Pruébate</h3><details><summary>¿Cuáles son los seis pasos del informe ético y cuál se omite con más frecuencia?</summary><p>Hechos, partes afectadas, opciones, marcos, decisión y documentar. Con más frecuencia se omiten las partes afectadas que no están en la reunión y la opción de no hacer nada.</p></details><details><summary>¿Por qué Pilar Ugarte es un buen ejemplo del riesgo del rastreo continuo del cliente?</summary><p>Con una posición cada 5 s y la app cerrada, el servidor vería que cada noche está en Los Cedros y de lunes a jueves en Centro: se reconstruye su vida sin que haya pedido nada.</p></details><details><summary>La opción 2 recoge un número de mensajes por día parecido (algo menor) al de hoy. Entonces, ¿qué cambia?</summary><p>Cambian el cuándo y de quién: solo con un pedido activo, solo mientras dura, con borrado a los 30 días y sin publicidad. El volumen no es el único criterio: lo es la finalidad.</p></details><details><summary>¿Por qué se incluye la opción 3, «no lanzar nada», si no se recomienda?</summary><p>Es el punto de comparación y la que la dirección suele olvidar. Obliga a decir qué costos tiene no hacer nada y deja una salida legítima.</p></details><details><summary>¿Qué hace que una condición esté bien escrita?</summary><p>Que se pueda comprobar: una prueba automática, una política firmada, una alerta o una fecha de revisión. «Se respetará la privacidad» no es una condición.</p></details><details><summary>Un compañero dice: «Si no lo hacemos, lo hará Rápido Ejemplo». ¿Cómo responde el informe?</summary><p>Lo que haga la competencia no cambia lo que se les debe a los propios usuarios. El informe argumenta con los costos y los beneficios, deja claro quién decide y no presenta la 2 como la única opción.</p></details></div></section>
+<section><h2>Para investigar</h2><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Qué es una evaluación de impacto en protección de datos (<b>DPIA</b>, <i>data protection impact assessment</i>) y en qué se parece y se diferencia de un informe ético?<small>Pista: busca «DPIA data protection impact assessment steps».</small></li><li>¿Quién propuso los registros de decisiones de arquitectura (ADR) y cuándo?<small>Pista: busca «architecture decision records Michael Nygard».</small></li><li>¿Qué es un «premortem» y cómo ayuda a encontrar partes afectadas que se olvidan?<small>Pista: busca «premortem Gary Klein».</small></li><li>¿Qué técnicas (agrupar lugares y horas, añadir ruido, privacidad diferencial) reducen el riesgo de reidentificar trayectorias de ubicación, y cuánta utilidad cuestan?<small>Pista: busca «location privacy differential privacy trajectories».</small></li><li>¿Cómo limitan los sistemas operativos móviles la ubicación en segundo plano?<small>Pista: busca «background location permission Android iOS».</small></li></ol></div></section>
+<section><h2>Para saber más</h2><div class="vids"><span>Para saber más</span><a class="vid" href="https://ethics.acm.org/code-of-ethics/" target="_blank" rel="noopener">ACM, «Code of Ethics and Professional Conduct» (2018) <small>los principios 1.2, 1.6, 2.5 y 3.1 que usa el capítulo, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Contextual_integrity" target="_blank" rel="noopener">Wikipedia, «Contextual integrity» <small>la integridad contextual de Nissenbaum, en inglés</small></a><a class="vid" href="https://es.wikipedia.org/wiki/Teor%C3%ADa_de_la_justicia" target="_blank" rel="noopener">Rawls, «Una teoría de la justicia» <small>el velo de la ignorancia, de donde sale el marco del contrato</small></a><a class="vid" href="https://aaramirez.github.io/proteccion-de-datos/09-principios-de-la-proteccion-de-datos.html" target="_blank" rel="noopener">Protección de datos: principios de la protección de datos <small>finalidad y minimización</small></a><a class="vid" href="https://aaramirez.github.io/ia-responsable/08-evaluacion-de-impacto.html" target="_blank" rel="noopener">IA responsable: evaluación de impacto <small>el informe de impacto aplicado a la IA</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function () {
+  var raiz = document.querySelector('[id="12-lab-1"]');
+  var $ = function (id) { return raiz.querySelector('#e12-' + id); };
+  var PARTES = ['Repartidores', 'Clientes', 'Restaurantes', 'Empresa', 'Terceros con acceso', 'Equipo de desarrollo'];
+  var HECHOS = ['La ubicación se enviaría cada 5 s', 'También fuera de turno (repartidores) y con la app cerrada (clientes)', 'Se guardaría 2 años', 'Se usaría para predecir pedidos y vender publicidad por zona', 'Hoy: repartidores en turno cada 5 s; clientes solo al pedir'];
+  var DIMS = [['Privacidad', 'se estaría creando un historial de movimientos sin una finalidad limitada'], ['Trabajo', 'se estaría midiendo a los repartidores fuera de su horario y dándole a la empresa poder sobre su tiempo libre'], ['Accesibilidad', 'el consentimiento y el panel podrían dejar fuera a quien tiene baja visión, un teléfono viejo o un plan de datos corto'], ['Seguridad', 'un historial de 2 años de 900.000 personas es un blanco para atacantes'], ['Sostenibilidad', 'el volumen de mensajes y de datos guardados crece cientos de veces sin que nadie lo cuente']];
+  var OPS = ['1. La propuesta completa', '2. Rastreo solo con pedido activo (cada 15 s, cada 5 s en los últimos 500 m; borrado a los 30 días; sin publicidad; panel del repartidor)', '3. No lanzar nada nuevo'];
+  var MARCOS = ['Consecuencias', 'Deberes', 'Virtud', 'Contrato', 'Cuidado'];
+  var CONDS = [
+    ['Propósito limitado: despacho, mapa y soporte; nada de publicidad', { 4: 1, 1: 1 }],
+    ['Rastreo apagado sin pedido activo, con una prueba automática que lo comprueba', { 0: 1, 1: 1 }],
+    ['Borrado automático a los 30 días, con una alerta si falla', { 0: 1, 1: 1, 4: 1 }],
+    ['Panel donde el repartidor ve y descarga sus datos, accesible', { 0: 1 }],
+    ['Aviso y consentimiento claros y separados; se puede pedir sin ubicación en vivo', { 1: 1 }],
+    ['Acceso por rol, registro de consultas y pruebas contra IDOR en los endpoints de ubicación', { 4: 1, 3: 1 }],
+    ['Revisión a los 6 meses; cualquier ampliación vuelve a pasar por un informe', { 3: 1, 5: 1 }]
+  ];
+  var DOCS = ['Quién gana y quién pierde', 'Las opciones descartadas y por qué', 'Condiciones que se pueden comprobar', 'Fecha de revisión', 'Dudas que quedan abiertas'];
+  var RIESGO = [[5, 5, 1, 4, 5, 3], [3, 3, 1, 3, 3, 2], [1, 1, 1, 3, 0, 1]];
+  var VEREDICTO = [['Rechaza', 'Rechaza', 'Rechaza', 'Rechaza', 'Rechaza'], ['Favorece', 'Con condiciones', 'Favorece', 'Con condiciones', 'Con condiciones'], ['Dudoso', 'Favorece', 'Dudoso', 'Favorece', 'Dudoso']];
+  var GANA = ['Gana: ingresos por publicidad y mejor predicción. Pierde: la privacidad de 8.000 repartidores y 900.000 clientes, y la confianza en la empresa.', 'Gana: despacho más exacto, seguridad en ruta y confianza. Pierde: los ingresos por publicidad por zona y la predicción con trayectorias individuales.', 'Gana: ningún riesgo nuevo. Pierde: las mejoras de tiempos de entrega y terreno frente a Rápido Ejemplo.'];
+  var TITULOS = ['1. Hechos', '2. Partes y dimensiones', '3. Opciones', '4. Marcos', '5. Decisión', '6. Documentar'];
+  var st, paso;
+  function vacio() { return { h: {}, p: {}, d: {}, o: {}, m: {}, rec: -1, c: {}, doc: {} }; }
+  function nf(x) { return Number(x).toLocaleString('es-ES'); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function n(o) { return Object.keys(o).filter(function (k) { return o[k]; }).length; }
+  function riesgoDe(opcion) {
+    var r = RIESGO[opcion].slice();
+    if (opcion === 1) {
+      CONDS.forEach(function (c, i) { if (st.c[i]) Object.keys(c[1]).forEach(function (p) { r[p] -= c[1][p]; }); });
+      r = r.map(function (v) { return Math.max(1, v); });
+    }
+    return r;
+  }
+  function veredicto(op, i) {
+    var v = VEREDICTO[op][i];
+    if (op !== 1) return v;
+    var nc = n(st.c);
+    if (nc >= 5) return v;
+    if (nc === 0) return 'Dudoso';
+    return v === 'Favorece' ? 'Con condiciones' : (v === 'Con condiciones' ? 'Dudoso' : v);
+  }
+  function casilla(grupo, i, texto, tipo) {
+    var id = 'e12-' + grupo + i;
+    return '<label class="e12-op"><input type="' + (tipo || 'checkbox') + '" name="e12-' + grupo + '" id="' + id + '" data-g="' + grupo + '" data-i="' + i + '"' + ((tipo === 'radio' ? st.rec === i : st[grupo][i]) ? ' checked' : '') + '><span>' + esc(texto) + '</span></label>';
+  }
+  function panel() {
+    var h = '';
+    if (paso === 0) h = '<h4>Hechos</h4><p>Marca los hechos que pondrás en la primera página del informe. Un informe empieza por lo que se sabe, no por lo que se opina.</p>' + HECHOS.map(function (t, i) { return casilla('h', i, t); }).join('');
+    if (paso === 1) h = '<h4>Partes afectadas</h4><p>¿A quién nombras en el informe?</p>' + PARTES.map(function (t, i) { return casilla('p', i, t); }).join('') + '<h4>Dimensiones</h4><p>¿Qué capítulos del curso aplicas al caso?</p>' + DIMS.map(function (t, i) { return casilla('d', i, t[0]); }).join('');
+    if (paso === 2) h = '<h4>Opciones</h4><p>¿Cuáles analizas?</p>' + OPS.map(function (t, i) { return casilla('o', i, t); }).join('');
+    if (paso === 3) h = '<h4>Marcos</h4><p>¿Con qué lentes del capítulo 2 miras cada opción?</p>' + MARCOS.map(function (t, i) { return casilla('m', i, t); }).join('');
+    if (paso === 4) h = '<h4>Decisión</h4><p>Elige tu recomendación y, si hace falta, sus condiciones.</p>' + OPS.map(function (t, i) { return casilla('rec', i, t, 'radio'); }).join('') + '<p style="margin-top:8px">Condiciones (valen para la opción 2):</p>' + CONDS.map(function (t, i) { return casilla('c', i, t[0]); }).join('');
+    if (paso === 5) h = '<h4>Documentar</h4><p>¿Qué queda escrito en el informe? Una decisión ética se documenta.</p>' + DOCS.map(function (t, i) { return casilla('doc', i, t); }).join('');
+    $('panel').innerHTML = h;
+    Array.prototype.forEach.call($('panel').querySelectorAll('input'), function (el) {
+      el.addEventListener('change', function () {
+        var g = el.getAttribute('data-g'), i = +el.getAttribute('data-i');
+        if (g === 'rec') st.rec = i; else st[g][i] = el.checked;
+        pintar();
+      });
+    });
+    $('ant').disabled = paso === 0; $('sig').disabled = paso === 5;
+    Array.prototype.forEach.call($('pasos').children, function (b, i) { b.setAttribute('aria-pressed', i === paso ? 'true' : 'false'); });
+  }
+  function pintar() {
+    var op = st.rec >= 0 ? st.rec : 0;
+    var r = riesgoDe(op);
+    $('tit-tab').textContent = 'Riesgo por parte afectada: ' + (st.rec >= 0 ? 'con tu recomendación (' + (st.rec + 1) + ')' : 'si se lanza la propuesta tal cual (aún no recomiendas nada)');
+    $('tab').innerHTML = PARTES.map(function (p, i) {
+      var vista = st.p[i];
+      var v = r[i], cl = v >= 4 ? 'alto' : (v >= 2 ? 'medio' : 'bajo'), et = v >= 4 ? 'alto' : (v >= 2 ? 'medio' : 'bajo');
+      return '<div class="e12-fila"><span>' + esc(p) + '</span><span class="e12-pista">' + (vista ? '<i class="e12-' + cl + '" style="width:' + (Math.max(v, 0.4) * 20) + '%"></i>' : '<span class="e12-sin"></span>') + '</span><em>' + (vista ? et + ' (' + v + ' de 5)' : 'sin analizar') + '</em></div>';
+    }).join('');
+    var fl = [];
+    HECHOS.forEach(function (t, i) { if (!st.h[i] && i < 4) fl.push('Falta el hecho «' + t.toLowerCase() + '»: quien lea el informe puede entender mal la propuesta.'); });
+    PARTES.forEach(function (p, i) { if (!st.p[i]) fl.push('No nombras a «' + p.toLowerCase() + '»: nadie habló por esa parte.'); });
+    DIMS.forEach(function (d, i) { if (!st.d[i]) fl.push('No analizas ' + d[0].toLowerCase() + ': ' + d[1] + '.'); });
+    if (!st.o[2]) fl.push('No consideras no lanzar nada: sin esa opción no hay punto de comparación.');
+    if (!st.o[1]) fl.push('No analizas un camino intermedio: quedan solo los extremos.');
+    if (!st.o[0]) fl.push('No analizas la propuesta original: la dirección preguntará por ella.');
+    var nm = n(st.m);
+    if (nm === 0) fl.push('No aplicas ningún marco: la decisión queda en una opinión.');
+    else if (nm === 1) fl.push('Aplicas un solo marco: el argumento no resiste la mirada de otro (capítulo 2).');
+    if (st.rec === 0) fl.push('Recomiendas la propuesta completa: pierde frente a consecuencias, deberes, contrato y cuidado, y su riesgo se concentra en quienes no eligieron.');
+    if (st.rec === 1) {
+      var nc = n(st.c);
+      if (nc === 0) fl.push('Recomiendas la opción 2 sin condiciones: se parecerá a la 1 en cuanto cambie la presión comercial.');
+      else if (nc < 5) fl.push('Tu opción 2 tiene ' + nc + ' de 7 condiciones: faltan ' + (7 - nc) + ' que podrían bajar el riesgo restante.');
+    }
+    if (st.rec === 2) fl.push('Recomiendas no lanzar nada: es defendible, pero debes explicar cómo atenderás lo que motivó la propuesta (tiempos de entrega, seguridad en ruta).');
+    if (st.rec >= 0 && st.rec !== 1 && n(st.c) > 0) fl.push('Marcaste condiciones, pero solo se aplican a la opción 2.');
+    var nd = n(st.doc);
+    if (nd < 5 && paso === 5) fl.push('Dejas ' + (5 - nd) + ' de 5 elementos sin documentar.');
+    if (!fl.length) fl.push('No quedan riesgos sin señalar: tu informe nombra a todos, compara las tres opciones y documenta la decisión.');
+    $('flags').innerHTML = fl.map(function (t, i) { return '<li' + (fl.length === 1 && t.indexOf('No quedan') === 0 ? ' class="bien"' : '') + '>' + esc(t) + '</li>'; }).join('');
+    $('marcos').innerHTML = st.rec < 0 ? '<div><b>Sin recomendación</b>Elige una opción en el paso 5.</div>' : MARCOS.map(function (m, i) {
+      return '<div class="' + (st.m[i] ? '' : 'no') + '"><b>' + m + '</b>' + (st.m[i] ? veredicto(st.rec, i) : 'no aplicado') + '</div>';
+    }).join('');
+    var pasosHechos = [n(st.h) > 0, n(st.p) > 0 && n(st.d) > 0, n(st.o) > 0, nm > 0, st.rec >= 0, nd > 0].filter(Boolean).length;
+    var msg = 'Llevas ' + nf(pasosHechos) + ' de 6 pasos. ';
+    if (st.rec >= 0) {
+      var nc2 = st.rec === 1 ? n(st.c) : 0;
+      msg += 'Recomiendas la opción ' + (st.rec + 1) + (st.rec === 1 ? ' con ' + nf(nc2) + ' de 7 condiciones' : '') + '. ' + GANA[st.rec] + ' Tu informe deja ' + nf(fl[0].indexOf('No quedan') === 0 ? 0 : fl.length) + ' riesgos o vacíos señalados.';
+    } else msg += 'Aún no recomiendas nada; el tablero muestra el riesgo de lanzar la propuesta tal cual.';
+    $('out').innerHTML = '<span>' + esc(msg) + '</span>';
+  }
+  function ir(p) { paso = Math.max(0, Math.min(5, p)); panel(); pintar(); }
+  function iniciar() { st = vacio(); paso = 0; panel(); pintar(); }
+  TITULOS.forEach(function (t, i) {
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
+    b.addEventListener('click', function () { ir(i); });
+    $('pasos').appendChild(b);
+  });
+  $('ant').addEventListener('click', function () { ir(paso - 1); });
+  $('sig').addEventListener('click', function () { ir(paso + 1); });
+  $('rei').addEventListener('click', iniciar);
+  iniciar();
+})();
+</script>
+</body>
+</html>

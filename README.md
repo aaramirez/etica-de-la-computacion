@@ -4,7 +4,7 @@ Marcos éticos aplicados, ética profesional, propiedad intelectual y licencias 
 
 **Ver en línea:** https://aaramirez.github.io/etica-de-la-computacion/
 
-Este repositorio solo tiene el sitio generado. El curso está en preparación: la tabla de contenido ya está publicada para revisión.
+Este repositorio solo tiene el sitio generado. Curso completo: 12 capítulos con laboratorios interactivos, diagramas y prácticas.
 
 | # | Capítulo |
 |---|---|

@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trabajo y automatización · Ética y sociedad de la computación · Ética y sociedad de la computación</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Marcos éticos aplicados, ética profesional, propiedad intelectual y licencias de software, privacidad y vigilancia, poder de las plataformas, trabajo y automatización, accesibilidad, divulgación de vulnerabilidades y sostenibilidad, con casos reales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous" referrerpolicy="no-referrer">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="trabajo-y-automatizacion">
+<header class="topbar"><a class="brand" href="index.html"><b>Ética</b> y sociedad de la computación</a><span class="eyebrow">Curso visual e interactivo · Computación</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 08 DE 12</span><h1>Trabajo, automatización y economía de plataformas</h1><p class="lede">Wilson Arteaga reparte en moto en San Rafael unas 45 horas a la semana. Nadie le fija un horario ni un jefe le da órdenes, pero una aplicación decide qué pedidos le llegan, mide cuánto tarda, le pone una nota y puede cerrarle la cuenta. Con las cifras de la empresa, una hora suya vale 10,14 USD brutos y 8,84 después de pagar la moto. Este capítulo recorre qué pasa con el trabajo cuando el software lo reemplaza, lo coordina o lo vigila, desde los luditas hasta el algoritmo que asigna pedidos, y pregunta quién debe poder explicar y discutir esas reglas.</p></header>
+<p class="aviso-curado" role="note">El material de Computación está en proceso de curado: puede tener errores.</p>
+<section><h2>De los luditas a hoy: la historia de la automatización y el empleo</h2><div class="prose"><p>Cada vez que una máquina hace una tarea que hacía una persona, aparece la misma pregunta: ¿qué será de quienes la hacían? La respuesta ha sido tan distinta de un caso a otro que conviene mirarla con calma antes de opinar.</p></div><div class="analogia"><b>Imagínalo así</b><p>Piensa en el oficio de calculista. Hace un siglo había personas cuyo trabajo era sumar y multiplicar a mano para una empresa. La calculadora y después la hoja de cálculo acabaron con ese oficio, y a la vez crearon millones de puestos de gente que usa las cifras para decidir. El trabajo total no desapareció; cambió de lugar, de nombre y de dueño. Y a la persona que sumaba a mano, nadie le garantizó un puesto en el lugar nuevo.</p></div><div class="prose"><p>Entre 1811 y 1816, en el centro y el norte de Inglaterra, grupos de tejedores y de otros oficios textiles rompieron telares y máquinas en acciones nocturnas que firmaban con el nombre de un líder imaginario, Ned Ludd. Se los llama <b>luditas</b> (<i>Luddites</i>) y la palabra quedó como insulto contra quien rechaza la tecnología. La historia es más precisa: eran trabajadores calificados que protestaban por salarios, por talleres que saltaban las reglas de aprendizaje del oficio y por productos de baja calidad que abarataban su trabajo; las máquinas eran el blanco porque eran el instrumento. El gobierno respondió con soldados y con la ley de 1812 (<i>Frame-Breaking Act</i>), que castigaba con la muerte romper telares. La lección no es que tuvieran razón en destruir máquinas, sino que el conflicto era sobre quién gana con la máquina y quién paga la transición.</p></div><figure class="fig fig-flujo" id="08-diagrama-1"><div class="lienzo"><svg viewBox="0 0 900 420" style="min-width:780px" role="img" aria-label="Línea de tiempo de la automatización y el empleo: 1811 a 1816, los luditas rompen telares en Inglaterra; 1930, Keynes habla de desempleo tecnológico; 2003, Autor, Levy y Murnane proponen mirar tareas y no empleos; 2013, Frey y Osborne estiman que el 47 % de los empleos de Estados Unidos tiene alto riesgo; 2016, la OCDE estima 9 % con un método por tareas; 2020 y 2021, sentencias en Europa sobre repartidores; 2024, la directiva europea sobre trabajo en plataformas." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="08-diagrama-1-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="08-diagrama-1-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">DOS SIGLOS DE LA MISMA PREGUNTA</text>
+<path d="M30 200L870 200" class="ln" style="stroke-width:3" marker-end="url(#08-diagrama-1-m)"/>
+<circle cx="120" cy="200" r="7" class="caja"/>
+<rect x="55" y="40" width="130" height="130" rx="10" class="c-fis" style="fill-opacity:0.6"/>
+<text x="65" y="62" class="t t-b" text-anchor="start">1811–1816</text>
+<text x="65" y="76" class="t t-s" text-anchor="start">Luditas: tejedores</text>
+<text x="65" y="90" class="t t-s" text-anchor="start">rompen telares en</text>
+<text x="65" y="104" class="t t-s" text-anchor="start">Inglaterra. En</text>
+<text x="65" y="118" class="t t-s" text-anchor="start">1812 romper</text>
+<text x="65" y="132" class="t t-s" text-anchor="start">máquinas se</text>
+<text x="65" y="146" class="t t-s" text-anchor="start">castiga con la</text>
+<text x="65" y="160" class="t t-s" text-anchor="start">muerte.</text>
+<path d="M120 172L120 192" class="ln" style="stroke-width:1.5" marker-end="url(#08-diagrama-1-m)"/>
+<circle cx="260" cy="200" r="7" class="caja"/>
+<rect x="195" y="230" width="130" height="130" rx="10" class="c-tra" style="fill-opacity:0.6"/>
+<text x="205" y="252" class="t t-b" text-anchor="start">1930</text>
+<text x="205" y="266" class="t t-s" text-anchor="start">Keynes: «desempleo</text>
+<text x="205" y="280" class="t t-s" text-anchor="start">tecnológico», un</text>
+<text x="205" y="294" class="t t-s" text-anchor="start">mal temporal.</text>
+<path d="M260 228L260 208" class="ln" style="stroke-width:1.5" marker-end="url(#08-diagrama-1-m)"/>
+<circle cx="400" cy="200" r="7" class="caja"/>
+<rect x="335" y="40" width="130" height="130" rx="10" class="c-apl" style="fill-opacity:0.6"/>
+<text x="345" y="62" class="t t-b" text-anchor="start">2003</text>
+<text x="345" y="76" class="t t-s" text-anchor="start">Autor, Levy y</text>
+<text x="345" y="90" class="t t-s" text-anchor="start">Murnane: se</text>
+<text x="345" y="104" class="t t-s" text-anchor="start">automatizan tareas</text>
+<text x="345" y="118" class="t t-s" text-anchor="start">rutinarias, no</text>
+<text x="345" y="132" class="t t-s" text-anchor="start">empleos enteros.</text>
+<path d="M400 172L400 192" class="ln" style="stroke-width:1.5" marker-end="url(#08-diagrama-1-m)"/>
+<circle cx="540" cy="200" r="7" class="caja"/>
+<rect x="475" y="230" width="130" height="130" rx="10" class="c-red" style="fill-opacity:0.6"/>
+<text x="485" y="252" class="t t-b" text-anchor="start">2013</text>
+<text x="485" y="266" class="t t-s" text-anchor="start">Frey y Osborne: 47</text>
+<text x="485" y="280" class="t t-s" text-anchor="start">% de los empleos</text>
+<text x="485" y="294" class="t t-s" text-anchor="start">de EE. UU. en alto</text>
+<text x="485" y="308" class="t t-s" text-anchor="start">riesgo.</text>
+<path d="M540 228L540 208" class="ln" style="stroke-width:1.5" marker-end="url(#08-diagrama-1-m)"/>
+<circle cx="680" cy="200" r="7" class="caja"/>
+<rect x="615" y="40" width="130" height="130" rx="10" class="c-red" style="fill-opacity:0.6"/>
+<text x="625" y="62" class="t t-b" text-anchor="start">2016</text>
+<text x="625" y="76" class="t t-s" text-anchor="start">OCDE: con un</text>
+<text x="625" y="90" class="t t-s" text-anchor="start">análisis por</text>
+<text x="625" y="104" class="t t-s" text-anchor="start">tareas, un 9 % en</text>
+<text x="625" y="118" class="t t-s" text-anchor="start">promedio.</text>
+<path d="M680 172L680 192" class="ln" style="stroke-width:1.5" marker-end="url(#08-diagrama-1-m)"/>
+<circle cx="820" cy="200" r="7" class="caja"/>
+<rect x="755" y="230" width="130" height="130" rx="10" class="c-enl" style="fill-opacity:0.6"/>
+<text x="765" y="252" class="t t-b" text-anchor="start">2020–24</text>
+<text x="765" y="266" class="t t-s" text-anchor="start">Sentencias y la</text>
+<text x="765" y="280" class="t t-s" text-anchor="start">directiva de la UE</text>
+<text x="765" y="294" class="t t-s" text-anchor="start">sobre trabajo en</text>
+<text x="765" y="308" class="t t-s" text-anchor="start">plataformas.</text>
+<path d="M820 228L820 208" class="ln" style="stroke-width:1.5" marker-end="url(#08-diagrama-1-m)"/>
+<text x="20" y="400" class="t t-s t-m" text-anchor="start">Las dos cifras (47 % y 9 %) miden cosas distintas: ocupaciones enteras o tareas dentro de cada ocupación.</text>
+</svg></div><figcaption><b>Dos siglos de la misma pregunta.</b> Línea de tiempo con seis hitos: los luditas (1811-1816); Keynes y el «desempleo tecnológico» (1930); Autor, Levy y Murnane y el análisis por tareas (2003); Frey y Osborne y su 47 % (2013); la OCDE y su 9 % (2016); y las sentencias y normas sobre trabajo en plataformas (2021 a 2024). Debajo, una nota: el 47 % y el 9 % miden cosas distintas, ocupaciones enteras o tareas dentro de cada ocupación.</figcaption></figure><div class="prose"><p>En 1930 John Maynard Keynes llamó <b>desempleo tecnológico</b> (<i>technological unemployment</i>) al que se produce porque descubrimos formas de ahorrar trabajo más rápido de lo que descubrimos nuevos usos para él, y lo describió como una fase temporal de desajuste, no como una condena. Los datos largos le dan razón en parte: el empleo total no ha caído con cada oleada de máquinas. El economista David Autor, en un artículo de 2015, recuerda un ejemplo útil: en Estados Unidos los cajeros automáticos se multiplicaron desde los años ochenta y, aun así, el número de cajeros de banco no bajó; el oficio cambió, y hoy se dedica más a la atención y a la venta.</p><p>Pero «el empleo total no cae» y «a nadie le pasa nada» son frases muy distintas. Acemoglu y Restrepo estudiaron en Estados Unidos los años 1990 a 2007 y encontraron que, en las zonas más expuestas, cada robot industrial más por cada mil trabajadores se asociaba con menos empleo y menores salarios (cerca de 0,2 puntos porcentuales de empleo y 0,4 % de salario). La transición tiene perdedores concentrados en lugares y oficios concretos, y la compensación no llega sola. El tema de fondo para este curso es ese: no si la tecnología destruye o crea trabajo en promedio, sino quién queda del lado perdedor, quién lo decide y qué se le debe.</p></div></section>
+<section><h2>Qué tareas se automatizan y qué empleos cambian</h2><div class="prose"><p>Durante años se habló de «robots que quitan empleos». Un cambio de mirada, propuesto en 2003 por David Autor, Frank Levy y Richard Murnane, ordena el debate: un empleo es un <b>conjunto de tareas</b>, y lo que se automatiza son tareas. Ellos clasificaron las tareas en dos ejes: <b>rutinarias</b> (<i>routine</i>, se pueden describir con reglas explícitas) o <b>no rutinarias</b>, y <b>cognitivas</b> o <b>manuales</b>. Los computadores sustituyen bien las rutinarias, porque basta con escribir las reglas, y complementan a las no rutinarias de análisis y de trato.</p></div><figure class="fig fig-esquema" id="08-diagrama-2"><div class="lienzo"><svg viewBox="0 0 900 450" style="min-width:780px" role="img" aria-label="Matriz de tareas de Autor, Levy y Murnane aplicada a la app de reparto. Dos ejes: tareas rutinarias o no rutinarias, cognitivas o manuales. Cognitivas rutinarias, como conciliar pagos o clasificar reseñas simples, son las más fáciles de automatizar. Cognitivas no rutinarias, como diseñar el algoritmo de asignación o negociar con un restaurante, se complementan con el software. Manuales rutinarias, como armar pedidos en una cocina industrial, se automatizan con máquinas. Manuales no rutinarias, como conducir una moto entre el tráfico y entregar en una puerta, son difíciles de automatizar hoy." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="08-diagrama-2-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="08-diagrama-2-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">SE AUTOMATIZAN TAREAS, NO EMPLEOS</text>
+<text x="250" y="62" class="t t-xs t-b t-m" text-anchor="middle">RUTINARIAS (reglas claras)</text>
+<text x="675" y="62" class="t t-xs t-b t-m" text-anchor="middle">NO RUTINARIAS (juicio, contexto)</text>
+<text x="14" y="160" class="t t-xs t-b t-m" text-anchor="middle" transform="rotate(-90 14 160)">COGNITIVAS</text>
+<text x="14" y="340" class="t t-xs t-b t-m" text-anchor="middle" transform="rotate(-90 14 340)">MANUALES</text>
+<rect x="50" y="72" width="400" height="160" rx="10" class="c-red" style="fill-opacity:0.6"/>
+<text x="60" y="94" class="t t-b" text-anchor="start">Conciliar pagos, clasificar reseñas simples</text>
+<text x="60" y="108" class="t t-s" text-anchor="start">Reglas explícitas y datos digitales: el software ya hace buena</text>
+<text x="60" y="122" class="t t-s" text-anchor="start">parte. Cambia el puesto de quien las hacía.</text>
+<rect x="470" y="72" width="410" height="160" rx="10" class="c-tra" style="fill-opacity:0.6"/>
+<text x="480" y="94" class="t t-b" text-anchor="start">Diseñar la asignación, negociar con un restaurante</text>
+<text x="480" y="108" class="t t-s" text-anchor="start">Juicio y trato con personas. El software ayuda (datos, simulación)</text>
+<text x="480" y="122" class="t t-s" text-anchor="start">y a veces aumenta el valor del trabajo.</text>
+<rect x="50" y="250" width="400" height="160" rx="10" class="c-enl" style="fill-opacity:0.6"/>
+<text x="60" y="272" class="t t-b" text-anchor="start">Armar pedidos en una cocina industrial</text>
+<text x="60" y="286" class="t t-s" text-anchor="start">Movimientos repetidos en un entorno controlado: se automatiza con</text>
+<text x="60" y="300" class="t t-s" text-anchor="start">máquinas donde el costo lo permite.</text>
+<rect x="470" y="250" width="410" height="160" rx="10" class="c-apl" style="fill-opacity:0.6"/>
+<text x="480" y="272" class="t t-b" text-anchor="start">Repartir en moto entre el tráfico</text>
+<text x="480" y="286" class="t t-s" text-anchor="start">Percepción, equilibrio y trato en la puerta: difícil de</text>
+<text x="480" y="300" class="t t-s" text-anchor="start">automatizar hoy. Lo que se automatiza es la coordinación, no la</text>
+<text x="480" y="314" class="t t-s" text-anchor="start">entrega.</text>
+<text x="30" y="436" class="t t-s t-m" text-anchor="start">La pregunta útil no es «¿se va a automatizar este empleo?» sino «¿qué tareas de este empleo, y quién gana con el cambio?»</text>
+</svg></div><figcaption><b>Se automatizan tareas, no empleos.</b> Una matriz de dos por dos con ejemplos de la empresa del curso. Cognitivas rutinarias: conciliar pagos o clasificar reseñas simples. Cognitivas no rutinarias: diseñar la asignación o negociar con un restaurante. Manuales rutinarias: armar pedidos en una cocina industrial. Manuales no rutinarias: repartir en moto entre el tráfico, difícil de automatizar hoy. La pregunta útil es qué tareas cambian y quién gana con el cambio.</figcaption></figure><div class="prose"><p>Con ese marco se entienden estimaciones que parecen contradecirse. En 2013 Carl Frey y Michael Osborne, de Oxford, estimaron que el 47 % de los empleos de Estados Unidos tenía un riesgo alto de automatizarse en una o dos décadas. En 2016 Melanie Arntz, Terry Gregory y Ulrich Zierahn, para la OCDE (Organización para la Cooperación y el Desarrollo Económicos), partieron de las tareas dentro de cada empleo y estimaron que solo cerca del 9 % de los empleos de la OCDE tiene un riesgo alto, porque la mayoría de los empleos mezcla tareas fáciles y difíciles de automatizar. Ninguna cifra es una predicción: son medidas de <b>exposición</b> (cuánto de un empleo se podría automatizar técnicamente), que no dicen si se hará, ni cuándo, ni qué pasará con quien lo hacía.</p><p>En Reparto Ejemplo se ve claro. La asignación de pedidos, que en 2019 la hacían a mano dos personas con un mapa y un teléfono, hoy la hace un algoritmo: esa tarea cambió de manos. Los chats de soporte resuelven por reglas las consultas simples y pasan a una persona las difíciles, de modo que el puesto de soporte ahora es más complejo y de menos gente. En cambio entregar un pedido en una puerta, con el tráfico y el trato, sigue siendo humano. Lo que sí se automatizó fue la <b>coordinación</b> de quien reparte, y de ahí sale el resto del capítulo.</p><p>Para quien desarrolla hay una decisión de diseño con peso ético, y es que un mismo avance técnico puede <b>sustituir</b> (el sistema hace la tarea, la persona sobra) o <b>aumentar</b> (el sistema ayuda y la persona hace más y mejor). Elegir entre las dos rara vez es técnico: depende de quién paga el sistema y de qué se mide como éxito. Y quien automatiza una tarea ajena carga con una pregunta: ¿se consultó a las personas que la hacen y se pensó qué será de ellas?</p></div></section>
+<section><h2>Trabajo por plataforma: repartidores, conductores y trabajadores independientes</h2><div class="prose"><p>Wilson aparece en la app «Reparto Ejemplo Socio» como <b>socio independiente</b>: usa su propia moto, elige cuándo conectarse y paga su combustible y su mantenimiento. Es la figura del <b>trabajador de plataforma</b> (<i>platform worker</i> o <i>gig worker</i>, de <i>gig</i>, un trabajo por encargo). Los defensores del modelo destacan la <b>flexibilidad</b>: entrar y salir cuando quieras, trabajar para varias apps y no tener horarios. Los críticos señalan el <b>control</b>: la aplicación decide qué trabajo recibes, lo mide y te desactiva, y a la vez los costos y los riesgos del trabajo (la moto, un accidente, los días sin pedidos) los carga el trabajador. La discusión de fondo es de clasificación: ¿es un trabajador independiente o dependiente?</p><p>Con las cifras del curso, esto es lo que produce una hora de Wilson. Cada pedido medio paga 1,80 USD de base más 0,45 USD por km sobre 3,2 km, o sea 3,24 USD, y la propina media es de 1,10 USD entre el 60 % de los pedidos que la llevan, o 0,66 USD por pedido; con 2,6 pedidos por hora, son 8,42 USD sin propina y 10,14 con ella. La moto le cuesta 0,10 USD por km recorrido, y como además de los 3,2 km con el cliente hace 1,8 km en vacío por pedido, cada pedido le cuesta 0,50 USD: 1,30 USD por hora. Le quedan 8,84 USD por hora, antes de impuestos, seguros, mantenimiento mayor y el tiempo sin pedidos. En una semana de 45 horas son unos 397,80 USD netos. El cliente medio paga 17,00 USD por el pedido (14,50 de comida y 2,50 de envío) y el restaurante se queda con 10,87 USD después de la comisión del 25 %.</p></div><figure class="fig fig-comparacion" id="08-diagrama-4"><div class="lienzo"><svg viewBox="0 0 900 400" style="min-width:780px" role="img" aria-label="Anatomía de una hora de trabajo de Wilson Arteaga con las cifras del curso: 2,6 pedidos por hora. Pago base 4,68 USD, pago por kilómetro 3,74 USD, propina 1,72 USD: ingreso bruto de 10,14 USD por hora (8,42 sin propina). Costo de la moto 1,30 USD por hora, por 13 km recorridos a 0,10 USD. Neto: 8,84 USD por hora, antes de impuestos, seguros, mantenimiento mayor y tiempo sin pedidos." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="08-diagrama-4-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="08-diagrama-4-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">UNA HORA DE WILSON: DE 10,14 USD BRUTOS A 8,84 NETOS</text>
+<text x="20" y="66" class="t t-b" text-anchor="start">Pago base</text>
+<text x="20" y="81" class="t t-s t-m" text-anchor="start">2,6 × 1,80</text>
+<rect x="190" y="54" width="243.35999999999999" height="32" rx="4" class="c-apl" style="fill-opacity:0.75"/>
+<text x="441.36" y="75" class="t t-b" text-anchor="start">4,68 USD</text>
+<text x="20" y="116" class="t t-b" text-anchor="start">Pago por km</text>
+<text x="20" y="131" class="t t-s t-m" text-anchor="start">2,6 × 0,45 × 3,2</text>
+<rect x="433.36" y="104" width="194.68800000000002" height="32" rx="4" class="c-tra" style="fill-opacity:0.75"/>
+<text x="636.048" y="125" class="t t-b" text-anchor="start">3,74 USD</text>
+<text x="20" y="166" class="t t-b" text-anchor="start">Propina</text>
+<text x="20" y="181" class="t t-s t-m" text-anchor="start">2,6 × 0,60 × 1,10</text>
+<rect x="628.048" y="154" width="89.232" height="32" rx="4" class="c-enl" style="fill-opacity:0.75"/>
+<text x="725.28" y="175" class="t t-b" text-anchor="start">1,72 USD</text>
+<text x="20" y="216" class="t t-b" text-anchor="start">Ingreso bruto</text>
+<text x="20" y="231" class="t t-s t-m" text-anchor="start">suma</text>
+<rect x="190" y="204" width="527.28" height="32" rx="4" class="c-fis" style="fill-opacity:0.75"/>
+<text x="725.28" y="225" class="t t-b" text-anchor="start">10,14 USD</text>
+<text x="20" y="266" class="t t-b" text-anchor="start">Moto</text>
+<text x="20" y="281" class="t t-s t-m" text-anchor="start">2,6 × 5,0 km × 0,10</text>
+<rect x="649.6800000000001" y="254" width="67.60000000000001" height="32" rx="4" class="c-red" style="fill-opacity:0.75"/>
+<text x="725.2800000000001" y="275" class="t t-b" text-anchor="start">−1,30 USD</text>
+<text x="20" y="316" class="t t-b" text-anchor="start">Neto</text>
+<text x="20" y="331" class="t t-s t-m" text-anchor="start">bruto − moto</text>
+<rect x="190" y="304" width="459.68" height="32" rx="4" class="c-fis" style="fill-opacity:0.75"/>
+<text x="657.6800000000001" y="325" class="t t-b" text-anchor="start">8,84 USD</text>
+<text x="20" y="372" class="t t-s t-m" text-anchor="start">Cada pedido: 5,0 km recorridos (3,2 con el cliente y 1,8 en vacío). Sin contar impuestos, seguro ni mantenimiento mayor.</text>
+</svg></div><figcaption><b>Una hora de Wilson, de 10,14 USD brutos a 8,84 netos.</b> Barras horizontales que se acumulan: pago base 4,68 USD (2,6 pedidos por 1,80), pago por kilómetro 3,74 USD (2,6 por 0,45 por 3,2), propina 1,72 USD (2,6 por 0,66), ingreso bruto de 10,14 USD, menos 1,30 USD de moto (2,6 pedidos por 5,0 km por 0,10) y neto de 8,84 USD por hora.</figcaption></figure><div class="prose"><p>La propina muestra por qué las reglas pesan. En el <a href="02-marcos-eticos.html">capítulo 2</a> se analiza el dilema de una garantía de 5,00 USD por pedido en la que la propina cuenta: si la propina cuenta, la empresa pone menos, y la del cliente le ahorra dinero a la empresa. Aquí solo se retiene la consecuencia sobre el ingreso: con la garantía que cuenta la propina Wilson ganaría 11,83 USD por hora netos, con una garantía que no la cuenta, 13,42; sin garantía, como hoy, 8,84, y subiendo el pago base a 2,40 con la propina encima, 10,40. El tablero de más abajo los reproduce.</p><p>Los tribunales y las leyes han empezado a tomar partido en la clasificación, y los resultados no coinciden, así que se cuentan como ejemplos de varios países, sin dar asesoría legal:</p><ul><li>En el <b>Reino Unido</b>, en febrero de 2021 la Corte Suprema decidió en <i>Uber contra Aslam</i> que los conductores eran <i>workers</i>, una categoría intermedia con derecho al salario mínimo y a vacaciones pagadas, y que su tiempo de trabajo incluía el que pasaban conectados y disponibles.</li><li>En <b>España</b>, la Corte Suprema declaró en septiembre de 2020 que los repartidores de una plataforma eran empleados, y en 2021 una ley (el Real Decreto-ley 9/2021, la «Ley Rider») estableció la presunción de que lo son y dio a los representantes de los trabajadores derecho a conocer las reglas de los algoritmos que los afectan.</li><li>En <b>California</b>, la Proposición 22 (2020) mantuvo a los conductores y repartidores de apps como contratistas independientes, con algunos beneficios mínimos; su validez fue respaldada por la Corte Suprema del estado en 2024.</li><li>En <b>Chile</b>, la Ley 21.431 de 2022 creó un régimen para el trabajo en plataformas, con una figura para trabajadores dependientes y otra para independientes.</li><li>En la <b>Unión Europea</b> (UE), la Directiva (UE) 2024/2831 establece una presunción de relación laboral cuando la plataforma dirige y controla el trabajo, y fija reglas de gestión algorítmica; el plazo de los Estados miembros para incorporarla era el 2 de diciembre de 2026.</li></ul></div><div class="practica"><div class="practica-title"><span class="tag">En la terminal</span><h3>Calcula el ingreso por hora de un repartidor y mira qué cambia con cada regla</h3></div><p>Con Python vas a reproducir la cuenta de Wilson y a cambiar el pago, la distancia o la garantía. Guarda el programa como <code>tablero.py</code>; usa solo la biblioteca estándar.</p><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">base, por_km, dist = 1.80, 0.45, 3.2</span>
+<span class="ln">ped_h, costo_km, vacio = 2.6, 0.10, 1.8</span>
+<span class="ln">propinas = [(0.0, .40), (0.5, .21), (1.0, .21), (1.5, .09), (2.0, .06), (3.0, .03)]</span>
+<span class="ln">pago = base + por_km * dist</span>
+<span class="ln">prop = sum(t * q for t, q in propinas)</span>
+<span class="ln">moto = (dist + vacio) * costo_km</span>
+<span class="ln">print("pago", round(pago, 2), "propina", round(prop, 2))</span>
+<span class="ln">print("bruto/h", round(ped_h * (pago + prop), 2), "neto/h", round(ped_h * (pago + prop - moto), 2))</span>
+<span class="ln">cuenta = sum(q * max(5, pago + t) for t, q in propinas)</span>
+<span class="ln">print("garantia 5,00 que cuenta la propina, neto/h", round(ped_h * (cuenta - moto), 2))</span></code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><p class="cmd-nota">Windows (PowerShell)</p><div class="cmd-l"><code>python tablero.py</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>python3 tablero.py</code><button type="button" class="copiar">Copiar</button></div></div></div><ol class="steps"><li><span>Anota el pago por pedido, la propina por pedido y el ingreso bruto y neto por hora.</span></li><li><span>Cambia <code>ped_h</code> a 2.0 (una hora lenta) y a 3.2 (una hora buena) y mira el neto.</span></li><li><span>Cambia <code>vacio</code> a 3.0 (más kilómetros sin pedido) y mira cuánto baja el neto.</span></li></ol><p><b>Qué observar:</b> con los valores dados salen 3,24 de pago, 0,66 de propina, 10,14 USD brutos y 8,84 netos por hora, y 11,83 con la garantía que cuenta la propina. Una hora lenta (con menos pedidos por hora) baja el neto con más fuerza que cualquier cambio de céntimos en el pago por km: el riesgo de la hora vacía lo carga el repartidor, no la plataforma.</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Mira cómo califica una organización independiente el trabajo en plataformas</h3></div><p>Abre <code>https://fair.work</code>, el sitio de Fairwork, un proyecto de investigación de la Universidad de Oxford y del Centro de Ciencias Sociales de Berlín (WZB) que evalúa plataformas con cinco principios: pago justo, condiciones justas, contratos justos, gestión justa y representación justa. Entra a las calificaciones por país y elige un país y una plataforma de reparto o de transporte. No hace falta registro.</p><ol class="steps"><li><span>Lee los cinco principios y cuál es la puntuación de la plataforma en cada uno.</span></li><li><span>Lee el resumen de qué puntos obtuvo y por qué, y qué evidencia se cita.</span></li><li><span>Compara con las cuentas de Wilson: ¿qué principios toca el pago por hora y cuáles la nota o la desactivación?</span></li></ol><p><b>Qué observar:</b> los principios de pago y de gestión son los que más cuestan: pagar al menos el salario mínimo local después de los costos del trabajador, y explicar y permitir apelar las decisiones. El sitio cubre muchos países y cambia con el tiempo, así que el resultado varía.</p></div></section>
+<section><h2>Gestión por algoritmo: asignar, calificar y desactivar</h2><div class="prose"><p>Un jefe humano asigna tareas, supervisa, evalúa y despide. En una plataforma esas funciones las hace el software, y la expresión que se usa es <b>gestión por algoritmo</b> (<i>algorithmic management</i>): sistemas que asignan trabajo, miden el desempeño y deciden sobre las personas con poca intervención humana. Rosenblat y Stark, en un estudio de 2016 con conductores de Uber, describieron la <b>asimetría de información</b> (<i>information asymmetry</i>): la plataforma sabe todo de cada trabajador y el trabajador casi nada de las reglas que lo gobiernan.</p><p>La gestión por algoritmo tiene cuatro pasos que se alimentan. <b>Asignar</b>: elegir quién recibe cada pedido. <b>Medir</b>: registrar tiempos, aceptación, cancelaciones, quejas y, en la app de repartidores, la ubicación cada 5 s. <b>Calificar</b>: resumir todo en una puntuación. <b>Desactivar</b>: suspender o cerrar la cuenta bajo un umbral. Y se refuerzan: quien puntúa mejor recibe más pedidos, y con más pedidos tiene más ocasiones de mejorar su puntuación.</p></div><figure class="fig fig-flujo" id="08-diagrama-3"><div class="lienzo"><svg viewBox="0 0 900 470" style="min-width:780px" role="img" aria-label="Ciclo de la gestión por algoritmo en la app de repartidores: asignar pedidos, medir el desempeño, calificar con una puntuación y, si baja de un umbral, desactivar la cuenta. Una flecha devuelve la calificación a la asignación: quien tiene mejor puntuación recibe más pedidos. Debajo de cada paso, la pregunta de justicia: con qué criterio, qué se mide y qué no controla el repartidor, quién puede ver y explicar la puntuación y si hay una revisión humana antes de desactivar." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="08-diagrama-3-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="08-diagrama-3-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">ASIGNAR → MEDIR → CALIFICAR → DESACTIVAR</text>
+<rect x="20" y="50" width="200" height="140" rx="10" class="c-apl" style="fill-opacity:0.6"/>
+<text x="30" y="72" class="t t-b" text-anchor="start">1. Asignar</text>
+<text x="30" y="86" class="t t-s" text-anchor="start">El algoritmo elige quién</text>
+<text x="30" y="100" class="t t-s" text-anchor="start">recibe cada pedido: más</text>
+<text x="30" y="114" class="t t-s" text-anchor="start">cercano, mejor puntuación, o</text>
+<text x="30" y="128" class="t t-s" text-anchor="start">por turnos.</text>
+<rect x="240" y="50" width="200" height="140" rx="10" class="c-tra" style="fill-opacity:0.6"/>
+<text x="250" y="72" class="t t-b" text-anchor="start">2. Medir</text>
+<text x="250" y="86" class="t t-s" text-anchor="start">Registra aceptación, tiempos,</text>
+<text x="250" y="100" class="t t-s" text-anchor="start">cancelaciones, quejas del</text>
+<text x="250" y="114" class="t t-s" text-anchor="start">cliente y la ruta GPS cada 5</text>
+<text x="250" y="128" class="t t-s" text-anchor="start">s.</text>
+<rect x="460" y="50" width="200" height="140" rx="10" class="c-red" style="fill-opacity:0.6"/>
+<text x="470" y="72" class="t t-b" text-anchor="start">3. Calificar</text>
+<text x="470" y="86" class="t t-s" text-anchor="start">Resume todo en una puntuación</text>
+<text x="470" y="100" class="t t-s" text-anchor="start">o un ranking que decide el</text>
+<text x="470" y="114" class="t t-s" text-anchor="start">próximo pedido.</text>
+<rect x="680" y="50" width="200" height="140" rx="10" class="c-fis" style="fill-opacity:0.6"/>
+<text x="690" y="72" class="t t-b" text-anchor="start">4. Desactivar</text>
+<text x="690" y="86" class="t t-s" text-anchor="start">Bajo un umbral, la cuenta se</text>
+<text x="690" y="100" class="t t-s" text-anchor="start">suspende o se cierra, a veces</text>
+<text x="690" y="114" class="t t-s" text-anchor="start">sin explicación.</text>
+<path d="M220 120L240 120" class="ln" style="stroke-width:2" marker-end="url(#08-diagrama-3-m)"/>
+<path d="M440 120L460 120" class="ln" style="stroke-width:2" marker-end="url(#08-diagrama-3-m)"/>
+<path d="M660 120L680 120" class="ln" style="stroke-width:2" marker-end="url(#08-diagrama-3-m)"/>
+<path d="M780 50L780 36L120 36L120 48" class="ln" style="stroke-width:2;stroke:var(--warm);stroke-dasharray:5 4" marker-end="url(#08-diagrama-3-w)"/>
+<text x="450" y="32" class="t t-s k-warm" text-anchor="middle">quien puntúa mejor recibe más pedidos: la ventaja se acumula</text>
+<rect x="20" y="215" width="200" height="100" rx="10" class="caja"/>
+<text x="30" y="235" class="t t-s" text-anchor="start">¿Con qué criterio se reparte?</text>
+<text x="30" y="249" class="t t-s" text-anchor="start">¿Lo conoce el repartidor?</text>
+<text x="30" y="263" class="t t-s" text-anchor="start">¿Reparte la mala suerte de</text>
+<text x="30" y="277" class="t t-s" text-anchor="start">manera pareja?</text>
+<path d="M120 190L120 213" class="ln" style="stroke-width:1.5;stroke-dasharray:5 4" marker-end="url(#08-diagrama-3-m)"/>
+<rect x="240" y="215" width="200" height="100" rx="10" class="caja"/>
+<text x="250" y="235" class="t t-s" text-anchor="start">¿Qué se mide que el repartidor</text>
+<text x="250" y="249" class="t t-s" text-anchor="start">no controla (lluvia, un</text>
+<text x="250" y="263" class="t t-s" text-anchor="start">restaurante lento, una</text>
+<text x="250" y="277" class="t t-s" text-anchor="start">dirección mala)?</text>
+<path d="M340 190L340 213" class="ln" style="stroke-width:1.5;stroke-dasharray:5 4" marker-end="url(#08-diagrama-3-m)"/>
+<rect x="460" y="215" width="200" height="100" rx="10" class="caja"/>
+<text x="470" y="235" class="t t-s" text-anchor="start">¿Puede ver su puntuación y por</text>
+<text x="470" y="249" class="t t-s" text-anchor="start">qué bajó? ¿Un día de</text>
+<text x="470" y="263" class="t t-s" text-anchor="start">enfermedad o una huelga cuenta</text>
+<text x="470" y="277" class="t t-s" text-anchor="start">como falta?</text>
+<path d="M560 190L560 213" class="ln" style="stroke-width:1.5;stroke-dasharray:5 4" marker-end="url(#08-diagrama-3-m)"/>
+<rect x="680" y="215" width="200" height="100" rx="10" class="caja"/>
+<text x="690" y="235" class="t t-s" text-anchor="start">¿Una persona revisa antes de</text>
+<text x="690" y="249" class="t t-s" text-anchor="start">cerrar la cuenta? ¿Hay plazo y</text>
+<text x="690" y="263" class="t t-s" text-anchor="start">vía de apelación?</text>
+<path d="M780 190L780 213" class="ln" style="stroke-width:1.5;stroke-dasharray:5 4" marker-end="url(#08-diagrama-3-m)"/>
+<rect x="20" y="340" width="860" height="80" rx="10" class="c-fis" style="fill-opacity:0.35"/>
+<text x="30" y="362" class="t t-b" text-anchor="start">Las reglas son condiciones de trabajo</text>
+<text x="30" y="376" class="t t-s" text-anchor="start">Una puntuación que decide quién trabaja y quién no funciona como un contrato no escrito. Por eso la Directiva (UE) 2024/2831 y el artículo 22</text>
+<text x="30" y="390" class="t t-s" text-anchor="start">del RGPD piden información, intervención humana y posibilidad de impugnar las decisiones automatizadas que afecten gravemente a una persona.</text>
+</svg></div><figcaption><b>Asignar, medir, calificar, desactivar.</b> Cuatro pasos en fila y una flecha de retorno: la calificación decide la próxima asignación y la ventaja se acumula. Debajo de cada paso, su pregunta de justicia: con qué criterio se reparte, qué se mide que el repartidor no controla, si puede ver y entender su puntuación (y si un día de enfermedad cuenta como falta) y si una persona revisa antes de cerrar una cuenta. Al pie, el criterio: las reglas son condiciones de trabajo.</figcaption></figure><div class="prose"><p>Hay tres reglas de asignación comunes, y cada una reparte distinto. <b>Al más cercano</b>: minimiza el tiempo de entrega y los kilómetros en vacío de la flota, pero favorece a quienes están en el centro. <b>Al de mejor calificación</b>: premia a quien cumple, pero amplifica pequeñas diferencias de nota (que pueden venir de la zona, no del esfuerzo). <b>Por turnos</b>: reparte parejo, a costa de eficiencia. Ninguna es neutral, y elegir es una decisión de valores: ¿se busca la entrega más rápida, la mayor producción de la flota o un ingreso más parejo?</p><p>El laboratorio pone a Wilson en una flota simulada de 12 repartidores con 31,2 pedidos por hora que repartir. Con las cifras del curso y la asignación al más cercano, Wilson gana 8,84 USD por hora, la mediana de la flota, y el mejor gana 3,1 veces lo del peor (de 4,32 a 13,57 USD por hora). Si el sistema asigna por calificación, Wilson baja a 7,60 USD por hora y la brecha entre el mejor y el peor es de 17 veces (de 1,28 a 22,00): una diferencia de décimas en la nota se vuelve una diferencia enorme de ingreso. Con turnos, todos ganan entre 8,63 y 9,05. Y si se desactiva a quien tenga menos de 4,80, cinco de los doce quedan fuera de la plataforma, y los siete que se quedan ganan más porque el trabajo se reparte entre menos personas (el modelo supone una demanda fija).</p></div><div class="lab" id="08-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>El tablero del repartidor: cambia las reglas de asignación y de tarifa de la app y mira el ingreso por hora y la carga de cada repartidor</h3></div><p class="hint">Mueve el pago base y el pago por km, cambia la regla de asignación (al más cercano, por calificación o por turnos), la garantía por pedido (ninguna, que cuente la propina o que no la cuente), el umbral de desactivación y la revisión humana. Mira el ingreso neto por hora y los kilómetros por hora de cada uno de los 12 repartidores, qué pasa con Wilson (el sexto) y una semana simulada suya con una semilla.</p><style>
+[id="08-lab-1"] .p08-fila{display:grid;grid-template-columns:minmax(70px,96px) 1fr minmax(120px,auto);gap:8px;align-items:center;font:500 .8rem var(--f-display);color:var(--ink)}
+[id="08-lab-1"] .p08-fila.w{font-weight:700}
+[id="08-lab-1"] .p08-bar{height:14px;border-radius:7px;background:var(--paper);border:1px solid var(--line);overflow:hidden}
+[id="08-lab-1"] .p08-bar i{display:block;height:100%;background:var(--c-enl);transition:width .2s}
+[id="08-lab-1"] .p08-fila.w .p08-bar i{background:var(--accent)}
+[id="08-lab-1"] .p08-fila.off .p08-bar i{background:var(--warm)}
+[id="08-lab-1"] .p08-fila.off{color:var(--warm)}
+[id="08-lab-1"] .p08-num{font:500 .78rem var(--f-mono);color:var(--muted);text-align:right;white-space:nowrap}
+[id="08-lab-1"] .p08-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:8px}
+[id="08-lab-1"] .p08-card{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--paper);font:400 .85rem var(--f-body);display:grid;gap:2px}
+[id="08-lab-1"] .p08-card b{font:700 .78rem var(--f-display);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+[id="08-lab-1"] .p08-sub{font:700 .78rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+[id="08-lab-1"] .p08-chk{display:flex;gap:8px;align-items:center;font:600 .82rem var(--f-display);color:var(--muted)}
+@media (prefers-reduced-motion:reduce){[id="08-lab-1"] .p08-bar i{transition:none}}
+@media (max-width:520px){[id="08-lab-1"] .p08-fila{grid-template-columns:60px 1fr;} [id="08-lab-1"] .p08-num{grid-column:1/-1;text-align:left}}
+</style>
+<p class="hint">El tablero de Wilson Arteaga y sus 11 compañeros de zona. Cada hora llegan 31,2 pedidos a repartir entre quienes estén activos (2,6 por persona en promedio). Cambia las reglas de la app y mira el ingreso por hora de cada uno. Cifras del curso: 3,2 km por pedido, 1,8 km en vacío en promedio, moto a 0,10 USD por km, propina media de 1,10 USD entre el 60 % de los pedidos que la llevan (0,66 USD por pedido). Opción (d) del capítulo 2: sube el pago base a 2,40. Los repartidores R1 a R12 son una flota simulada; Wilson es el R6.</p>
+<div class="ctls">
+  <div class="ctl"><label for="p08-base">Pago base por pedido (USD)</label><output id="p08-baseo">1,80</output><input type="range" id="p08-base" min="1" max="3" step="0.05" value="1.8"></div>
+  <div class="ctl"><label for="p08-km">Pago por km (USD)</label><output id="p08-kmo">0,45</output><input type="range" id="p08-km" min="0.2" max="0.8" step="0.01" value="0.45"></div>
+</div>
+<div class="opciones">
+  <label>Regla de asignación
+    <select id="p08-regla">
+      <option value="cerca">Al más cercano (hoy)</option>
+      <option value="nota">Al de mejor calificación</option>
+      <option value="turno">Por turnos, parejo</option>
+    </select></label>
+  <label>Garantía por pedido (cap. 2)
+    <select id="p08-gar">
+      <option value="no">Ninguna (hoy)</option>
+      <option value="cuenta">5,00 USD, cuenta la propina</option>
+      <option value="suma">5,00 USD, propina encima</option>
+    </select></label>
+  <label>Desactivar si la calificación baja de
+    <select id="p08-umb">
+      <option value="0">Nunca</option>
+      <option value="4.6">4,60</option>
+      <option value="4.7">4,70</option>
+      <option value="4.8">4,80</option>
+      <option value="4.85">4,85</option>
+    </select></label>
+</div>
+<label class="p08-chk"><input type="checkbox" id="p08-ape"> Revisión humana: se restituye a quien quedó a 0,10 puntos o menos del umbral</label>
+<div class="btns">
+  <button type="button" id="p08-sem">Otra semana de Wilson</button>
+  <button type="button" id="p08-rei">Reiniciar</button>
+</div>
+<div class="p08-sub">Ingreso neto por hora de cada repartidor (después de la moto)</div>
+<div id="p08-filas"></div>
+<div class="p08-cards" id="p08-cards"></div>
+<div class="readout texto" id="p08-out" aria-live="polite"></div>
+<p class="hint">El «neto» descuenta solo el costo por km de la moto; no incluye impuestos, seguros, mantenimiento mayor, ni las horas conectado sin pedido. La semana simulada usa una semilla y muestra que el promedio esconde mucha variación.</p></div><div class="prose"><p>Un laboratorio de decisión no tiene una única respuesta correcta; sí tiene respuestas con razones. Los cinco marcos del <a href="02-marcos-eticos.html">capítulo 2</a> leen el tablero de maneras distintas. Las <b>consecuencias</b> suman: ¿qué regla da el mayor ingreso total, y a costa de cuánta desigualdad? Los <b>deberes</b> preguntan si a Wilson se le trata como un fin y no solo como un recurso, es decir si se le informa y se le puede escuchar. La <b>virtud</b> mira la justicia y la honestidad de quien diseña el sistema. El <b>contrato</b> invita al velo: si no supieras cuál de los 12 repartidores del laboratorio serás, ¿qué regla de asignación elegirías? El <b>cuidado</b> mira a la persona vulnerable: el repartidor que enferma, el que vive lejos del centro.</p></div><div class="ml"><b>En la práctica</b><p><b>El cambio de asignación.</b> Rubén Mejía, que empezó repartiendo él mismo en bicicleta, propuso asignar por calificación para premiar a los mejores. El equipo de datos simuló la regla con la flota de una ciudad y mostró que la diferencia de ingreso entre el mejor y el peor repartidor pasaba de 3 a 17 veces. Una desarrolladora preguntó de dónde venía la nota de quienes estaban en la cola. Venía en buena parte de la zona: los de barrios lejanos reciben peores notas porque sus entregas tardan más. Rubén propuso corregir la nota por distancia y publicar la regla en la app. Adriana Castillo, la directora de tecnología, agregó un panel donde cada repartidor ve su puntuación y cómo se calculó. Acordaron probarlo con un grupo de repartidores antes de lanzarlo.</p></div><div class="caso"><b>Un caso real</b><p>En diciembre de 2020 un tribunal de Bolonia decidió, a pedido de sindicatos, que el sistema de una plataforma de reparto (llamado «Frank») discriminaba indirectamente, porque penalizaba por igual a quien cancelaba una franja horaria por un capricho y a quien lo hacía por enfermedad o por ejercer su derecho de huelga, que están protegidos; la empresa dijo que era un modelo de reserva de turnos que ya no usaba en Italia. En julio de 2021 la autoridad italiana de protección de datos multó con 2,6 millones de euros a Foodinho, filial de Glovo, y le ordenó cambiar el modo en que gestionaba a los repartidores: encontró que el sistema de puntuación podía discriminar y que no había forma real de impugnar sus decisiones. Se apoyó en el artículo 22 del Reglamento General de Protección de Datos (RGPD), que protege contra las decisiones basadas únicamente en tratamiento automatizado que produzcan efectos significativos, y exige intervención humana, expresar el punto de vista y poder impugnar.</p></div></section>
+<section><h2>Vigilancia laboral y teletrabajo</h2><div class="prose"><p>La gestión por algoritmo se alimenta de medición. La app de repartidores envía la ubicación cada 5 s mientras la persona está conectada, y de ahí salen los tiempos, las rutas y las notas. El mismo principio se ha extendido a las oficinas: los programas de monitoreo de empleados, a veces llamados <i>bossware</i>, registran tiempo en aplicaciones, pulsaciones de teclado, movimientos del ratón y capturas de pantalla, y los usan para calcular una «puntuación de productividad». La pandemia aceleró su adopción con el teletrabajo. Los almacenes y los vehículos añaden cámaras y sensores.</p><p>La pregunta ética no es si medir es malo, sino cuándo es proporcionado. Hay una medición que ayuda (saber dónde está un repartidor para asignarle un pedido) y otra que controla sin una razón laboral. Cuatro criterios ayudan a distinguirlas. La <b>finalidad</b>: ¿para qué se mide, y se usa solo para eso? La <b>proporcionalidad</b>: ¿hay una forma menos invasiva de lograr lo mismo? La <b>transparencia</b>: ¿la persona sabe qué se mide y cómo se usa? Y la <b>validez</b>: ¿lo medido refleja de verdad el trabajo? Esta última falla con frecuencia. Medir pulsaciones o tiempo en pantalla mide <b>actividad</b> y no <b>resultado</b>, y cuando se mide una cosa para juzgar otra, la gente se adapta a la medida (la ley de Goodhart: cuando una medida se convierte en objetivo, deja de ser una buena medida). Existen incluso programas para simular actividad y engañar al monitoreo, señal de que el sistema premia aparentar.</p><p>Varias reglas empiezan a poner límites, que se citan como ejemplos. En el estado de Nueva York, desde 2022 los empleadores deben avisar por escrito a sus empleados si monitorean sus comunicaciones o su uso de sistemas. En la Unión Europea, el RGPD exige base legal, proporcionalidad e información sobre el tratamiento de datos de las personas empleadas. Y sobre el <b>derecho a la desconexión</b> (<i>right to disconnect</i>), Francia obliga desde 2017 a las empresas de cierto tamaño a negociar con sus trabajadores cómo se limita el uso de los medios digitales fuera del horario de trabajo, y otros países han seguido caminos parecidos.</p><p>Para quien escribe el software de una empresa, el principio práctico es el de la mínima medida necesaria: recoger lo que hace falta para el propósito declarado, mostrarle a la persona lo que se registra de ella y no reutilizar los datos para otros fines. La privacidad de los datos de ubicación se retoma en el <a href="06-privacidad-y-vigilancia.html">capítulo 6</a> y vuelve en el <a href="12-caso-integrador.html">caso integrador</a>.</p></div></section>
+<section><h2>El trabajo invisible detrás del software: etiquetado, moderación y soporte</h2><div class="prose"><p>Un sistema que parece automático suele depender de mucha gente. La investigadora Mary L. Gray y el informático Siddharth Suri llamaron <b>trabajo fantasma</b> (<i>ghost work</i>) al trabajo humano que mantiene funcionando servicios que parecen puro software: personas que etiquetan imágenes y textos para entrenar modelos, que revisan contenido que el filtro no resolvió, que transcriben audio, que atienden el chat cuando el bot no puede. Muchas lo hacen por tarea, por contrato con un proveedor y en otro país.</p></div><figure class="fig fig-esquema" id="08-diagrama-5"><div class="lienzo"><svg viewBox="0 0 900 430" style="min-width:780px" role="img" aria-label="El trabajo invisible detrás de un producto con inteligencia artificial o con moderación. Arriba lo que ve el usuario: una app que responde y un feed limpio. Debajo, las personas que lo hacen posible: etiquetadores de datos que clasifican ejemplos para entrenar modelos, moderadores que revisan contenido violento o perturbador, y agentes de soporte que atienden a los clientes cuando la automatización falla. Con frecuencia trabajan por contrato en otros países, con salarios bajos, metas estrictas y poco apoyo psicológico." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="08-diagrama-5-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="08-diagrama-5-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">LO QUE EL USUARIO VE Y LO QUE LO SOSTIENE</text>
+<rect x="20" y="44" width="860" height="70" rx="10" class="c-apl" style="fill-opacity:0.6"/>
+<text x="450.0" y="66" class="t t-b" text-anchor="middle">Lo que se ve</text>
+<text x="450.0" y="80" class="t t-s" text-anchor="middle">Una respuesta inmediata, un feed sin contenido violento, un chat de soporte que resuelve. Parece software.</text>
+<path d="M155 116L155 150" class="ln" style="stroke-width:2" marker-end="url(#08-diagrama-5-m)"/>
+<rect x="20" y="152" width="270" height="110" rx="10" class="c-tra" style="fill-opacity:0.6"/>
+<text x="30" y="174" class="t t-b" text-anchor="start">Etiquetar</text>
+<text x="30" y="188" class="t t-s" text-anchor="start">Personas que clasifican imágenes, textos y</text>
+<text x="30" y="202" class="t t-s" text-anchor="start">respuestas para entrenar y evaluar</text>
+<text x="30" y="216" class="t t-s" text-anchor="start">modelos.</text>
+<path d="M445 116L445 150" class="ln" style="stroke-width:2" marker-end="url(#08-diagrama-5-m)"/>
+<rect x="310" y="152" width="270" height="110" rx="10" class="c-red" style="fill-opacity:0.6"/>
+<text x="320" y="174" class="t t-b" text-anchor="start">Moderar</text>
+<text x="320" y="188" class="t t-s" text-anchor="start">Personas que revisan contenido violento o</text>
+<text x="320" y="202" class="t t-s" text-anchor="start">abusivo para que otros no lo vean.</text>
+<path d="M735 116L735 150" class="ln" style="stroke-width:2" marker-end="url(#08-diagrama-5-m)"/>
+<rect x="600" y="152" width="270" height="110" rx="10" class="c-enl" style="fill-opacity:0.6"/>
+<text x="610" y="174" class="t t-b" text-anchor="start">Dar soporte</text>
+<text x="610" y="188" class="t t-s" text-anchor="start">Agentes que atienden lo que la</text>
+<text x="610" y="202" class="t t-s" text-anchor="start">automatización no resuelve, con metas de</text>
+<text x="610" y="216" class="t t-s" text-anchor="start">tiempo por caso.</text>
+<rect x="20" y="285" width="860" height="76" rx="10" class="caja"/>
+<text x="30" y="307" class="t t-b" text-anchor="start">Preguntas de diseño y de compra</text>
+<text x="30" y="321" class="t t-s" text-anchor="start">¿Quién hace este trabajo, dónde, por cuánto y con qué apoyo? ¿Qué cláusulas pide la empresa al proveedor? ¿Qué pasa con la salud mental de quien</text>
+<text x="30" y="335" class="t t-s" text-anchor="start">ve lo peor de Internet? ¿La empresa cuenta ese trabajo como parte del costo de su producto?</text>
+<rect x="20" y="375" width="860" height="48" rx="10" class="c-fis" style="fill-opacity:0.35"/>
+<text x="30" y="395" class="t t-s" text-anchor="start">Casos públicos: un reporte de TIME (2023) sobre etiquetadores en Kenia pagados menos de 2 USD por hora, y el acuerdo de 52 millones de USD de</text>
+<text x="30" y="409" class="t t-s" text-anchor="start">Facebook (2020) con moderadores de Estados Unidos por daños a su salud mental.</text>
+</svg></div><figcaption><b>Lo que el usuario ve y lo que lo sostiene.</b> Arriba, lo que se ve: una respuesta inmediata, un feed sin contenido violento, un chat que resuelve. Debajo, tres columnas con las personas que lo hacen posible: etiquetar datos, moderar contenido y dar soporte. Al pie, preguntas de diseño y de compra: quién hace este trabajo, dónde, por cuánto, con qué apoyo, y si se cuenta como parte del costo del producto. Dos casos públicos: el reporte de TIME de 2023 y el acuerdo de Facebook de 2020.</figcaption></figure><div class="prose"><p>Dos casos documentados muestran el costo. En 2020 Facebook acordó pagar 52 millones de dólares a moderadores de contenido de Estados Unidos, que habían demandado por el trastorno de estrés postraumático (<i>PTSD</i>, por sus siglas en inglés) que desarrollaron al revisar a diario imágenes violentas y abusivas; el acuerdo incluyó medidas de apoyo psicológico en el trabajo. En enero de 2023 la revista TIME publicó una investigación sobre trabajadores en Kenia contratados por un proveedor para etiquetar textos tóxicos que servirían para entrenar un sistema de filtrado de un laboratorio de inteligencia artificial: según el reporte, cobraban entre 1,32 y 2 USD por hora netos, y algunos describieron el efecto de leer descripciones de abuso. El proveedor y la empresa cliente dieron versiones distintas de las condiciones y de la ayuda ofrecida. Lo que dejan claro los dos casos es que la calidad de un sistema de moderación o de aprendizaje depende de condiciones humanas que casi nadie ve.</p><p>También hay respuestas desde los propios trabajadores. Turkopticon, creado por Lilly Irani y Six Silberman en 2013, es una extensión para el navegador con la que quienes trabajan en la plataforma de microtareas Amazon Mechanical Turk califican a quienes publican las tareas: la reputación, que normalmente corre en una sola dirección, va también hacia arriba.</p><p>En Reparto Ejemplo hay trabajo invisible: la revisión de reseñas, el soporte telefónico y el etiquetado de direcciones mal escritas, buena parte tercerizados. La pregunta de diseño y de compras es la del diagrama: qué condiciones exige la empresa al proveedor, y qué hace con la persona que revisa lo peor. En el curso de <a href="https://aaramirez.github.io/ia-responsable/07-gobierno.html" target="_blank" rel="noopener">IA responsable</a> se desarrolla cómo se gobierna lo que se hace con esos datos y con esos modelos.</p></div></section>
+<section><h2>Respuestas: regulación, sindicatos digitales y diseño con los trabajadores</h2><div class="prose"><p>Hay tres palancas, y se refuerzan.</p></div><figure class="fig fig-esquema" id="08-diagrama-6"><div class="lienzo"><svg viewBox="0 0 900 350" style="min-width:780px" role="img" aria-label="Tres palancas de respuesta al trabajo por plataforma. Regulación: la directiva europea sobre trabajo en plataformas de 2024 con presunción de relación laboral y reglas de gestión algorítmica, la ley española de repartidores de 2021 y la ley chilena de 2022. Organización: sindicatos y asociaciones de repartidores y conductores, y datos compartidos para auditar. Diseño: involucrar a los trabajadores en las reglas que los afectan, con transparencia, explicaciones y apelación humana. Las tres se refuerzan entre sí." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="08-diagrama-6-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="08-diagrama-6-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">TRES PALANCAS QUE SE REFUERZAN</text>
+<rect x="20" y="50" width="270" height="130" rx="10" class="c-apl" style="fill-opacity:0.6"/>
+<text x="30" y="72" class="t t-b" text-anchor="start">Regulación</text>
+<text x="30" y="86" class="t t-s" text-anchor="start">Presunción de relación laboral.</text>
+<text x="30" y="100" class="t t-s" text-anchor="start">Información y revisión humana de</text>
+<text x="30" y="114" class="t t-s" text-anchor="start">decisiones automatizadas. Ejemplos:</text>
+<text x="30" y="128" class="t t-s" text-anchor="start">Directiva (UE) 2024/2831, Ley Rider de</text>
+<text x="30" y="142" class="t t-s" text-anchor="start">España (2021), Ley 21.431 de Chile (2022).</text>
+<rect x="310" y="50" width="270" height="130" rx="10" class="c-tra" style="fill-opacity:0.6"/>
+<text x="320" y="72" class="t t-b" text-anchor="start">Organización</text>
+<text x="320" y="86" class="t t-s" text-anchor="start">Sindicatos y asociaciones de repartidores</text>
+<text x="320" y="100" class="t t-s" text-anchor="start">y conductores. Negociar tarifas, pedir los</text>
+<text x="320" y="114" class="t t-s" text-anchor="start">datos propios y auditar. Reputación y</text>
+<text x="320" y="128" class="t t-s" text-anchor="start">reseñas de empleadores entre trabajadores.</text>
+<rect x="600" y="50" width="270" height="130" rx="10" class="c-enl" style="fill-opacity:0.6"/>
+<text x="610" y="72" class="t t-b" text-anchor="start">Diseño con los trabajadores</text>
+<text x="610" y="86" class="t t-s" text-anchor="start">Reglas legibles, explicación de cada</text>
+<text x="610" y="100" class="t t-s" text-anchor="start">puntuación, apelación humana y espacio</text>
+<text x="610" y="114" class="t t-s" text-anchor="start">para que quienes trabajan opinen antes de</text>
+<text x="610" y="128" class="t t-s" text-anchor="start">cada cambio. Es la palanca que controla la</text>
+<text x="610" y="142" class="t t-s" text-anchor="start">propia empresa.</text>
+<rect x="20" y="205" width="860" height="80" rx="10" class="c-fis" style="fill-opacity:0.35"/>
+<text x="30" y="227" class="t t-b" text-anchor="start">Lo que debe poder hacer un repartidor</text>
+<text x="30" y="241" class="t t-s" text-anchor="start">Entender cómo se le asignan los pedidos y cómo se calcula su pago. Ver su puntuación y los datos que la empresa tiene de él. Pedir que una</text>
+<text x="30" y="255" class="t t-s" text-anchor="start">persona revise una desactivación. Organizarse sin represalias.</text>
+<text x="20" y="330" class="t t-s t-m" text-anchor="start">Ninguna palanca basta sola: la ley fija el piso, la organización lo hace valer y el diseño lo vuelve cotidiano.</text>
+</svg></div><figcaption><b>Tres palancas que se refuerzan.</b> Regulación (la Directiva (UE) 2024/2831, la Ley Rider de España, la Ley 21.431 de Chile), organización (sindicatos y asociaciones de repartidores y conductores) y diseño con los trabajadores (reglas legibles, explicaciones, apelación humana y consulta previa). Abajo, lo que debe poder hacer un repartidor: entender la asignación y el pago, ver su puntuación y sus datos, pedir que una persona revise una desactivación y organizarse sin represalias.</figcaption></figure><div class="prose"><p>La <b>regulación</b> fija un piso. Además de los ejemplos de arriba, hay normas de pago mínimo: la ciudad de Nueva York fijó en diciembre de 2023 un mínimo de 17,96 USD por hora de conexión, antes de propinas, para los repartidores de apps de comida, con aumentos posteriores. La respuesta de las plataformas ha sido objeto de debate: algunas cambiaron cómo muestran la propina o limitaron las conexiones, lo que muestra que una regla de pago interactúa con el diseño de la app, y que quien regula y quien diseña deben mirar lo mismo.</p><p>La <b>organización</b> es la segunda. Sindicatos y asociaciones de repartidores y conductores existen en muchos países y han llevado a los tribunales los casos de arriba, como los de Bolonia o el Reino Unido. Piden cosas concretas: transparencia sobre las reglas, acceso a sus propios datos, canales de queja y negociación de tarifas. Las plataformas se resisten a veces con el argumento de que los trabajadores independientes no pueden negociar colectivamente, un asunto de derecho de la competencia que varios países revisan.</p><p>La tercera palanca es el <b>diseño con los trabajadores</b>, y es la que más controla quien construye el software. El <b>diseño participativo</b> (<i>participatory design</i>) nació en los países nórdicos en los años setenta y ochenta: el proyecto UTOPIA (1981-1985) reunió a investigadores con el sindicato nórdico de trabajadores gráficos para diseñar herramientas de trabajo que mejoraran el oficio en lugar de vaciarlo. La idea es sencilla: quienes serán gobernados por un sistema participan en diseñarlo. Para una plataforma de reparto, se traduce en prácticas concretas: publicar en lenguaje llano cómo se asignan los pedidos y cómo se calcula el pago, mostrar en la app el desglose de lo que se ganó, dar una vía de apelación con una persona real y plazos, consultar a los repartidores antes de cambiar una regla y permitir que un tercero audite el sistema.</p><p>Todas las palancas pueden fallar. La regulación se aplica con retraso, la organización es difícil entre personas que no se ven nunca, y el diseño participativo puede ser teatro si la consulta no cambia nada. Lo que las une es una idea: cuando un algoritmo administra personas, sus reglas son condiciones de trabajo y deben poder explicarse y discutirse. El capítulo 12 vuelve sobre esto cuando evalúa el rastreo continuo de repartidores.</p></div></section>
+<section><h2>La idea clave</h2><div class="prose"><p>La automatización ha cambiado el trabajo muchas veces, y la pregunta útil no es cuántos empleos desaparecen sino qué tareas cambian, quién gana con el cambio y quién paga la transición. En las plataformas la novedad es que un algoritmo cumple las funciones de un jefe (asignar, medir, calificar y desactivar) sin las garantías que tiene un empleado, y que las reglas de esa gestión (a quién se asigna, con qué nota, bajo qué umbral) reparten ingreso y oportunidades. Wilson gana 8,84 USD por hora netos con la regla de hoy, y una decisión de diseño puede moverlos a 7,60, a 10,40 o a cero. Cuando un algoritmo administra personas, sus reglas son condiciones de trabajo y deben poder explicarse y discutirse.</p></div></section>
+<section><h2>Pruébate</h2><div class="quiz"><h3>Pruébate</h3><details><summary>¿Por qué se dice que los luditas protestaban contra algo más que las máquinas?</summary><p>Eran trabajadores calificados que protestaban por salarios, por talleres que se saltaban las reglas del oficio y por productos de baja calidad; las máquinas eran el instrumento. El conflicto era sobre quién gana con la máquina y quién paga la transición.</p></details><details><summary>¿Qué diferencia hay entre «un empleo se automatiza» y «una tarea se automatiza»?</summary><p>Un empleo es un conjunto de tareas: unas rutinarias, fáciles de describir con reglas, que se automatizan, y otras no rutinarias que no. Por eso cambia el contenido del puesto más a menudo de lo que desaparece.</p></details><details><summary>¿Por qué las cifras de 47 % (Frey y Osborne) y 9 % (OCDE) no se contradicen?</summary><p>Miden cosas distintas: la primera, ocupaciones enteras con alto riesgo; la segunda, tareas dentro de cada ocupación. Además miden exposición técnica, no una predicción.</p></details><details><summary>Con 2,6 pedidos por hora, 3,24 USD de pago, 0,66 de propina media y 0,50 de moto por pedido, ¿cuánto gana Wilson por hora, neto?</summary><p><span class="math">2{,}6 \times (3{,}24 + 0{,}66 - 0{,}50) = 8{,}84</span> USD por hora.</p></details><details><summary>¿Por qué asignar por calificación puede aumentar la desigualdad sin que nadie lo pretenda?</summary><p>Porque quien puntúa mejor recibe más pedidos y tiene más ocasiones de mantener la nota: diferencias de décimas se convierten en diferencias grandes de ingreso, y la nota puede reflejar la zona más que el esfuerzo.</p></details><details><summary>¿Qué dice el artículo 22 del RGPD que sirva para una desactivación automática?</summary><p>Que una persona no debe quedar sujeta a una decisión basada solo en tratamiento automatizado con efectos significativos, y que debe tener intervención humana, poder dar su punto de vista e impugnarla.</p></details><details><summary>¿Qué diferencia hay entre medir actividad y medir resultado en el trabajo, y por qué importa?</summary><p>La actividad (teclas, tiempo en pantalla) es fácil de medir y puede no reflejar el trabajo; el resultado es lo que importa. Cuando se mide una cosa para juzgar otra, la gente se adapta a la medida.</p></details><details><summary>¿Por qué la calidad de un sistema de moderación depende de las condiciones de quienes lo alimentan?</summary><p>Porque las personas que etiquetan y moderan sostienen el sistema; si trabajan con salarios bajos, metas estrictas y sin apoyo, el daño personal es real y la calidad del trabajo puede resentirse.</p></details></div></section>
+<section><h2>Para investigar</h2><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Qué ejemplos hay de medidas de trabajo que perdieron su valor al convertirse en meta?<small>Pista: busca «Goodhart's law metrics targets».</small></li><li>¿Qué criterios han usado los tribunales para decidir si alguien es empleado o contratista independiente (control, integración, dependencia económica)?<small>Pista: busca «ABC test California» y «test of control employment status».</small></li><li>¿Cuáles son los principios de trabajo justo de Fairwork y cómo se puntúa a una plataforma?<small>Pista: busca «Fairwork five principles scoring methodology».</small></li><li>¿Qué son las cooperativas de plataforma (<i>platform cooperativism</i>) y qué problemas han tenido para competir con las grandes?<small>Pista: busca «platform cooperativism Scholz Schneider».</small></li><li>¿Qué es un contrato de «cero horas» y en qué se parece y se diferencia del trabajo por plataforma?<small>Pista: busca «zero-hours contract platform work».</small></li></ol></div></section>
+<section><h2>Para saber más</h2><div class="vids"><span>Para saber más</span><a class="vid" href="https://www.aeaweb.org/articles?id=10.1257/jep.29.3.3" target="_blank" rel="noopener">Autor, «Why Are There Still So Many Jobs?» (2015) <small>historia de la automatización y el empleo, con el ejemplo de los cajeros, en inglés</small></a><a class="vid" href="https://www.oxfordmartin.ox.ac.uk/publications/the-future-of-employment/" target="_blank" rel="noopener">Frey y Osborne, «The Future of Employment» <small>la estimación del 47 %, en inglés</small></a><a class="vid" href="https://www.nber.org/papers/w23285" target="_blank" rel="noopener">Acemoglu y Restrepo, «Robots and Jobs» <small>efectos de los robots en el empleo y los salarios, en inglés</small></a><a class="vid" href="http://www.econ.yale.edu/smith/econ116a/keynes1.pdf" target="_blank" rel="noopener">Keynes, «Economic Possibilities for our Grandchildren» (1930) <small>el origen de la expresión «desempleo tecnológico», en inglés</small></a><a class="vid" href="https://osha.europa.eu/en/legislation/directive/directive-20242831eu-platform-work" target="_blank" rel="noopener">Directiva (UE) 2024/2831 sobre el trabajo en plataformas (OSHA) <small>presunción laboral y gestión algorítmica</small></a><a class="vid" href="https://www.supremecourt.uk/cases/uksc-2019-0029" target="_blank" rel="noopener">Tribunal Supremo del Reino Unido, Uber contra Aslam <small>la sentencia de 2021, en inglés</small></a><a class="vid" href="https://edpb.europa.eu/news/national-news/2021/riders-italian-sa-says-no-algorithms-causing-discrimination-platform-glovo_et" target="_blank" rel="noopener">Garante italiano: sanción a Foodinho (EDPB) <small>la multa de 2021 por la gestión algorítmica de repartidores, en inglés</small></a><a class="vid" href="https://time.com/6247678/openai-chatgpt-kenya-workers/" target="_blank" rel="noopener">TIME, «OpenAI Used Kenyan Workers on Less Than $2 Per Hour» <small>el reporte sobre el etiquetado de datos, en inglés</small></a><a class="vid" href="https://turkopticon.net/" target="_blank" rel="noopener">Turkopticon <small>calificaciones de empleadores hechas por trabajadores, en inglés</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function () {
+  var raiz = document.querySelector('[id="08-lab-1"]');
+  var $ = function (id) { return raiz.querySelector('#p08-' + id); };
+  function nf(x, d) { var s = Number(x).toFixed(d || 0).split('.'); s[0] = s[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.'); return s.join(','); }
+  function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  var CERCA = [1.5, 1.4, 1.3, 1.2, 1.1, 1.0, 1.0, 0.9, 0.8, 0.7, 0.6, 0.5];
+  var VAC = [1.0, 1.2, 1.4, 1.5, 1.7, 1.8, 1.8, 1.9, 2.0, 2.2, 2.5, 2.6];
+  var NOTA = [4.95, 4.93, 4.90, 4.88, 4.85, 4.82, 4.80, 4.78, 4.74, 4.70, 4.66, 4.60];
+  var W = 5, N = 12, DIST = 3.2, COSTO_KM = 0.10, PED_H = 2.6, P_PROP = 0.6, PROP = 1.1, HORAS = 45;
+  var SEMILLAS = [7, 11, 23, 42, 77], isem = 0;
+  var DEF = { base: 1.8, km: 0.45, regla: 'cerca', gar: 'no', umb: '0', ape: false };
+
+  function leer() {
+    return { base: parseFloat($('base').value), km: parseFloat($('km').value), regla: $('regla').value, gar: $('gar').value, umb: parseFloat($('umb').value), ape: $('ape').checked };
+  }
+  var TIPS = [[0, 0.40], [0.5, 0.21], [1.0, 0.21], [1.5, 0.09], [2.0, 0.06], [3.0, 0.03]];
+  function porPedido(p) {
+    var pago = p.base + p.km * DIST, tot = 0;
+    TIPS.forEach(function (x) {
+      var t = x[0], q = x[1];
+      if (p.gar === 'no') tot += q * (pago + t);
+      else if (p.gar === 'cuenta') tot += q * Math.max(5, pago + t);
+      else tot += q * (Math.max(5, pago) + t);
+    });
+    return { pago: pago, tot: tot, empresa: tot - pago - P_PROP * PROP };
+  }
+  function calcular(p) {
+    var pp = porPedido(p), i, act = [], pesos = [], suma = 0, lista = [];
+    for (i = 0; i < N; i++) {
+      var off = p.umb > 0 && NOTA[i] < p.umb;
+      if (off && p.ape && p.umb - NOTA[i] <= 0.10 + 1e-9) off = false;
+      act.push(!off);
+      var w = p.regla === 'cerca' ? CERCA[i] : (p.regla === 'nota' ? Math.exp(8 * (NOTA[i] - 4.8)) : 1);
+      pesos.push(off ? 0 : w); suma += off ? 0 : w;
+    }
+    for (i = 0; i < N; i++) {
+      var o = suma > 0 ? PED_H * N * pesos[i] / suma : 0;
+      var bruto = o * pp.tot, costo = o * (DIST + VAC[i]) * COSTO_KM;
+      lista.push({ i: i, activo: act[i], ped: o, bruto: bruto, costo: costo, neto: bruto - costo, kmh: o * (DIST + VAC[i]) });
+    }
+    return { pp: pp, l: lista };
+  }
+  function semana(ped) {
+    var rnd = mulberry32(SEMILLAS[isem]), tot = 0, h, L = Math.exp(-ped), k, pr;
+    for (h = 0; h < HORAS; h++) { k = 0; pr = 1; do { k++; pr *= rnd(); } while (pr > L && k < 40); tot += k - 1; }
+    return tot;
+  }
+  function pintar() {
+    var p = leer();
+    $('baseo').textContent = nf(p.base, 2); $('kmo').textContent = nf(p.km, 2);
+    var r = calcular(p), l = r.l, mx = 0, i;
+    l.forEach(function (x) { if (x.activo && x.neto > mx) mx = x.neto; });
+    var tope = Math.max(mx, 15);
+    var h = '';
+    l.forEach(function (x) {
+      h += '<div class="p08-fila' + (x.i === W ? ' w' : '') + (x.activo ? '' : ' off') + '"><span>' + (x.i === W ? 'Wilson (R6)' : 'R' + (x.i + 1)) + '</span><div class="p08-bar"><i style="width:' + (x.activo ? Math.max(1, 100 * x.neto / tope) : 0) + '%"></i></div><span class="p08-num">' +
+        (x.activo ? nf(x.neto, 2) + ' USD/h · ' + nf(x.ped, 1) + ' ped/h · ' + nf(x.kmh, 1) + ' km/h' : 'desactivado, 0 USD') + '</span></div>';
+    });
+    $('filas').innerHTML = h;
+    var act = l.filter(function (x) { return x.activo; }), w = l[W];
+    var med = act.length ? act.reduce(function (s, x) { return s + x.neto; }, 0) / act.length : 0;
+    var mn = Math.min.apply(null, act.map(function (x) { return x.neto; })), mxx = Math.max.apply(null, act.map(function (x) { return x.neto; }));
+    var nOff = N - act.length;
+    var sinProp = w.ped * r.pp.pago;
+    var sem = w.activo ? semana(w.ped) : 0;
+    var semNeto = sem * (r.pp.tot - (DIST + VAC[W]) * COSTO_KM);
+    var emp = r.pp.pago + r.pp.empresa;
+    var propTxt = p.gar === 'cuenta' ? 'La propina del cliente ya no sube el pago del repartidor: frente a ponerla encima, la empresa se ahorra ' + nf(porPedido({ base: p.base, km: p.km, gar: 'suma' }).empresa - r.pp.empresa, 2) + ' USD por pedido.' :
+      (p.gar === 'suma' ? 'La propina llega completa al repartidor, encima de la garantía.' : 'La propina llega completa al repartidor.');
+    $('cards').innerHTML =
+      '<div class="p08-card"><b>Repartidores</b><span>Neto medio ' + nf(med, 2) + ' USD/h; de ' + nf(mn, 2) + ' a ' + nf(mxx, 2) + '. ' + (nOff ? nf(nOff) + ' sin acceso al trabajo.' : 'Todos activos.') + '</span></div>' +
+      '<div class="p08-card"><b>Empresa</b><span>Paga ' + nf(emp, 2) + ' USD por pedido al repartidor' + (r.pp.empresa > 0.005 ? ' (' + nf(r.pp.empresa, 2) + ' de complemento).' : '.') + '</span></div>' +
+      '<div class="p08-card"><b>Clientes</b><span>' + propTxt + '</span></div>' +
+      '<div class="p08-card"><b>Wilson, una semana de ' + nf(HORAS) + ' h</b><span>Esperado: ' + nf(HORAS * w.neto, 2) + ' USD netos. Simulada: ' + nf(sem) + ' pedidos y ' + nf(semNeto, 2) + ' USD.</span></div>';
+    var msg;
+    if (!w.activo) msg = 'Wilson quedó desactivado con una calificación de 4,82: pierde el 100 % de su ingreso por una diferencia de ' + nf(p.umb - NOTA[W], 2) + ' puntos, y sus pedidos pasan a los demás. Con revisión humana (casilla de arriba) se le restituye.';
+    else msg = 'Wilson hace ' + nf(w.ped, 1) + ' pedidos por hora: ingreso bruto de ' + nf(w.bruto, 2) + ' USD por hora (' + nf(sinProp, 2) + ' sin propina), costo de la moto de ' + nf(w.costo, 2) + ' y neto de ' + nf(w.neto, 2) + ' USD por hora. En una semana de ' + nf(HORAS) + ' horas son ' + nf(HORAS * w.bruto, 2) + ' brutos y ' + nf(HORAS * w.neto, 2) + ' netos.';
+    if (p.regla !== 'turno' && act.length > 1) msg += ' Con la asignación ' + (p.regla === 'cerca' ? 'al más cercano' : 'por calificación') + ', el mejor repartidor gana ' + nf(mxx / mn, 1) + ' veces lo que el peor: la regla reparte la ventaja, no solo el trabajo.';
+    if (nOff) msg += ' Hubo ' + nf(nOff) + ' desactivados y los demás reciben sus pedidos: la regla de desactivación les sube el ingreso a quienes se quedan.';
+    $('out').innerHTML = '<span></span>'; $('out').firstChild.textContent = msg;
+  }
+  function poner(o) { $('base').value = o.base; $('km').value = o.km; $('regla').value = o.regla; $('gar').value = o.gar; $('umb').value = o.umb; $('ape').checked = o.ape; pintar(); }
+  ['base', 'km'].forEach(function (id) { $(id).addEventListener('input', pintar); });
+  ['regla', 'gar', 'umb', 'ape'].forEach(function (id) { $(id).addEventListener('change', pintar); });
+  $('sem').addEventListener('click', function () { isem = (isem + 1) % SEMILLAS.length; pintar(); });
+  $('rei').addEventListener('click', function () { isem = 0; poner(DEF); });
+  pintar();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sostenibilidad · Ética y sociedad de la computación · Ética y sociedad de la computación</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Marcos éticos aplicados, ética profesional, propiedad intelectual y licencias de software, privacidad y vigilancia, poder de las plataformas, trabajo y automatización, accesibilidad, divulgación de vulnerabilidades y sostenibilidad, con casos reales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous" referrerpolicy="no-referrer">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="sostenibilidad">
+<header class="topbar"><a class="brand" href="index.html"><b>Ética</b> y sociedad de la computación</a><span class="eyebrow">Curso visual e interactivo · Computación</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 11 DE 12</span><h1>Sostenibilidad: energía, materiales y residuos</h1><p class="lede">Cada pedido de Reparto Ejemplo mueve unos 4,8 MB de datos, gasta menos de un watio-hora y emite unos 0,44 gramos de CO2e (en inglés, *CO2 equivalent*: equivalente de CO2, la unidad que reúne varios gases de efecto invernadero en uno solo): casi nada. Multiplicado por 120.000 pedidos al día son 53 kilos diarios y 19 toneladas al año, y eso sin contar el teléfono que se fabricó para usar la app ni el que se tirará cuando deje de recibir actualizaciones. Lo digital parece inmaterial y no lo es. Este capítulo sigue el camino físico del software, de la mina al vertedero, y muestra qué parte de ese camino toca a quien escribe código.</p></header>
+<p class="aviso-curado" role="note">El material de Computación está en proceso de curado: puede tener errores.</p>
+<section><h2>La nube tiene peso: energía y agua de los centros de datos</h2><div class="prose"><p>Cuando alguien dice «lo subí a la nube», imagina un lugar sin forma. La nube es un edificio: filas de servidores conectados a la red eléctrica, con ventiladores, aire acondicionado y baterías de respaldo, que alguien paga y alguien refrigera.</p></div><div class="analogia"><b>Imagínalo así</b><p>La nube es como el agua del grifo: sale sin ruido y por eso se olvida que hubo una planta de bombeo detrás. Abrir la llave no cuesta nada visible, pero la factura llega, solo que a otra persona y a otro lugar. Quien escribe software abre la llave millones de veces al día.</p></div><div class="prose"><p>Un <b>centro de datos</b> (<i>data center</i>) gasta energía en dos lugares: en los servidores mismos, que es el trabajo útil, y en todo lo demás (enfriar, distribuir la electricidad, iluminar). La proporción se mide con el <b>PUE</b> (<i>Power Usage Effectiveness</i>, efectividad en el uso de la energía): la energía total de la instalación dividida entre la que llega a los equipos de cómputo. Un PUE de 1,0 sería perfecto; la metodología de Cloud Carbon Footprint usa 1,135 como promedio de un gran proveedor, es decir, por cada 100 unidades que van al cómputo se gastan casi 14 más en lo demás. La refrigeración también usa agua: muchos centros de datos enfrían por evaporación, y su <b>WUE</b> (<i>Water Usage Effectiveness</i>, litros de agua por kWh de cómputo) depende del clima y del diseño. Algunos usan aire, circuitos cerrados o agua de mar; la elección más razonable depende de si el agua del lugar es abundante o escasa.</p><p>¿Cuánto es todo eso? La Agencia Internacional de la Energía (IEA, <i>International Energy Agency</i>) estimó en su informe <i>Energy and AI</i> (2025) que los centros de datos consumieron unos 415 TWh en 2024, cerca del 1,5 % de la electricidad mundial, y que en su escenario base llegarán a unos 945 TWh en 2030. El impulso viene sobre todo de los servidores para inteligencia artificial, cuyo consumo crece alrededor de un 30 % anual en ese escenario. Son proyecciones con un margen amplio (para 2035 la IEA da de 700 a 1.700 TWh), pero muestran la forma de la curva.</p><p>El efecto se concentra en lugares concretos. En Irlanda, la oficina de estadísticas (CSO, <i>Central Statistics Office</i>) midió que los centros de datos pasaron del 5 % de la electricidad medida del país en 2015 al 21 % en 2023.</p></div><div class="caso"><b>Un caso real</b><p>Dublín y el límite a los centros de datos. Irlanda atrajo a muchos operadores por su clima fresco, su ubicación y sus impuestos. Entre 2015 y 2023 la parte de la electricidad del país que consumen pasó del 5 % al 21 %, según el CSO. En 2021 el operador de la red, EirGrid, anunció que no daría nuevas conexiones a centros de datos en el área de Dublín hasta 2028: una moratoria de hecho, no una prohibición legal. Terminó con la decisión de la CRU (<i>Commission for Regulation of Utilities</i>, Comisión para la Regulación de los Servicios Públicos) del 12 de diciembre de 2025: los centros de datos nuevos deben cubrir al menos el 80 % de su demanda anual con generación renovable adicional en Irlanda. Las partes la ven distinto. Los operadores y quienes defienden la inversión señalan los empleos, los impuestos y que muchos compran energía renovable; sus críticos y el propio operador de la red dicen que la red local no da abasto y que cada megavatio nuevo compite con hogares, transporte eléctrico y las metas de emisiones del país. Nadie discute la física: si una región tiene una red limitada, el cómputo que se instale allí le quita capacidad a otros usos. Lo que se discute es quién decide cuánto cómputo merece una ciudad.</p></div><div class="prose"><p>¿Y el software? Cada petición que atiende tu servicio (una llamada a su <b>API</b>, <i>application programming interface</i>, interfaz de programación) acaba, tarde o temprano, en un tramo como el de la figura: el teléfono, la red, un servidor, un disco. Ninguno de esos pasos es gratis, y los que menos se ven (copiar, replicar, guardar «por si acaso») son justo los que se multiplican.</p></div><figure class="fig fig-flujo" id="11-diagrama-2"><div class="lienzo"><svg viewBox="0 0 900 460" style="min-width:760px" role="img" aria-label="La ruta de una posición GPS del repartidor, de su teléfono al disco, con el costo físico de cada etapa. Uno, el teléfono despierta el GPS y la radio móvil. Dos, la red móvil lleva unos 600 bytes. Tres, el balanceador y la API gastan unos 2 milisegundos de CPU. Cuatro, la cola de mensajes la reparte a quien la necesita. Cinco, la base de datos escribe unos 200 bytes. Seis, las copias de seguridad la guardan de nuevo, mientras no se borre. Abajo, la fórmula SCI de la Green Software Foundation: energía por intensidad de carbono, más emisiones embebidas, por unidad funcional." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e11b-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e11b-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e11b-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">LA RUTA DE UNA POSICIÓN: CADA PASO CUESTA ENERGÍA Y ESPACIO</text>
+<rect x="20" y="50" width="130" height="175" rx="8" class="c-enl" style="fill-opacity:.6"/>
+<circle cx="40" cy="74" r="12" class="caja"/>
+<text x="40" y="78.5" class="t t-s t-b" text-anchor="middle">1</text>
+<text x="58" y="79" class="t t-b" text-anchor="start">Teléfono</text>
+<text x="30" y="110" class="t t-s" text-anchor="start">Despierta el GPS y la</text>
+<text x="30" y="125" class="t t-s" text-anchor="start">radio móvil; gasta</text>
+<text x="30" y="140" class="t t-s" text-anchor="start">batería del</text>
+<text x="30" y="155" class="t t-s" text-anchor="start">repartidor.</text>
+<path d="M151 137L165 137" class="ln" style="stroke-width:2" marker-end="url(#e11b-m)"/>
+<rect x="166" y="50" width="130" height="175" rx="8" class="c-fis" style="fill-opacity:.6"/>
+<circle cx="186" cy="74" r="12" class="caja"/>
+<text x="186" y="78.5" class="t t-s t-b" text-anchor="middle">2</text>
+<text x="204" y="79" class="t t-b" text-anchor="start">Red móvil</text>
+<text x="176" y="110" class="t t-s" text-anchor="start">Lleva unos 600 bytes</text>
+<text x="176" y="125" class="t t-s" text-anchor="start">con sus cabeceras</text>
+<text x="176" y="140" class="t t-s" text-anchor="start">HTTP y TLS.</text>
+<path d="M297 137L311 137" class="ln" style="stroke-width:2" marker-end="url(#e11b-m)"/>
+<rect x="312" y="50" width="130" height="175" rx="8" class="c-red" style="fill-opacity:.6"/>
+<circle cx="332" cy="74" r="12" class="caja"/>
+<text x="332" y="78.5" class="t t-s t-b" text-anchor="middle">3</text>
+<text x="350" y="79" class="t t-b" text-anchor="start">API</text>
+<text x="322" y="110" class="t t-s" text-anchor="start">Balanceador y</text>
+<text x="322" y="125" class="t t-s" text-anchor="start">servidor: unos 2 ms</text>
+<text x="322" y="140" class="t t-s" text-anchor="start">de CPU por mensaje.</text>
+<path d="M443 137L457 137" class="ln" style="stroke-width:2" marker-end="url(#e11b-m)"/>
+<rect x="458" y="50" width="130" height="175" rx="8" class="c-tra" style="fill-opacity:.6"/>
+<circle cx="478" cy="74" r="12" class="caja"/>
+<text x="478" y="78.5" class="t t-s t-b" text-anchor="middle">4</text>
+<text x="496" y="79" class="t t-b" text-anchor="start">Cola</text>
+<text x="468" y="110" class="t t-s" text-anchor="start">Reparte la posición</text>
+<text x="468" y="125" class="t t-s" text-anchor="start">al despacho y al mapa</text>
+<text x="468" y="140" class="t t-s" text-anchor="start">del cliente.</text>
+<path d="M589 137L603 137" class="ln" style="stroke-width:2" marker-end="url(#e11b-m)"/>
+<rect x="604" y="50" width="130" height="175" rx="8" class="c-apl" style="fill-opacity:.6"/>
+<circle cx="624" cy="74" r="12" class="caja"/>
+<text x="624" y="78.5" class="t t-s t-b" text-anchor="middle">5</text>
+<text x="642" y="79" class="t t-b" text-anchor="start">Base de datos</text>
+<text x="614" y="110" class="t t-s" text-anchor="start">Escribe unos 200</text>
+<text x="614" y="125" class="t t-s" text-anchor="start">bytes y los replica.</text>
+<path d="M735 137L749 137" class="ln" style="stroke-width:2" marker-end="url(#e11b-m)"/>
+<rect x="750" y="50" width="130" height="175" rx="8" class="c-apl" style="fill-opacity:.6"/>
+<circle cx="770" cy="74" r="12" class="caja"/>
+<text x="770" y="78.5" class="t t-s t-b" text-anchor="middle">6</text>
+<text x="788" y="79" class="t t-b" text-anchor="start">Copias</text>
+<text x="760" y="110" class="t t-s" text-anchor="start">Los copia otra vez, y</text>
+<text x="760" y="125" class="t t-s" text-anchor="start">otra, mientras no se</text>
+<text x="760" y="140" class="t t-s" text-anchor="start">borren.</text>
+<text x="20" y="262" class="t t-s" text-anchor="start">Una posición cada 5 s son 277 mensajes por pedido del lado del repartidor; con 120.000 pedidos al día, unos 33 millones de mensajes diarios.</text>
+<rect x="20" y="290" width="860" height="140" rx="8" class="caja"/>
+<text x="36" y="316" class="t t-b" text-anchor="start">SCI (Software Carbon Intensity, ISO/IEC 21031:2024)</text>
+<text x="36" y="346" class="t t-b" text-anchor="start">SCI = ( E × I + M ) por R</text>
+<text x="36" y="372" class="t t-s" text-anchor="start">E: energía que consume el software (kWh).   I: intensidad de carbono de esa electricidad (g CO2e/kWh).</text>
+<text x="36" y="390" class="t t-s" text-anchor="start">M: emisiones embebidas del hardware que se reparten a este uso.   R: unidad funcional (aquí, un pedido).</text>
+<text x="36" y="412" class="t t-s t-b" text-anchor="start">Con los supuestos del curso, sin M: 0,937 Wh × 472,4 g/kWh = 0,44 g de CO2e por pedido.</text>
+</svg></div><figcaption><b>La ruta de una posición GPS, de la batería al disco.</b> Seis etapas de izquierda a derecha: el teléfono del repartidor, la red móvil, la API, la cola de mensajes, la base de datos y las copias de seguridad. Cada caja dice qué gasta (batería y radio, unos 600 bytes, unos 2 ms de <b>CPU</b> (<i>central processing unit</i>, unidad central de procesamiento), escrituras de unos 200 bytes) y debajo está la fórmula de la <b>SCI</b> (<i>Software Carbon Intensity</i>, intensidad de carbono del software) que el capítulo usa para sumarlo todo, con la cifra de la app: 0,44 g de CO2e por pedido.</figcaption></figure><div class="prose"><p>Este capítulo no pide dejar de usar la nube: pide verla como lo que es, un recurso físico compartido. Así lo hace con los demás capítulos de ética. La decisión «guardamos todas las posiciones dos años» se evalúa en privacidad en el <a href="06-privacidad-y-vigilancia.html">capítulo 6</a>, y aquí se anota su costo: discos, copias y energía. Para el costo de operar en la nube como tema de ingeniería, ver <a href="https://aaramirez.github.io/devops/08-la-nube.html" target="_blank" rel="noopener">DevOps: la nube</a>.</p></div></section>
+<section><h2>Minerales, cadenas de suministro y condiciones de trabajo</h2><div class="prose"><p>Un teléfono de repartidor lleva decenas de elementos: cobre en los circuitos, oro en los contactos, estaño en la soldadura, litio y cobalto en la batería, tierras raras en los imanes de los altavoces y los motores de vibración. Esos materiales no salen de un laboratorio: se extraen, se refinan y se transportan por varios países hasta una fábrica, y de la fábrica a las manos de Wilson Arteaga, que trabaja unas 45 horas a la semana con su teléfono como herramienta.</p></div><div class="analogia"><b>Imagínalo así</b><p>Una <b>cadena de suministro</b> (<i>supply chain</i>) es como el menú de un restaurante visto desde la cocina: tú lees «sopa del día», pero detrás hay un cultivador, un transportista, un mercado y un cocinero. Si preguntas de dónde vino la zanahoria, casi nadie en la cocina lo sabe: cada eslabón conoce solo al anterior. Con los minerales pasa igual, con más eslabones y más lejos.</p></div><div class="prose"><p>El problema ético no es que se mine, porque sin minería no hay baterías ni cables. Es lo que ocurre en algunos eslabones. En la República Democrática del Congo, que según el Servicio Geológico de Estados Unidos (USGS, <i>United States Geological Survey</i>) produce la mayor parte del cobalto minero del mundo, parte del cobalto sale de <b>minería artesanal</b> (<i>artisanal mining</i>), con trabajo manual, a veces de niños, con pocas medidas de seguridad. Otros minerales, como el estaño, el tantalio, el tungsteno y el oro (los llamados «3TG»), se han asociado a la financiación de grupos armados en zonas de conflicto. Es un tema donde conviene separar lo documentado de lo que se repite sin fuente: los informes de organizaciones internacionales y de periodistas describen casos concretos, y la proporción exacta de cada eslabón es difícil de saber, justo porque la cadena es opaca.</p><p>Las leyes han empezado a pedir transparencia. En Estados Unidos, la sección 1502 de la ley Dodd-Frank (2010) obliga a ciertas empresas a informar si usan minerales de conflicto de la región del Congo. En la Unión Europea, un reglamento sobre minerales de conflicto, en vigor desde 2021, exige a los importadores comprobar su origen para estaño, tantalio, tungsteno y oro. El cobalto, la materia que más se asocia a las baterías, no está en esas listas, lo que muestra lo lento que es regular.</p><p>¿Qué tiene que ver esto con quien escribe software? Tres cosas, de menor a mayor control:</p><ul><li><b>Con tus compras.</b> Si el equipo de la empresa compra teléfonos, portátiles o servidores, puede pedir a los proveedores sus informes de debida diligencia y preferir a quienes los publican. Es una decisión de compras, pero a veces la empuja alguien técnico.</li><li><b>Con la vida útil que le exiges al hardware.</b> Cada equipo que dura un año más evita fabricar otro, con toda su carga de minerales. Es la decisión de la sección 4.</li><li><b>Con tu voz.</b> El <a href="03-etica-profesional.html">capítulo 3</a> dice que la obligación con el público está por encima de la obligación con el empleador cuando hay riesgo de daño: preguntar por el origen de lo que compras es un acto profesional, no un gesto político.</li></ul></div><figure class="fig fig-flujo" id="11-diagrama-1"><div class="lienzo"><svg viewBox="0 0 900 470" style="min-width:760px" role="img" aria-label="El ciclo de vida de un equipo en cuatro etapas: mina, fábrica, uso y residuo. En la mina se extraen cobalto, litio, cobre, oro, estaño y tierras raras. En la fábrica se hacen chips, pantallas y baterías, y en un teléfono nuevo la mayor parte de su huella de carbono ocurre ahí. En el uso se gasta la electricidad del teléfono, la red y el centro de datos. En el residuo, en 2022 se generaron 62 millones de toneladas de residuos electrónicos y solo el 22,3 por ciento se recogió y recicló de forma documentada. Una flecha vuelve del residuo a la fábrica y al uso: reparar, reutilizar y reciclar. Debajo, lo que decide quien escribe software en cada etapa." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e11a-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e11a-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e11a-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">DE LA MINA AL VERTEDERO: EL CICLO DE VIDA DE UN EQUIPO</text>
+<rect x="20" y="50" width="195" height="190" rx="8" class="c-fis" style="fill-opacity:.6"/>
+<circle cx="40" cy="74" r="12" class="caja"/>
+<text x="40" y="78.5" class="t t-s t-b" text-anchor="middle">1</text>
+<text x="60" y="79" class="t t-b" text-anchor="start">Mina</text>
+<text x="32" y="104" class="t t-s" text-anchor="start">Cobalto, litio, cobre, oro,</text>
+<text x="32" y="119" class="t t-s" text-anchor="start">estaño y tierras raras:</text>
+<text x="32" y="134" class="t t-s" text-anchor="start">extracción, refinado y</text>
+<text x="32" y="149" class="t t-s" text-anchor="start">transporte.</text>
+<rect x="20" y="300" width="195" height="100" rx="8" class="caja"/>
+<text x="32" y="320" class="t t-xs t-b t-m" text-anchor="start">Desde el software</text>
+<text x="32" y="340" class="t t-s" text-anchor="start">Casi nada directo. Sí:</text>
+<text x="32" y="355" class="t t-s" text-anchor="start">preguntar a los proveedores</text>
+<text x="32" y="370" class="t t-s" text-anchor="start">de dónde vienen los</text>
+<text x="32" y="385" class="t t-s" text-anchor="start">minerales.</text>
+<path d="M217 145L238 145" class="ln" style="stroke-width:2" marker-end="url(#e11a-m)"/>
+<rect x="240" y="50" width="195" height="190" rx="8" class="c-enl" style="fill-opacity:.6"/>
+<circle cx="260" cy="74" r="12" class="caja"/>
+<text x="260" y="78.5" class="t t-s t-b" text-anchor="middle">2</text>
+<text x="280" y="79" class="t t-b" text-anchor="start">Fábrica</text>
+<text x="252" y="104" class="t t-s" text-anchor="start">Chips, pantallas, baterías y</text>
+<text x="252" y="119" class="t t-s" text-anchor="start">ensamble. En un teléfono</text>
+<text x="252" y="134" class="t t-s" text-anchor="start">nuevo, la mayor parte de su</text>
+<text x="252" y="149" class="t t-s" text-anchor="start">huella de carbono ocurre</text>
+<text x="252" y="164" class="t t-s" text-anchor="start">aquí, antes de encenderlo.</text>
+<rect x="240" y="300" width="195" height="100" rx="8" class="caja"/>
+<text x="252" y="320" class="t t-xs t-b t-m" text-anchor="start">Desde el software</text>
+<text x="252" y="340" class="t t-s" text-anchor="start">Cada equipo que dura un año</text>
+<text x="252" y="355" class="t t-s" text-anchor="start">más evita fabricar otro.</text>
+<path d="M437 145L458 145" class="ln" style="stroke-width:2" marker-end="url(#e11a-m)"/>
+<rect x="460" y="50" width="195" height="190" rx="8" class="c-red" style="fill-opacity:.6"/>
+<circle cx="480" cy="74" r="12" class="caja"/>
+<text x="480" y="78.5" class="t t-s t-b" text-anchor="middle">3</text>
+<text x="500" y="79" class="t t-b" text-anchor="start">Uso</text>
+<text x="472" y="104" class="t t-s" text-anchor="start">Electricidad del teléfono, de</text>
+<text x="472" y="119" class="t t-s" text-anchor="start">la red y del centro de datos,</text>
+<text x="472" y="134" class="t t-s" text-anchor="start">más la refrigeración.</text>
+<rect x="460" y="300" width="195" height="100" rx="8" class="caja"/>
+<text x="472" y="320" class="t t-xs t-b t-m" text-anchor="start">Desde el software</text>
+<text x="472" y="340" class="t t-s" text-anchor="start">Menos bytes, menos mensajes,</text>
+<text x="472" y="355" class="t t-s" text-anchor="start">menos consultas, en una</text>
+<text x="472" y="370" class="t t-s" text-anchor="start">región limpia.</text>
+<path d="M657 145L678 145" class="ln" style="stroke-width:2" marker-end="url(#e11a-m)"/>
+<rect x="680" y="50" width="195" height="190" rx="8" class="c-apl" style="fill-opacity:.6"/>
+<circle cx="700" cy="74" r="12" class="caja"/>
+<text x="700" y="78.5" class="t t-s t-b" text-anchor="middle">4</text>
+<text x="720" y="79" class="t t-b" text-anchor="start">Residuo</text>
+<text x="692" y="104" class="t t-s" text-anchor="start">62 millones de toneladas en</text>
+<text x="692" y="119" class="t t-s" text-anchor="start">2022; solo el 22,3 % se</text>
+<text x="692" y="134" class="t t-s" text-anchor="start">recogió y recicló de forma</text>
+<text x="692" y="149" class="t t-s" text-anchor="start">documentada.</text>
+<rect x="680" y="300" width="195" height="100" rx="8" class="caja"/>
+<text x="692" y="320" class="t t-xs t-b t-m" text-anchor="start">Desde el software</text>
+<text x="692" y="340" class="t t-s" text-anchor="start">Las actualizaciones y el</text>
+<text x="692" y="355" class="t t-s" text-anchor="start">soporte deciden cuándo un</text>
+<text x="692" y="370" class="t t-s" text-anchor="start">equipo deja de servir.</text>
+<path d="M800 242C800 270 790 270 700 270L260 270C200 270 140 262 130 244" class="ln" style="fill:none;stroke-width:2;stroke:var(--warm);stroke-dasharray:5 4" marker-end="url(#e11a-w)"/>
+<text x="450" y="264" class="t t-s t-b k-warm" text-anchor="middle">reparar, reutilizar, reciclar: cerrar el ciclo</text>
+<text x="20" y="430" class="t t-s t-m" text-anchor="start">Fuentes: Global E-waste Monitor 2024 (ITU y UNITAR) para los residuos; la parte de la fabricación sale de los informes ambientales de los fabricantes.</text>
+<text x="20" y="448" class="t t-s t-m" text-anchor="start">En una cadena así, el software no controla la mina, pero decide cuánto dura el equipo y cuánto consume mientras vive.</text>
+</svg></div><figcaption><b>De la mina al vertedero.</b> Cuatro etapas: la mina (cobalto, litio, cobre, oro, estaño, tierras raras), la fábrica (chips, pantallas, baterías; en un teléfono nuevo, la mayor parte de su huella de carbono ocurre aquí), el uso (electricidad del teléfono, de la red y del centro de datos) y el residuo (62 millones de toneladas de residuos electrónicos en 2022, de los que solo el 22,3 % se recogió y recicló de forma documentada). Una flecha punteada vuelve del residuo hacia atrás: reparar, reutilizar, reciclar. Debajo de cada etapa, lo que decide el software.</figcaption></figure></section>
+<section><h2>Residuos electrónicos y a dónde van</h2><div class="prose"><p>Un <b>residuo electrónico</b> (<i>e-waste</i>) es cualquier aparato con enchufe o batería que ya nadie quiere: teléfonos, portátiles, televisores, cargadores, routers, baterías. El <i>Global E-waste Monitor 2024</i>, de la UIT (la Unión Internacional de Telecomunicaciones) y UNITAR (<i>United Nations Institute for Training and Research</i>, Instituto de las Naciones Unidas para la Formación y la Investigación), calculó que el mundo generó 62 millones de toneladas en 2022, un 82 % más que en 2010, y proyecta 82 millones para 2030. De ese total, solo un 22,3 % se recogió y recicló de una manera documentada y segura para el ambiente. El resto, en su mayoría, o fue a un vertedero, o se quemó, o se procesó de maneras que no quedan registradas.</p><p>Un aparato desechado tiene valor y tiene veneno a la vez. Las placas de los teléfonos tienen concentraciones de oro y de cobre mayores que las de muchos minerales de mina, y a la vez plomo, mercurio, retardantes de llama y cadmio que contaminan suelo y agua cuando se queman o se disuelven en ácido sin control. Quienes desmontan aparatos de forma informal, muchas veces personas pobres y niños, se exponen sin protección. Un nombre se volvió el símbolo del problema, el basurero de Agbogbloshie en Accra (Ghana); estudios posteriores discuten qué parte de lo que allí se procesa viene de exportaciones y qué parte del consumo local, lo que recuerda que la historia simple («los países ricos tiran su basura en los pobres») es cierta en parte y falsa como regla.</p><p>El marco legal tiene dos piezas que vale conocer por su nombre. El <b>Convenio de Basilea</b> (1989), un tratado de Naciones Unidas, regula el movimiento transfronterizo de desechos peligrosos y exige consentimiento previo; su enmienda de prohibición, en vigor desde 2019, veda exportar desechos peligrosos de los países de la OCDE (Organización para la Cooperación y el Desarrollo Económicos) y la Unión Europea a los demás. La <b>responsabilidad extendida del productor</b> (<i>extended producer responsibility</i>), recogida en leyes como la directiva europea de residuos de aparatos eléctricos y electrónicos, hace que quien fabrica o vende el aparato responda por su recogida y reciclaje. Ambas se discuten en términos de aplicación: cuánto se cumple y cómo se comprueba.</p><p>Una app de reparto, ¿en qué toca esto? En dos lugares: los teléfonos de 8.000 repartidores, que son su herramienta de trabajo y que ellos pagan, y los teléfonos de 900.000 clientes activos. Cada vez que la empresa decide dejar de soportar una versión de Android, empuja a algunos de ellos a comprar otro aparato, con la carga de minerales de la sección anterior y el residuo de esta.</p></div></section>
+<section><h2>Obsolescencia programada y el derecho a reparar</h2><div class="prose"><p>La <b>obsolescencia programada</b> (<i>planned obsolescence</i>) es la práctica de diseñar un producto para que deje de servir antes de lo necesario. La palabra tiene mala fama y conviene precisarla: hay obsolescencia <i>técnica</i> (el hardware se degrada o ya no aguanta el software nuevo), <i>de software</i> (el fabricante deja de dar actualizaciones de seguridad, o una actualización hace que el equipo vaya lento) y <i>psicológica</i> (se compra otro por moda). La primera es física; las otras dos son decisiones, y muchas veces las toma un equipo de software.</p></div><div class="analogia"><b>Imagínalo así</b><p>Es como una casa cuya cerradura el fabricante deja de fabricar: la puerta está perfecta y las paredes también, pero el día que la llave se rompe, hay que tirar la casa entera. Un teléfono sin actualizaciones de seguridad es una casa con una cerradura sin repuesto: sigue en pie, pero ya no se puede usar con tranquilidad.</p></div><div class="prose"><p>Un caso concreto muestra cómo se discute. En 2017 se supo que iOS 10.2.1 y 11.2 reducían el rendimiento de algunos iPhone con baterías envejecidas, para evitar apagados inesperados. La explicación técnica es razonable: una batería vieja no entrega la corriente que el procesador pide en un pico, y el aparato se apaga. El problema, según la autoridad francesa de consumo (DGCCRF, <i>Direction générale de la concurrence, de la consommation et de la répression des fraudes</i>), no fue la medida sino que Apple no avisó: en febrero de 2020 aceptó una multa de 25 millones de euros, en una transacción, por «práctica comercial engañosa por omisión». Importa lo que la autoridad <i>no</i> concluyó: no calificó el caso de obsolescencia programada. La compañía defendió que la medida buscaba proteger al usuario. Los dos hechos conviven: una decisión técnica defendible, tomada sin decir nada a quien más la sufría.</p><p>Frente a esto aparece el <b>derecho a reparar</b> (<i>right to repair</i>): que quien compra un aparato pueda repararlo, o pagar a quien lo repare, con piezas, manuales y herramientas disponibles, y sin que el software lo impida. El software importa más de lo que parece: hay teléfonos en los que cambiar la pantalla por una pieza original de otro aparato hace que el sistema muestre una advertencia o desactive funciones, porque la pieza no está «emparejada» por número de serie. En la Unión Europea, la directiva 2024/1799 sobre reparación de bienes, que los Estados miembros debían aplicar desde el 31 de julio de 2026, obliga a los fabricantes a reparar fuera de la garantía ciertos productos y suma un año de garantía a quien elige reparar en vez de reemplazar. En varios países de la región y de Estados Unidos hay leyes o proyectos parecidos, con alcances distintos. El tema enlaza con el <a href="04-propiedad-intelectual-y-licencias.html">capítulo 4</a>: el DRM (<i>Digital Rights Management</i>, gestión de derechos digitales) y las licencias sobre el software de un aparato son a menudo lo que impide modificarlo o repararlo.</p><p>Reparto Ejemplo tiene un dilema propio y pequeño. Mauricio Quiroga propone dejar de dar soporte a las versiones de Android de hace más de seis años: el equipo ahorraría trabajo de pruebas y podría usar bibliotecas nuevas. Adriana Castillo responde que algunos repartidores usan teléfonos de segunda mano, y que obligarlos a cambiar es un costo que pagan ellos, no la empresa. Mirado con los marcos del <a href="02-marcos-eticos.html">capítulo 2</a>:</p><ul><li><b>Consecuencias</b>: se ahorra trabajo a unas decenas de ingenieros y se le cuesta dinero a miles de repartidores, justo los que menos ganan, además de fabricar más teléfonos.</li><li><b>Deberes</b>: la empresa le debe a quien trabaja con su app un aviso razonable y una forma de seguir trabajando.</li><li><b>Virtud</b>: la proporcionalidad: ¿cuánto trabajo evita realmente el corte, y de quién es ese trabajo?</li><li><b>Contrato</b>: sin saber si serías ingeniero o repartidor con teléfono viejo, ¿aceptarías la regla?</li><li><b>Cuidado</b>: ¿se les preguntó a los afectados, o solo se les informó?</li></ul><p>No hay una única respuesta correcta. Pero una buena decisión sale de mirar a las dos partes y de plantear caminos intermedios: soporte de seguridad más largo que el de funciones nuevas, una versión «ligera» de la app, un plazo de dos años con aviso, o un programa de reemplazo. El <a href="09-accesibilidad-e-inclusion.html">capítulo 9</a> ve el mismo problema desde la brecha digital.</p></div></section>
+<section><h2>Software eficiente: el costo de cada consulta, cada imagen y cada actualización</h2><div class="prose"><p>El software eficiente no es el que se escribe con trucos de optimización: es el que no hace trabajo que nadie necesita. La Green Software Foundation (una organización de la Linux Foundation) reúne el criterio en tres ideas: <b>eficiencia energética</b> (<i>energy efficiency</i>, usar la menor cantidad de energía para el mismo resultado), <b>eficiencia del hardware</b> (<i>hardware efficiency</i>, usar la menor cantidad de equipos y que duren más) y <b>conciencia del carbono</b> (<i>carbon awareness</i>, hacer el trabajo cuando y donde la electricidad es más limpia). Con ellas se puede ordenar el camino en una escalera:</p></div><figure class="fig fig-esquema" id="11-diagrama-5"><div class="lienzo"><svg viewBox="0 0 900 440" style="min-width:760px" role="img" aria-label="Escalera de decisiones para reducir la huella del software, de la que más importa a la que menos. Uno, no hacerlo: eliminar el dato, la función o el mensaje que nadie necesita. Dos, hacerlo con menos: imágenes ligeras, caché, índices en las bases de datos. Tres, hacerlo cuando y donde la electricidad es limpia: tareas que se pueden aplazar y regiones de baja intensidad. Cuatro, hacerlo en equipos que duren: soporte largo y compatibilidad con dispositivos viejos. Cinco, medir con SCI y Cloud Carbon Footprint para saber si funcionó." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e11e-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e11e-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e11e-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">LA ESCALERA: DE LO QUE MÁS A LO QUE MENOS REDUCE LA HUELLA</text>
+<rect x="20" y="50" width="860" height="58" rx="8" class="c-enl" style="fill-opacity:.6"/>
+<circle cx="44" cy="79" r="13" class="caja"/>
+<text x="44" y="83.5" class="t t-s t-b" text-anchor="middle">1</text>
+<text x="70" y="75" class="t t-b" text-anchor="start">No hacerlo</text>
+<text x="70" y="94" class="t t-s" text-anchor="start">El dato que no se necesita, la función que nadie usa, el mensaje que nadie lee.</text>
+<rect x="60" y="118" width="820" height="58" rx="8" class="c-red" style="fill-opacity:.6"/>
+<circle cx="84" cy="147" r="13" class="caja"/>
+<text x="84" y="151.5" class="t t-s t-b" text-anchor="middle">2</text>
+<text x="110" y="143" class="t t-b" text-anchor="start">Hacerlo con menos</text>
+<text x="110" y="162" class="t t-s" text-anchor="start">Imágenes ligeras, caché, un índice en la consulta, menos mensajes.</text>
+<rect x="100" y="186" width="780" height="58" rx="8" class="c-tra" style="fill-opacity:.6"/>
+<circle cx="124" cy="215" r="13" class="caja"/>
+<text x="124" y="219.5" class="t t-s t-b" text-anchor="middle">3</text>
+<text x="150" y="211" class="t t-b" text-anchor="start">Hacerlo cuándo y dónde es limpio</text>
+<text x="150" y="230" class="t t-s" text-anchor="start">Tareas aplazables a horas de más energía renovable; regiones de baja intensidad.</text>
+<rect x="140" y="254" width="740" height="58" rx="8" class="c-fis" style="fill-opacity:.6"/>
+<circle cx="164" cy="283" r="13" class="caja"/>
+<text x="164" y="287.5" class="t t-s t-b" text-anchor="middle">4</text>
+<text x="190" y="279" class="t t-b" text-anchor="start">Hacerlo en equipos que duran</text>
+<text x="190" y="298" class="t t-s" text-anchor="start">Soporte largo, compatibilidad con teléfonos viejos, reparabilidad.</text>
+<rect x="180" y="322" width="700" height="58" rx="8" class="c-apl" style="fill-opacity:.6"/>
+<circle cx="204" cy="351" r="13" class="caja"/>
+<text x="204" y="355.5" class="t t-s t-b" text-anchor="middle">5</text>
+<text x="230" y="347" class="t t-b" text-anchor="start">Medir</text>
+<text x="230" y="366" class="t t-s" text-anchor="start">SCI y Cloud Carbon Footprint: sin medir no se sabe si la palanca funcionó.</text>
+<text x="20" y="410" class="t t-s t-m" text-anchor="start">Los principios de la Green Software Foundation (eficiencia energética, eficiencia del hardware y conciencia del carbono) caben en esta escalera.</text>
+</svg></div><figcaption><b>La escalera de la huella.</b> De mayor a menor efecto: no hacerlo (el dato, la función o el mensaje que nadie necesita), hacerlo con menos (imágenes ligeras, caché, un índice), hacerlo cuándo y dónde la electricidad es limpia, hacerlo en equipos que duran, y medir para saber si funcionó. Cada escalón vale lo que el anterior más lo que se aprende al medir.</figcaption></figure><div class="prose"><p>Tres ejemplos de la app de reparto, uno por cada palabra del título de la sección.</p><p><b>Cada consulta.</b> Cuando un cliente abre «Mis pedidos», el servidor consulta la base de datos con algo como <code>SELECT SUM(total) FROM pedidos WHERE cliente = 7</code>. Si la tabla tiene un millón de filas y no hay un <b>índice</b> (<i>index</i>, una estructura auxiliar que permite saltar directo a las filas de ese cliente), la base de datos lee todas las filas una por una. Con índice lee unas pocas. La diferencia suele ser de cientos o miles de veces en tiempo de CPU, y la CPU es energía. Eso se puede ver con una práctica de diez líneas:</p></div><div class="practica"><div class="practica-title"><span class="tag">En la terminal</span><h3>Mide cuánto cuesta una consulta sin índice y con índice</h3></div><p>Hace falta Python 3 (comprueba con <code>python --version</code>; en macOS y Linux suele ser <code>python3</code>), que trae SQLite incluido. Guarda este programa como <code>indice.py</code>; crea una tabla de un millón de pedidos en memoria, tarda unos segundos en llenarla y consulta a 20 clientes antes y después de crear el índice.</p><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">import sqlite3, time, random</span>
+<span class="ln">random.seed(1)</span>
+<span class="ln">con = sqlite3.connect(":memory:")</span>
+<span class="ln">con.execute("create table pedidos (id integer primary key, cliente integer, total real)")</span>
+<span class="ln">con.executemany("insert into pedidos (cliente, total) values (?, ?)",</span>
+<span class="ln">                ((random.randint(1, 200000), round(random.uniform(5, 40), 2)) for _ in range(1000000)))</span>
+<span class="ln"></span>
+<span class="ln">def medir(etiqueta):</span>
+<span class="ln">    t = time.perf_counter()</span>
+<span class="ln">    for c in range(1, 21):</span>
+<span class="ln">        con.execute("select sum(total) from pedidos where cliente = ?", (c,)).fetchone()</span>
+<span class="ln">    print(etiqueta, round((time.perf_counter() - t) * 1000, 1), "ms")</span>
+<span class="ln"></span>
+<span class="ln">medir("sin indice:")</span>
+<span class="ln">con.execute("create index idx_cliente on pedidos (cliente)")</span>
+<span class="ln">medir("con indice:")</span>
+<span class="ln">print(con.execute("explain query plan select sum(total) from pedidos where cliente = 7").fetchall())</span></code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><p class="cmd-nota">Windows (PowerShell)</p><div class="cmd-l"><code>python indice.py</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>python3 indice.py</code><button type="button" class="copiar">Copiar</button></div></div></div><ol class="steps"><li><span>Anota los dos tiempos y calcula cuántas veces más rápida es la consulta con índice.</span></li><li><span>Cambia <code>range(1, 21)</code> por <code>range(1, 101)</code> y repite: ¿el tiempo sin índice crece en proporción?</span></li><li><span>Lee la última línea: <code>SEARCH … USING INDEX</code> es la señal de que ya no recorre toda la tabla.</span></li></ol><p><b>Qué observar:</b> sin índice, cada consulta lee un millón de filas y tarda del orden de decenas de milisegundos; con índice, una fracción de milisegundo. El tiempo exacto cambia con tu equipo, pero la proporción es de cientos de veces o más. El índice no es una optimización «para después»: es la diferencia entre gastar CPU en cada visita y no gastarla.</p></div><div class="prose"><p><b>Cada imagen.</b> En el modelo del capítulo, una sesión de pedido descarga unas 24 imágenes de 150 KB: 3,6 MB de los 4,8 MB totales, el 75 %. Una imagen servida en un formato más compacto (WebP o AVIF, que comprimen mejor que los formatos tradicionales) y a la medida de la pantalla puede pesar un tercio o menos. Cargarlas de forma diferida (<i>lazy loading</i>), de modo que se bajen solo las que el usuario ve, y guardarlas en caché evitan descargas repetidas. Se puede comprobar con el navegador en cualquier sitio:</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Mira cuánto pesan las imágenes de una página y cuánto CO2e estima un sitio público</h3></div><p>Abre una página de noticias o de una tienda en una ventana nueva, sin iniciar sesión. Pulsa F12 para abrir las herramientas de desarrollo y entra en la pestaña «Red» (<i>Network</i>). Marca «Deshabilitar caché» (<i>Disable cache</i>) y recarga la página.</p><ol class="steps"><li><span>Filtra por «Img» (imágenes) y mira en la barra de abajo cuántos KB o MB «transferidos» hay. Después quita el filtro y compara con el total.</span></li><li><span>Ordena la lista por la columna «Tamaño» y mira la imagen más pesada: ¿cuántos KB tiene y cuánto ocupa en pantalla?</span></li><li><span>Copia la dirección de la página y pégala en <code>https://www.websitecarbon.com/</code>. Anota los gramos de CO2 por visita que estima.</span></li></ol><p><b>Qué observar:</b> en la mayoría de las páginas, las imágenes son la mayor parte de los bytes. Una imagen de 800 KB que se ve como una miniatura es trabajo de red y de teléfono desperdiciado. La estimación de Website Carbon usa un modelo parecido al del capítulo (energía por GB transferido y una intensidad de carbono media): es una buena cifra para comparar páginas entre sí y una mala cifra para citar como medición exacta.</p></div><div class="prose"><p><b>Cada actualización.</b> Una actualización de 60 MB que descargan 900.000 usuarios son 54 TB de tráfico. No es una razón para no actualizar (las actualizaciones de seguridad son una obligación, ver el <a href="10-seguridad-y-divulgacion.html">capítulo 10</a>), sino para hacerlas bien: actualizaciones diferenciales que solo bajan lo que cambió, separar la seguridad de las funciones nuevas, no empujar actualizaciones de a miles a la hora pico, y no obligar a cambiar de aparato para recibirlas. El mismo criterio vale para las notificaciones, los reintentos automáticos y las sincronizaciones en segundo plano: cada una es un pequeño trabajo que se repite muchas veces.</p></div></section>
+<section><h2>Medir la huella de carbono de un servicio</h2><div class="prose"><p>Lo que no se mide, se discute con adjetivos. Medir la huella de un servicio es poco más que sumar energía, multiplicarla por la intensidad de carbono de la electricidad y repartir el costo de fabricar los equipos. La <b>intensidad de carbono</b> (<i>carbon intensity</i>) dice cuántos gramos de CO2e se emiten por cada kWh de electricidad, y varía muchísimo. Según los datos de 2024 de Ember (un centro de análisis energético), Suecia emite unos 35 g/kWh, Uruguay unos 69, Brasil unos 102, el promedio mundial unos 472, México unos 490, Polonia unos 609 e India unos 703. El CO2e reúne esos gases en una sola unidad según cuánto calientan.</p><p>La especificación de referencia es la SCI, de la Green Software Foundation, normalizada como ISO/IEC 21031:2024:</p><div class="math-display">\text{SCI} = \frac{E \times I + M}{R}</div><p>donde <span class="math">E</span> es la energía que consume el software (kWh), <span class="math">I</span> la intensidad de carbono de esa electricidad (g/kWh), <span class="math">M</span> las emisiones embebidas del hardware que le tocan a ese uso y <span class="math">R</span> la <b>unidad funcional</b> (<i>functional unit</i>): la cosa que el software entrega, por ejemplo «un pedido». Lo valioso es <span class="math">R</span>: la SCI es una <i>tasa</i> (gramos por pedido), no un total. Un servicio que crece puede emitir más en total y menos por pedido, y la tasa es la que dice si se está volviendo más eficiente.</p><p>Para <span class="math">E</span> hay dos caminos. El directo es medir con el contador del proveedor o con la potencia del servidor. El indirecto es estimar: <b>Cloud Carbon Footprint</b> (una herramienta abierta) usa la factura de la nube para calcular la energía a partir de las horas de CPU, entre 0,74 y 3,5 W por vCPU (<i>virtual CPU</i>, procesador virtual de un servidor en la nube) en promedio para AWS según su metodología, más el PUE. Para los bytes que viajan, el modelo <b>Sustainable Web Design</b> (v4) da 0,055 kWh por GB en el centro de datos, 0,059 en la red y 0,080 en los dispositivos de los usuarios. Los grandes proveedores también publican paneles de emisiones para sus clientes, con distintas metodologías, y conviene saber cuál usa cada uno. Con esos datos, <code>herramientas/11-huella.py</code> calcula las cifras de Reparto Ejemplo:</p><div class="tbl"><table><thead><tr><th>Concepto</th><th>Valor por pedido</th></tr></thead><tbody><tr><td>Descarga</td><td>4,82 MB (24 imágenes de 150 KB, 0,8 MB de API y unos 700 mensajes de posición)</td></tr><tr><td>Energía</td><td>0,937 Wh (centro de datos 0,265; red 0,284; teléfono 0,386; CPU 0,002)</td></tr><tr><td>Emisiones, con el promedio mundial de 472 g/kWh</td><td>0,44 g de CO2e</td></tr><tr><td>Con 120.000 pedidos al día</td><td>53 kg de CO2e al día y 19,4 t al año</td></tr><tr><td>Si la nube estuviera en Suecia</td><td>0,33 g (−26 %)</td></tr><tr><td>Si las imágenes pesaran 60 KB en vez de 150</td><td>0,25 g (−45 %)</td></tr><tr><td>Ambas cosas a la vez</td><td>0,18 g (−59 %)</td></tr></tbody></table></div></div><figure class="fig fig-comparacion" id="11-diagrama-3"><div class="lienzo"><svg viewBox="0 0 900 470" style="min-width:760px" role="img" aria-label="Emisiones de CO2e por pedido de la app de reparto según la región de la nube, en gramos. Suecia 0,33, Uruguay 0,34, Brasil 0,34, Chile 0,39, promedio mundial 0,44, México 0,45, Polonia 0,48 e India 0,50. Cada barra tiene dos partes: la que se mueve con la región, que es el centro de datos y el cálculo, y la que no se mueve, que es la red y el teléfono del usuario. Pasar de India a Suecia baja un 35 por ciento; pasar del promedio mundial a Suecia, un 26 por ciento." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e11c-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e11c-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e11c-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">CO2e POR PEDIDO SEGÚN LA REGIÓN DE LA NUBE (IMÁGENES DE 150 KB, GPS CADA 5 S)</text>
+<text x="200" y="76" class="t t-s" text-anchor="end">Suecia (35 g/kWh)</text>
+<rect x="212" y="58" width="8.8199678390198" height="26" rx="4" class="c-red"/>
+<rect x="220.8199678390198" y="58" width="299.15763095854544" height="26" rx="4" class="c-fis"/>
+<text x="527.9775987975652" y="77" class="t t-s t-b" text-anchor="start">0,326 g</text>
+<text x="200" y="120" class="t t-s" text-anchor="end">Uruguay (69 g/kWh)</text>
+<rect x="212" y="102" width="17.387214536520403" height="26" rx="4" class="c-red"/>
+<rect x="229.3872145365204" y="102" width="299.15763095854544" height="26" rx="4" class="c-fis"/>
+<text x="536.5448454950658" y="121" class="t t-s t-b" text-anchor="start">0,335 g</text>
+<text x="200" y="164" class="t t-s" text-anchor="end">Brasil (102 g/kWh)</text>
+<rect x="212" y="146" width="25.727012206653743" height="26" rx="4" class="c-red"/>
+<rect x="237.72701220665374" y="146" width="299.15763095854544" height="26" rx="4" class="c-fis"/>
+<text x="544.8846431651991" y="165" class="t t-s t-b" text-anchor="start">0,344 g</text>
+<text x="200" y="208" class="t t-s" text-anchor="end">Chile (261 g/kWh)</text>
+<rect x="212" y="190" width="65.93494582235718" height="26" rx="4" class="c-red"/>
+<rect x="277.9349458223572" y="190" width="299.15763095854544" height="26" rx="4" class="c-fis"/>
+<text x="585.0925767809026" y="209" class="t t-s t-b" text-anchor="start">0,386 g</text>
+<text x="200" y="252" class="t t-s" text-anchor="end">Promedio mundial (472 g/kWh)</text>
+<rect x="212" y="234" width="119.38546725366628" height="26" rx="4" class="c-red"/>
+<rect x="331.38546725366626" y="234" width="299.15763095854544" height="26" rx="4" class="c-fis"/>
+<text x="638.5430982122118" y="253" class="t t-s t-b" text-anchor="start">0,443 g</text>
+<text x="200" y="296" class="t t-s" text-anchor="end">México (490 g/kWh)</text>
+<rect x="212" y="278" width="123.75754300194832" height="26" rx="4" class="c-red"/>
+<rect x="335.7575430019483" y="278" width="299.15763095854544" height="26" rx="4" class="c-fis"/>
+<text x="642.9151739604938" y="297" class="t t-s t-b" text-anchor="start">0,447 g</text>
+<text x="200" y="340" class="t t-s" text-anchor="end">Polonia (609 g/kWh)</text>
+<rect x="212" y="322" width="153.78081461442832" height="26" rx="4" class="c-red"/>
+<rect x="365.7808146144283" y="322" width="299.15763095854544" height="26" rx="4" class="c-fis"/>
+<text x="672.9384455729737" y="341" class="t t-s t-b" text-anchor="start">0,479 g</text>
+<text x="200" y="384" class="t t-s" text-anchor="end">India (703 g/kWh)</text>
+<rect x="212" y="366" width="177.53660191723236" height="26" rx="4" class="c-red"/>
+<rect x="389.53660191723236" y="366" width="299.15763095854544" height="26" rx="4" class="c-fis"/>
+<text x="696.6942328757777" y="385" class="t t-s t-b" text-anchor="start">0,504 g</text>
+<rect x="212" y="420" width="14" height="14" rx="3" class="c-red"/>
+<text x="232" y="432" class="t t-s" text-anchor="start">Centro de datos y cálculo: se mueve con la región</text>
+<rect x="540" y="420" width="14" height="14" rx="3" class="c-fis"/>
+<text x="560" y="432" class="t t-s" text-anchor="start">Red y teléfono: no se mueven</text>
+<text x="20" y="456" class="t t-s t-m" text-anchor="start">Fuentes: intensidad de Ember, 2024; energía por GB de Sustainable Web Design v4; CPU de Cloud Carbon Footprint. Modelo de orden de magnitud.</text>
+</svg></div><figcaption><b>CO2e por pedido según la región de la nube.</b> Ocho barras ordenadas de menor a mayor, de Suecia (0,33 g) a India (0,50 g), cada una en dos colores: la parte que se mueve con la región (centro de datos y cálculo) y la que no (la red y el teléfono del usuario, a 472 g/kWh). Mudar la nube de India a Suecia baja un 35 %, pero más de la mitad de la huella se queda donde está.</figcaption></figure><div class="prose"><p>Hay tres advertencias que son parte del método, no letra pequeña. Primero, <b>estas cifras son un orden de magnitud</b>: los coeficientes son promedios públicos y los supuestos (24 imágenes, 600 bytes por mensaje) son del curso. Segundo, <b>no incluyen lo más pesado de un pedido</b>: la moto de Wilson (unos 5 km por pedido contando el tramo en vacío), la comida, el empaque y la fabricación de los teléfonos. Un software muy eficiente sigue siendo una fracción pequeña del impacto del servicio completo, y decirlo es parte de la honestidad. Tercero, <b>un promedio anual esconde la hora</b>: la electricidad de una región es más limpia cuando hay sol y viento, así que hacer el trabajo aplazable en esas horas baja la intensidad sin tocar el código.</p></div><figure class="fig fig-comparacion" id="11-diagrama-4"><div class="lienzo"><svg viewBox="0 0 900 400" style="min-width:760px" role="img" aria-label="Qué palanca mueve más la huella por pedido. La app de hoy emite 0,443 gramos de CO2e. Mandar la posición cada 15 segundos en vez de cada 5 la baja un 6 por ciento, a 0,417. Mudar la nube a Suecia la baja un 26 por ciento, a 0,326. Reducir las imágenes de 150 a 60 kilobytes la baja un 45 por ciento, a 0,245. Las dos últimas juntas la bajan un 59 por ciento, a 0,180. Lo que más pesa es lo que se descarga, no el rastreo." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e11d-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e11d-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e11d-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">QUÉ PALANCA MUEVE MÁS: g DE CO2e POR PEDIDO</text>
+<text x="290" y="78" class="t t-s" text-anchor="end">La app de hoy</text>
+<rect x="302" y="60" width="371.85944495008044" height="28" rx="4" class="c-red"/>
+<text x="681.8594449500804" y="79" class="t t-s t-b" text-anchor="start">0,443 g</text>
+<text x="290" y="134" class="t t-s" text-anchor="end">GPS cada 15 s en vez de cada 5</text>
+<rect x="302" y="116" width="350.1526898152784" height="28" rx="4" class="c-enl"/>
+<text x="660.1526898152783" y="135" class="t t-s t-b" text-anchor="start">0,417 g  (−6 %)</text>
+<text x="290" y="190" class="t t-s" text-anchor="end">Nube en Suecia</text>
+<rect x="302" y="172" width="273.6262512393753" height="28" rx="4" class="c-enl"/>
+<text x="583.6262512393753" y="191" class="t t-s t-b" text-anchor="start">0,326 g  (−26 %)</text>
+<text x="290" y="246" class="t t-s" text-anchor="end">Imágenes de 60 KB en vez de 150</text>
+<rect x="302" y="228" width="205.5776683100804" height="28" rx="4" class="c-enl"/>
+<text x="515.5776683100804" y="247" class="t t-s t-b" text-anchor="start">0,245 g  (−45 %)</text>
+<text x="290" y="302" class="t t-s" text-anchor="end">Suecia + imágenes de 60 KB</text>
+<rect x="302" y="284" width="151.00347459937527" height="28" rx="4" class="c-enl"/>
+<text x="461.0034745993753" y="303" class="t t-s t-b" text-anchor="start">0,180 g  (−59 %)</text>
+<rect x="20" y="340" width="860" height="44" rx="8" class="caja"/>
+<text x="34" y="360" class="t t-s" text-anchor="start">El rastreo cada 5 s cuesta poco en energía: su problema es de privacidad y de volumen de datos (capítulos 6 y 12), no de carbono.</text>
+<text x="34" y="376" class="t t-s t-b" text-anchor="start">Lo que se ve (imágenes) pesa más que lo que se manda (posiciones).</text>
+</svg></div><figcaption><b>Qué palanca mueve más.</b> Cinco barras de g de CO2e por pedido: la app de hoy (0,443), el GPS cada 15 s en vez de 5 (0,417; −6 %), la nube en Suecia (0,326; −26 %), imágenes de 60 KB (0,245; −45 %) y las dos últimas juntas (0,180; −59 %). El rastreo cuesta poco en carbono: lo que pesa es lo que se descarga.</figcaption></figure><div class="lab" id="11-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>La huella de la app de reparto: cambia la región de la nube, el tamaño de las imágenes y la frecuencia del GPS y mira la energía y las emisiones por pedido</h3></div><p class="hint">Elige una región, mueve los dos deslizadores o usa los botones de arriba: «Hoy» da las cifras del capítulo. Las barras muestran quién gasta la energía (centro de datos, red, teléfono, CPU) y cuánto cambia el total frente a la app de hoy. Fíjate en tres cosas: qué parte no se mueve cuando mudas la nube, cuánto pesa el GPS frente a las imágenes y cuánto se gana al combinar palancas.</p><style>
+[id="11-lab-1"] .e11-fila{display:grid;grid-template-columns:minmax(90px,150px) minmax(0,1fr) 78px;gap:8px;align-items:center;margin:5px 0;font:500 .86rem var(--f-body);color:var(--ink)}
+[id="11-lab-1"] .e11-pista{height:16px;border-radius:8px;background:var(--paper);border:1px solid var(--line);overflow:hidden}
+[id="11-lab-1"] .e11-pista i{display:block;height:100%;width:0;border-radius:8px 0 0 8px;transition:width .25s}
+[id="11-lab-1"] .e11-dc{background:var(--c-red,#3b82c4)}
+[id="11-lab-1"] .e11-rd{background:var(--c-tra,#d9a441)}
+[id="11-lab-1"] .e11-dv{background:var(--c-enl,#4aa37a)}
+[id="11-lab-1"] .e11-cp{background:var(--accent)}
+[id="11-lab-1"] .e11-g{background:var(--warm)}
+[id="11-lab-1"] .e11-g.menos{background:var(--good)}
+[id="11-lab-1"] .e11-fila output{font:700 .82rem var(--f-display);text-align:right;color:var(--ink)}
+[id="11-lab-1"] .e11-sub{font:700 .78rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:10px 0 2px}
+[id="11-lab-1"] .e11-cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:8px 0}
+[id="11-lab-1"] .e11-cifras div{border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--card)}
+[id="11-lab-1"] .e11-cifras b{display:block;font:700 1.15rem var(--f-display);color:var(--ink)}
+[id="11-lab-1"] .e11-cifras span{font:400 .78rem var(--f-body);color:var(--muted)}
+@media (max-width:520px){[id="11-lab-1"] .e11-fila{grid-template-columns:minmax(70px,100px) minmax(0,1fr) 64px}}
+@media (prefers-reduced-motion:reduce){[id="11-lab-1"] .e11-pista i{transition:none}}
+</style>
+<div class="ctls">
+  <label class="ctl">Región de la nube
+    <select id="e11-reg" aria-label="Región de la nube">
+      <option value="Suecia">Suecia (35 g/kWh)</option>
+      <option value="Uruguay">Uruguay (69 g/kWh)</option>
+      <option value="Brasil">Brasil (102 g/kWh)</option>
+      <option value="Chile">Chile (261 g/kWh)</option>
+      <option value="Promedio mundial" selected>Promedio mundial (472 g/kWh)</option>
+      <option value="México">México (490 g/kWh)</option>
+      <option value="Polonia">Polonia (609 g/kWh)</option>
+      <option value="India">India (703 g/kWh)</option>
+    </select>
+  </label>
+  <label class="ctl">Tamaño medio de cada imagen <output id="e11-kb-o">150 KB</output><input id="e11-kb" type="range" min="20" max="500" step="10" value="150"></label>
+  <label class="ctl">Posición del repartidor cada <output id="e11-s-o">5 s</output><input id="e11-s" type="range" min="1" max="30" step="1" value="5"></label>
+</div>
+<div class="btns">
+  <button type="button" id="e11-p1">Hoy</button>
+  <button type="button" id="e11-p2">Imágenes ligeras (60 KB)</button>
+  <button type="button" id="e11-p3">Nube en una red limpia</button>
+  <button type="button" id="e11-p4">Todo a la vez</button>
+  <button type="button" id="e11-rei">Reiniciar</button>
+</div>
+<div class="e11-sub">Energía por pedido, según quién la gasta</div>
+<div id="e11-barras"></div>
+<div class="e11-sub">Emisiones por pedido frente a la app de hoy</div>
+<div id="e11-comp"></div>
+<div class="e11-cifras" id="e11-cifras"></div>
+<div class="readout texto" id="e11-out" aria-live="polite"></div>
+<p class="hint">Modelo de orden de magnitud con coeficientes públicos (Sustainable Web Design v4, Cloud Carbon Footprint, Ember 2024) y supuestos del curso: 24 imágenes por pedido, 0,8 MB de API, 600 bytes por posición. No mide la moto del repartidor, la fabricación de los equipos ni la comida, que pesan mucho más que el software. Cambia la región y solo se mueve la parte del centro de datos: la red y el teléfono siguen donde están.</p></div><div class="prose"><p>Hay un detalle que el laboratorio hace visible y que contradice una intuición común: el rastreo cada 5 s, que despierta tantos debates (en el <a href="06-privacidad-y-vigilancia.html">capítulo 6</a> y en el <a href="12-caso-integrador.html">capítulo 12</a>), cuesta poco en carbono. Pasar de 5 a 1 s sube la huella por pedido de 0,44 a 0,60 g, y de 5 a 15 s la baja a 0,42 g; las imágenes pesan mucho más. El rastreo es un asunto de privacidad y de poder sobre las personas, no de carbono, y mezclar los motivos debilita ambos argumentos. Otra cosa es el volumen de datos y su almacenamiento durante años, que se ve en el capítulo 12.</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Mira cómo cambia la intensidad de carbono de una región a lo largo del día</h3></div><p>Abre <code>https://app.electricitymaps.com/</code> (gratis y sin registro). Elige tu país o una zona cercana y mira el mapa y el gráfico de las últimas 24 horas.</p><ol class="steps"><li><span>Anota la intensidad de carbono ahora (g CO2e/kWh) y la hora en que fue más baja y más alta en las últimas 24 horas.</span></li><li><span>Mira el desglose por fuente: ¿qué parte viene de renovables, de gas, de carbón, de nuclear?</span></li><li><span>Compara con otra zona del mapa (por ejemplo, una con mucha hidroelectricidad y otra con mucho carbón) y anota la diferencia.</span></li></ol><p><b>Qué observar:</b> la intensidad no es una cifra fija: cambia con el sol, el viento, el agua y la demanda, a veces en un factor de dos en un mismo día. Eso es lo que permite la conciencia del carbono: mover un trabajo aplazable (una copia de seguridad, un entrenamiento, un informe nocturno) a las horas o a las regiones más limpias. También verás por qué un promedio anual, como los de la tabla del capítulo, es solo una primera aproximación.</p></div><div class="ml"><b>En la práctica</b><p><b>Dónde vive esto hoy.</b> Para medir: Cloud Carbon Footprint (código abierto) estima emisiones desde la facturación de AWS, Google Cloud y Azure, y los tres proveedores ofrecen paneles propios. Para la intensidad de carbono: Electricity Maps (datos horarios por zona) y Ember (series anuales); la Green Software Foundation publica además un SDK (<i>software development kit</i>, kit de desarrollo de software) de «cómputo consciente del carbono» que ayuda a aplazar tareas a horas limpias. Para el peso de una página: la pestaña «Red» del navegador, Lighthouse (que avisa de cargas de red enormes) y Website Carbon. Para el lado del hardware: guías de reparabilidad como las de iFixit y las etiquetas de eficiencia y reparabilidad de la Unión Europea. Son ejemplos del mercado: ninguno es necesario para aplicar la escalera, que empieza por preguntarse si hace falta hacer lo que se está por hacer.</p></div></section>
+<section><h2>La idea clave</h2><div class="prose"><p>La nube pesa: es un edificio con electricidad, agua y minerales detrás, y de la mina al vertedero, cada etapa de un equipo deja una huella. El software no controla la mina, pero decide qué se manda, cuánto se guarda, cuándo y dónde se calcula y cuánto tiempo sigue sirviendo un aparato. La escalera es simple: no hacerlo, hacerlo con menos, hacerlo cuándo y dónde sea limpio, hacerlo en equipos que duren, y medir con una tasa como la SCI para saber si se mejoró. Con las cifras del curso, las imágenes pesan más que el GPS y mudar la nube mueve solo una parte pequeña de la huella: medir evita gastar el esfuerzo en la palanca equivocada.</p></div></section>
+<section><h2>Pruébate</h2><div class="quiz"><h3>Pruébate</h3><details><summary>¿Qué mide el PUE y qué quiere decir un PUE de 1,135?</summary><p>La energía total de un centro de datos dividida entre la que llega a los equipos de cómputo; 1,135 significa que por cada 100 unidades de cómputo se gastan casi 14 más en enfriar, distribuir y demás.</p></details><details><summary>Reparto Ejemplo muda su nube de una región de 472 g/kWh a Suecia (35 g/kWh). ¿Por qué la huella por pedido no baja un 93 %, sino un 26 %?</summary><p>Porque solo la electricidad del centro de datos y del cálculo cambia de región; la red y el teléfono del usuario, que son más de la mitad de la energía, siguen en la intensidad de donde está el usuario.</p></details><details><summary>¿Cuál es la diferencia entre obsolescencia técnica y de software, y por qué la segunda es una decisión de ética profesional?</summary><p>La técnica es física (la batería se degrada); la de software es dejar de dar actualizaciones o hacer que un equipo vaya lento. La segunda la decide un equipo, y afecta a quien ya pagó por el aparato.</p></details><details><summary>¿Qué concluyó la autoridad francesa en el caso del rendimiento de los iPhone y qué no?</summary><p>Concluyó que hubo práctica comercial engañosa por omisión, por no informar del ralentizado, con una multa de 25 millones de euros en 2020. No calificó el caso de obsolescencia programada.</p></details><details><summary>En la SCI, ¿qué es la unidad funcional <span class="math">R</span> y por qué es lo más importante de la fórmula?</summary><p>Es lo que el software entrega (un pedido, una consulta, un usuario por mes). Convierte la huella en una tasa que se puede comparar aunque el servicio crezca.</p></details><details><summary>Con las cifras del curso, ¿qué pesa más en la huella por pedido: el GPS cada 5 s o las imágenes?</summary><p>Las imágenes: son unos 3,6 de los 4,8 MB; pasar el GPS de 5 a 15 s baja un 6 %, e imágenes de 60 KB en vez de 150, un 45 %.</p></details></div></section>
+<section><h2>Para investigar</h2><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Qué es el PPA (<i>power purchase agreement</i>) y por qué comprar energía renovable por contrato no es lo mismo que usarla a cada hora?<small>Pista: busca «24/7 carbon-free energy vs annual matching» y «location-based vs market-based emissions».</small></li><li>¿Qué son los alcances 1, 2 y 3 del Protocolo de Gases de Efecto Invernadero y en cuál cae un servicio en la nube?<small>Pista: busca «GHG Protocol scope 1 2 3 cloud computing».</small></li><li>¿Cómo se reparte la huella de un teléfono entre fabricación, transporte, uso y fin de vida, y cuánto baja por año si dura un año más?<small>Pista: busca «product environmental report smartphone life cycle assessment».</small></li><li>¿Qué es el efecto rebote o paradoja de Jevons y qué dice sobre la eficiencia del software?<small>Pista: busca «Jevons paradox computing efficiency».</small></li><li>¿Qué hace la etiqueta de reparabilidad de Francia y qué se discute sobre su efecto real?<small>Pista: busca «indice de réparabilité France smartphones».</small></li></ol></div></section>
+<section><h2>Para saber más</h2><div class="vids"><span>Para saber más</span><a class="vid" href="https://www.scientificamerican.com/article/ai-will-drive-doubling-of-data-center-energy-demand-by-2030/" target="_blank" rel="noopener">Scientific American, «Data Centers Will Use Twice as Much Energy by 2030» <small>resume el informe <i>Energy and AI</i> de la IEA (2025), en inglés</small></a><a class="vid" href="https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2023/" target="_blank" rel="noopener">CSO de Irlanda, «Data Centres Metered Electricity Consumption 2023» <small>el caso de Dublín con datos oficiales, en inglés</small></a><a class="vid" href="https://www.cru.ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/" target="_blank" rel="noopener">CRU de Irlanda, decisión sobre conexiones de centros de datos (2025) <small>el fin de la moratoria, en inglés</small></a><a class="vid" href="https://www.itu.int/en/ITU-D/Environment/Pages/Publications/The-Global-E-waste-Monitor-2024.aspx" target="_blank" rel="noopener">UIT y UNITAR, «The Global E-waste Monitor 2024» <small>las cifras de residuos electrónicos, en inglés</small></a><a class="vid" href="https://sustainablewebdesign.org/estimating-digital-emissions/" target="_blank" rel="noopener">Sustainable Web Design, «Estimating Digital Emissions» <small>el modelo de energía por GB que usa el capítulo, en inglés</small></a><a class="vid" href="https://www.cloudcarbonfootprint.org/docs/methodology/" target="_blank" rel="noopener">Cloud Carbon Footprint, metodología <small>de las horas de CPU a las emisiones, en inglés</small></a><a class="vid" href="https://sci.greensoftware.foundation/" target="_blank" rel="noopener">Green Software Foundation, Software Carbon Intensity <small>la especificación SCI, en inglés</small></a><a class="vid" href="https://ember-energy.org/data/yearly-electricity-data/" target="_blank" rel="noopener">Ember, «Yearly Electricity Data» <small>las intensidades de carbono por país, en inglés</small></a><a class="vid" href="https://commission.europa.eu/law/law-topic/consumer-protection-law/directive-repair-goods_en" target="_blank" rel="noopener">Directiva (UE) 2024/1799 sobre reparación de bienes <small>la página de la Comisión Europea sobre el derecho a reparar</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function () {
+  var raiz = document.querySelector('[id="11-lab-1"]');
+  var $ = function (id) { return raiz.querySelector('#e11-' + id); };
+  var REG = { 'Suecia': 34.9, 'Uruguay': 68.8, 'Brasil': 101.8, 'Chile': 260.9, 'Promedio mundial': 472.4, 'México': 489.7, 'Polonia': 608.5, 'India': 702.5 };
+  var K = { dc: 0.055, red: 0.059, disp: 0.080, wmin: 0.74, wmax: 3.5, pue: 1.135, util: 0.5, gred: 472.4 };
+  var S = { img: 24, api: 0.8, bmsg: 600, espera: 2100, pph: 2.6, cpub: 2.0, cpum: 0.002, pedidos: 120000 };
+  function nf(x, d) { return Number(x).toLocaleString('es-ES', { minimumFractionDigits: d, maximumFractionDigits: d }); }
+  function calc(reg, kb, s) {
+    var mens = 3600 / S.pph / s + S.espera / s + 1;
+    var mb = S.img * kb / 1000 + S.api + mens * S.bmsg / 1e6;
+    var gb = mb / 1000;
+    var dc = gb * K.dc * 1000, rd = gb * K.red * 1000, dv = gb * K.disp * 1000;
+    var cp = (S.cpub + mens * S.cpum) * (K.wmin + K.util * (K.wmax - K.wmin)) * K.pue / 3600;
+    var g = ((dc + cp) * REG[reg] + (rd + dv) * K.gred) / 1000;
+    return { mens: mens, mb: mb, dc: dc, rd: rd, dv: dv, cp: cp, wh: dc + rd + dv + cp, g: g };
+  }
+  var BASE = calc('Promedio mundial', 150, 5);
+  function fila(nombre, clase, pct, txt) {
+    return '<div class="e11-fila"><span>' + nombre + '</span><span class="e11-pista"><i class="' + clase + '" style="width:' + Math.max(0, Math.min(100, pct)).toFixed(1) + '%"></i></span><output>' + txt + '</output></div>';
+  }
+  function actualizar() {
+    var reg = $('reg').value, kb = +$('kb').value, s = +$('s').value;
+    $('kb-o').textContent = kb + ' KB'; $('s-o').textContent = s + ' s';
+    var r = calc(reg, kb, s);
+    var tope = Math.max(1.6, r.wh * 1.05);
+    $('barras').innerHTML =
+      fila('Centro de datos', 'e11-dc', r.dc / tope * 100, nf(r.dc, 3) + ' Wh') +
+      fila('Red', 'e11-rd', r.rd / tope * 100, nf(r.rd, 3) + ' Wh') +
+      fila('Teléfono', 'e11-dv', r.dv / tope * 100, nf(r.dv, 3) + ' Wh') +
+      fila('Cálculo (CPU)', 'e11-cp', r.cp / tope * 100, nf(r.cp, 3) + ' Wh');
+    var gtope = Math.max(BASE.g * 1.6, r.g * 1.05);
+    var menos = r.g <= BASE.g;
+    $('comp').innerHTML =
+      fila('App de hoy', 'e11-g', BASE.g / gtope * 100, nf(BASE.g, 3) + ' g') +
+      fila('Tu configuración', 'e11-g' + (menos ? ' menos' : ''), r.g / gtope * 100, nf(r.g, 3) + ' g');
+    var dia = r.g * S.pedidos / 1000, anio = r.g * S.pedidos * 365 / 1e6;
+    $('cifras').innerHTML =
+      '<div><b>' + nf(r.mb, 2) + ' MB</b><span>descargados por pedido</span></div>' +
+      '<div><b>' + nf(r.mens, 0) + '</b><span>mensajes de posición por pedido</span></div>' +
+      '<div><b>' + nf(r.g, 3) + ' g</b><span>de CO2e por pedido</span></div>' +
+      '<div><b>' + nf(dia, 1) + ' kg</b><span>al día (120.000 pedidos)</span></div>' +
+      '<div><b>' + nf(anio, 1) + ' t</b><span>al año</span></div>';
+    var cambio = (r.g - BASE.g) / BASE.g * 100;
+    var partes = [];
+    if (Math.abs(cambio) < 0.5) {
+      partes.push('Con esta configuración emites ' + nf(r.g, 3) + ' g de CO2e por pedido, lo mismo que la app de hoy.');
+    } else {
+      partes.push('Con esta configuración emites ' + nf(r.g, 3) + ' g por pedido, ' + nf(Math.abs(cambio), 0) + ' % ' + (cambio < 0 ? 'menos' : 'más') + ' que hoy: ' + nf(Math.abs(dia - BASE.g * S.pedidos / 1000), 1) + ' kg ' + (cambio < 0 ? 'menos' : 'más') + ' al día.');
+    }
+    var imgs = S.img * kb / 1000 / r.mb * 100;
+    partes.push('Las imágenes son el ' + nf(imgs, 0) + ' % de lo que se descarga' + (imgs > 60 ? ': lo que más pesa es lo que se ve, no el GPS.' : '.'));
+    if (s <= 2) partes.push('Una posición cada ' + s + ' s mueve el mapa con suavidad, pero llena la red y la base de datos de mensajes que casi nadie mira.');
+    else if (s >= 20) partes.push('Cada ' + s + ' s el ahorro es pequeño y el mapa del cliente salta: el repartidor parece teletransportarse.');
+    if (reg !== 'Promedio mundial') partes.push('Mudar la nube a ' + reg + ' solo cambia la electricidad del centro de datos y del cálculo; la red y el teléfono (' + nf((r.rd + r.dv) / r.wh * 100, 0) + ' % de la energía) siguen igual.');
+    $('out').innerHTML = '<span>' + partes.join(' ') + '</span>';
+  }
+  function poner(reg, kb, s) { $('reg').value = reg; $('kb').value = kb; $('s').value = s; actualizar(); }
+  $('reg').addEventListener('change', actualizar);
+  $('kb').addEventListener('input', actualizar);
+  $('s').addEventListener('input', actualizar);
+  $('p1').addEventListener('click', function () { poner('Promedio mundial', 150, 5); });
+  $('p2').addEventListener('click', function () { poner('Promedio mundial', 60, 5); });
+  $('p3').addEventListener('click', function () { poner('Suecia', 150, 5); });
+  $('p4').addEventListener('click', function () { poner('Suecia', 60, 5); });
+  $('rei').addEventListener('click', function () { poner('Promedio mundial', 150, 5); });
+  actualizar();
+})();
+</script>
+</body>
+</html>

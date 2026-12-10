@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Código abierto y bienes comunes · Ética y sociedad de la computación · Ética y sociedad de la computación</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Marcos éticos aplicados, ética profesional, propiedad intelectual y licencias de software, privacidad y vigilancia, poder de las plataformas, trabajo y automatización, accesibilidad, divulgación de vulnerabilidades y sostenibilidad, con casos reales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="comunes-digitales">
+<header class="topbar"><a class="brand" href="index.html"><b>Ética</b> y sociedad de la computación</a><span class="eyebrow">Curso visual e interactivo · Computación</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 05 DE 12</span><h1>El código abierto como bien común</h1><p class="lede">La app web de Reparto Ejemplo declara 48 dependencias; al instalarlas, el equipo descubre que son 1.240 paquetes, y que 410 de ellos los sostiene una sola persona. Nadie decidió depender de esas personas: ocurrió una instalación tras otra. Este capítulo cuenta tres casos reales en que la infraestructura compartida falló (Heartbleed, left-pad y xz), mira lo que dicen de quién la mantiene y quién la paga, y deja una pregunta incómoda: si usar es gratis, ¿qué se le debe a quien lo sostiene?</p></header>
+<p class="aviso-curado" role="note">El material de Computación está en proceso de curado: puede tener errores.</p>
+<section><h2>La tragedia de los comunes y el software</h2><div class="prose"><p>En el capítulo 4 aprendiste bajo qué licencia puedes usar el código de otras personas. Una licencia dice qué <i>puedes</i> hacer; no dice qué le <i>debes</i> a quien lo escribió. Este capítulo trata de esa segunda pregunta, y empieza con una imagen de 1968.</p></div><div class="analogia"><b>Imagínalo así</b><p>Un pastizal abierto a todo un pueblo. Cada pastor piensa: «una vaca más mía rinde mucho y el daño al pasto se reparte entre todos». Todos razonan igual, el pasto se acaba y nadie lo quiso. El software abierto invierte la escena con un giro: usar una biblioteca <b>no la gasta</b> (copiarla no le quita nada a nadie), pero sí gasta algo que no se ve, el tiempo y la atención de quienes la mantienen. Cada empresa piensa «alguien más lo cuidará», y ese alguien suele ser una persona sin sueldo.</p></div><div class="prose"><p>El ecólogo Garrett Hardin llamó a esto la <b>tragedia de los comunes</b> (<i>tragedy of the commons</i>) en un artículo de <i>Science</i> de 1968. Un <b>bien común</b> (<i>commons</i>) es un recurso que muchos pueden usar y que nadie posee del todo. La economía lo describe con dos preguntas: ¿es <b>rival</b> (<i>rival</i>: si yo lo uso, queda menos para ti)? y ¿es <b>excluible</b> (<i>excludable</i>: se puede impedir que alguien lo use)? Un pastizal es rival y difícil de excluir; una biblioteca de software abierta no es rival (todos pueden copiarla) ni excluible (su licencia lo prohíbe). Ese tipo de recurso, el <b>bien público</b> (<i>public good</i>), tiene un problema clásico: el <b>polizón</b> (<i>free rider</i>), quien se beneficia sin contribuir, porque contribuir es un costo individual y el beneficio es de todos.</p><p>Hardin proponía como salidas la privatización o el control del Estado. La economista Elinor Ostrom, Nobel de Economía en 2009, demostró con décadas de estudio de pastos, bosques y sistemas de riego que hay una tercera: comunidades que se organizan con <b>reglas claras</b> (quién usa, cuánto y cómo), <b>vigilancia entre pares</b>, <b>sanciones graduadas</b> y <b>gestión local</b>. Muchas comunidades de software abierto funcionan así. Lo que no logran siempre es que quienes usan el código desde fuera de la comunidad, miles de empresas que nunca escriben un mensaje, se sientan parte de ella.</p></div><figure class="fig fig-esquema" id="05-diagrama-1"><div class="lienzo"><svg viewBox="0 0 920 490" style="min-width:760px" role="img" aria-label="La tragedia de los comunes aplicada al software abierto. A la izquierda, el pasto común: una biblioteca abierta que usan todos. En el centro, quienes la usan: empresas, apps y personas, que sacan valor y cada una piensa que otra la mantendrá. Arriba a la derecha, los mantenedores, que reciben cada vez más peticiones y reportes sin pago. Abajo, el resultado: desgaste, mantenimiento atrasado y, a veces, una falla o un traspaso a alguien que no se conoce. Una flecha de vuelta muestra que lo que falla lo sufren todos los que usan. Abajo, tres salidas que propone Elinor Ostrom: reglas claras, vigilancia y sanciones graduadas, y gestión por la propia comunidad." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e05a-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e05a-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e05a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e05a-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e05a-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="e05a-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e05a-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">EL PASTO COMÚN, EN VERSIÓN DIGITAL</text>
+<rect x="20" y="50" width="230" height="150" rx="8" class="c-fis" style="fill-opacity:0.6"/>
+<text x="32" y="72" class="t t-b" text-anchor="start">La biblioteca abierta</text>
+<text x="32" y="91" class="t t-s" text-anchor="start">Gratis de leer, de usar y de</text>
+<text x="32" y="106" class="t t-s" text-anchor="start">copiar. Nadie la compra y nadie la</text>
+<text x="32" y="121" class="t t-s" text-anchor="start">puede agotar usándola: lo que se</text>
+<text x="32" y="136" class="t t-s" text-anchor="start">agota es la atención de quien la</text>
+<text x="32" y="151" class="t t-s" text-anchor="start">mantiene.</text>
+<rect x="335" y="50" width="230" height="150" rx="8" class="c-tra" style="fill-opacity:0.6"/>
+<text x="347" y="72" class="t t-b" text-anchor="start">Quienes la usan</text>
+<text x="347" y="91" class="t t-s" text-anchor="start">Empresas, apps y personas, como la</text>
+<text x="347" y="106" class="t t-s" text-anchor="start">app de reparto. Cada una gana</text>
+<text x="347" y="121" class="t t-s" text-anchor="start">valor y cada una supone que otra</text>
+<text x="347" y="136" class="t t-s" text-anchor="start">pondrá el tiempo o el dinero.</text>
+<rect x="650" y="50" width="230" height="150" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="662" y="72" class="t t-b" text-anchor="start">Quienes la mantienen</text>
+<text x="662" y="91" class="t t-s" text-anchor="start">Pocas personas, a menudo una sola.</text>
+<text x="662" y="106" class="t t-s" text-anchor="start">Reciben reportes, peticiones y</text>
+<text x="662" y="121" class="t t-s" text-anchor="start">exigencias de miles, y casi nunca</text>
+<text x="662" y="136" class="t t-s" text-anchor="start">un sueldo.</text>
+<path d="M250 125L333 125" class="ln s-fis" fill="none" style="stroke-width:2" marker-end="url(#e05a-fis)"/>
+<path d="M565 125L648 125" class="ln s-tra" fill="none" style="stroke-width:2" marker-end="url(#e05a-tra)"/>
+<text x="291" y="116" class="t t-xs t-m" text-anchor="middle">usan</text>
+<text x="606" y="116" class="t t-xs t-m" text-anchor="middle">piden</text>
+<rect x="335" y="250" width="230" height="90" rx="8" class="c-apl" style="fill-opacity:0.6"/>
+<text x="347" y="272" class="t t-b" text-anchor="start">Desgaste</text>
+<text x="347" y="291" class="t t-s" text-anchor="start">Mantenimiento atrasado, avisos sin</text>
+<text x="347" y="306" class="t t-s" text-anchor="start">respuesta, cansancio.</text>
+<path d="M765 200L765 225L450 225L450 248" class="ln s-warm" fill="none" style="stroke-width:2" marker-end="url(#e05a-w)"/>
+<rect x="650" y="250" width="230" height="90" rx="8" class="caja"/>
+<text x="662" y="272" class="t t-b" text-anchor="start">Falla o traspaso</text>
+<text x="662" y="291" class="t t-s" text-anchor="start">Un error grave sin revisar, o el</text>
+<text x="662" y="306" class="t t-s" text-anchor="start">proyecto pasa a manos que nadie</text>
+<text x="662" y="321" class="t t-s" text-anchor="start">conoce.</text>
+<path d="M565 295L648 295" class="ln s-warm" fill="none" style="stroke-width:2" marker-end="url(#e05a-w)"/>
+<path d="M765 340L765 362L310 362L310 160L333 160" class="ln s-warm" fill="none" style="stroke-width:2" marker-end="url(#e05a-w)"/>
+<text x="540" y="380" class="t t-s t-m" text-anchor="middle">El daño vuelve a quienes usan: todos pierden lo que ninguno cuidó</text>
+<rect x="20" y="392" width="880" height="50" rx="8" class="caja"/>
+<text x="32" y="414" class="t t-b" text-anchor="start">Tres salidas, según Ostrom</text>
+<text x="32" y="433" class="t t-s" text-anchor="start">Reglas claras, vigilancia entre pares y gestión por la propia comunidad.</text>
+<text x="20" y="470" class="t t-xs t-m" text-anchor="start">Hardin (1968) planteó la tragedia; Ostrom (Nobel de Economía 2009) mostró comunidades que sí logran cuidar lo común.</text>
+</svg></div><figcaption><b>El pasto común, en versión digital.</b> Una biblioteca abierta la usan muchas empresas y personas; cada una gana valor y supone que otra cuidará la biblioteca. Quienes la mantienen son pocos y reciben cada vez más peticiones sin pago. El resultado es desgaste, mantenimiento atrasado y, a veces, una falla grave o un traspaso a manos desconocidas, que vuelve a perjudicar a todos los que usan. Abajo, las tres salidas de Ostrom.</figcaption></figure><div class="prose"><p>La app de <b>Reparto Ejemplo</b> vive de esos comunes. Su web usa <code>react</code> (MIT), <code>leaflet</code> (BSD-2-Clause) y <code>express</code> (MIT); en el servidor, Apache Kafka, PostgreSQL y <code>osrm-backend</code> (rutas); y todo sobre sistemas operativos, compiladores y bibliotecas de cifrado que nadie en la empresa escribió. Tú, que entras como desarrolladora al equipo, haces una pregunta sencilla: «¿de quién depende todo esto?». La respuesta del capítulo es que depende de más personas de las que se imagina, y de menos de las que debería.</p></div><div class="practica"><div class="practica-title"><span class="tag">En la terminal</span><h3>Mide cuántos paquetes entran cuando instalas uno solo</h3></div><p>Necesitas Node.js con <code>npm</code> (comprueba con <code>node --version</code>). Crearás una carpeta de prueba, instalarás <code>express</code> (una de las dependencias de la app de reparto) y mirarás lo que llegó. Todo es de solo lectura sobre paquetes públicos; borra la carpeta cuando termines.</p><div class="cmds"><div class="cmd-panel" data-so="win mac linux"><div class="cmd-l"><code>mkdir prueba-dependencias</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>cd prueba-dependencias</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>npm init -y</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>npm install express</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>npm ls --all</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>npm fund</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>npm view express maintainers</code><button type="button" class="copiar">Copiar</button></div></div></div><ol class="steps"><li><span>Anota cuántos paquetes dice <code>npm install</code> que agregó y compara con el único que pediste.</span></li><li><span>En <code>npm ls --all</code> busca un paquete que no conozcas y míralo en <code>https://www.npmjs.com/package/</code> seguido de su nombre.</span></li><li><span>Mira cuántos de los paquetes que pide <code>npm fund</code> tienen una página de patrocinio y cuántos nombres de mantenedores muestra <code>npm view</code>.</span></li></ol><p><b>Qué observar:</b> pediste un paquete y llegaron alrededor de sesenta (el número cambia con la fecha, porque las versiones cambian). Cada uno es una persona o un equipo con licencia, con un historial y con un futuro incierto. <code>npm fund</code> muestra que solo una parte de ellos pide dinero de forma visible: es la punta del problema del capítulo, que el lab 05-1 amplía a las 1.240 dependencias de Reparto Ejemplo.</p></div></section>
+<section><h2>Heartbleed y OpenSSL (2014): dos personas sosteniendo la seguridad de la web</h2><div class="prose"><p>Casi todo lo que haces en Internet con candado (un banco, un correo, un pedido de comida) usa <b>TLS</b> (<i>Transport Layer Security</i>, seguridad de la capa de transporte, el protocolo que cifra la conexión). Y gran parte de los servidores lo implementaban con <b>OpenSSL</b> (una biblioteca de cifrado de código abierto). El cifrado en sí se explica en <a href="https://aaramirez.github.io/proteccion-de-datos/03-que-es-cifrar.html" target="_blank" rel="noopener">Protección de datos</a>; aquí interesa quién mantenía el programa.</p><p>En marzo de 2012 se incorporó a OpenSSL (versión 1.0.1) la extensión <b>Heartbeat</b> (<i>latido</i>): una forma de que cliente y servidor comprobaran que la conexión seguía viva, enviándose un mensaje y su eco. El código que la implementaba tenía un error de memoria: no comprobaba si la longitud que el mensaje <i>decía</i> tener coincidía con la que <i>tenía</i>. Un cliente podía mandar un mensaje de un byte y declarar que medía 64 KB, y el servidor respondía con 64 KB leídos de su memoria, lo que hubiera allí. Podían ser contraseñas, cookies de sesión o incluso las <b>claves privadas</b> del servidor. El error recibió el identificador <b>CVE-2014-0160</b> (<i>Common Vulnerabilities and Exposures</i>, el catálogo público de vulnerabilidades) y el nombre comercial Heartbleed.</p></div><figure class="fig fig-flujo" id="05-diagrama-7"><div class="lienzo"><svg viewBox="0 0 920 470" style="min-width:760px" role="img" aria-label="Flujo de Heartbleed entre un cliente y un servidor con OpenSSL. Primero, el cliente envía un mensaje de latido que trae 1 byte pero declara que mide 64 KB. Segundo, el servidor no comprueba que el largo declarado coincida con el recibido. Tercero, responde con 64 KB: el byte del cliente más 65.535 bytes leídos de su propia memoria. Cuarto, el cliente lee contraseñas, cookies de sesión o claves privadas y puede repetir la petición. Abajo, la corrección de la versión 1.0.1g, del 7 de abril de 2014: si el largo declarado supera el recibido, el servidor descarta el mensaje." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e05g-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e05g-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e05g-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">HEARTBLEED: UN LATIDO DE 1 BYTE QUE PIDE 64 KB</text>
+<rect x="60" y="40" width="160" height="56" rx="10" class="caja"/>
+<text x="140" y="64" class="t t-b" text-anchor="middle">Cliente</text>
+<text x="140" y="82" class="t t-s t-m" text-anchor="middle">quien pide el latido</text>
+<rect x="480" y="40" width="220" height="56" rx="10" class="caja"/>
+<text x="590" y="64" class="t t-b" text-anchor="middle">Servidor</text>
+<text x="590" y="82" class="t t-s t-m" text-anchor="middle">con OpenSSL 1.0.1</text>
+<line x1="140" y1="96" x2="140" y2="455" class="vida"/>
+<line x1="590" y1="96" x2="590" y2="455" class="vida"/>
+<text x="150" y="128" class="t t-s">① Latido: envío 1 byte («A») y declaro que mide 64 KB</text>
+<line x1="140" y1="136" x2="588" y2="150" class="ln s-apl" style="stroke-width:2" marker-end="url(#e05g-apl)"/>
+<rect x="400" y="164" width="350" height="62" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="414" y="184" class="t t-s t-b" text-anchor="start">② No compara lo declarado con lo recibido</text>
+<text x="414" y="201" class="t t-s" text-anchor="start">Declarado: 64 KB. Recibido: 1 byte.</text>
+<text x="414" y="216" class="t t-s" text-anchor="start">Copia 64 KB desde donde empieza el byte.</text>
+<text x="150" y="258" class="t t-s">③ Respondo con 64 KB: tu «A» y 65.535 bytes de mi memoria</text>
+<line x1="590" y1="268" x2="142" y2="282" class="ln s-red" style="stroke-width:2.6" marker-end="url(#e05g-red)"/>
+<rect x="40" y="304" width="330" height="76" rx="8" class="caja"/>
+<text x="54" y="324" class="t t-s t-b" text-anchor="start">④ Lee lo que había en la memoria</text>
+<text x="54" y="341" class="t t-s" text-anchor="start">Contraseñas, cookies de sesión o</text>
+<text x="54" y="356" class="t t-s" text-anchor="start">claves privadas del servidor. Puede</text>
+<text x="54" y="371" class="t t-s" text-anchor="start">repetir el latido y obtener otros 64 KB.</text>
+<rect x="40" y="400" width="720" height="44" rx="8" class="c-enl" style="fill-opacity:0.6"/>
+<text x="54" y="419" class="t t-s t-b" text-anchor="start">Corrección (1.0.1g, 7 de abril de 2014)</text>
+<text x="54" y="435" class="t t-s" text-anchor="start">Si el largo declarado supera el recibido, el servidor descarta el mensaje sin responder.</text>
+<g class="t t-xs t-b">
+<path d="M800 120v32" class="ln s-apl" style="stroke-width:3"/><text x="810" y="134" class="k-apl">Pedido</text><text x="810" y="148" class="t-m">1 mensaje</text>
+<path d="M800 164v62" class="ln s-red" style="stroke-width:3"/><text x="810" y="192" class="k-red">Falla</text><text x="810" y="206" class="t-m">falta una línea</text>
+<path d="M800 250v36" class="ln s-red" style="stroke-width:3"/><text x="810" y="266" class="k-red">Fuga</text><text x="810" y="280" class="t-m">hasta 64 KB</text>
+</g>
+<text x="14" y="300" class="t t-xs t-m" transform="rotate(-90 14 300)">EL TIEMPO CORRE HACIA ABAJO ↓</text>
+</svg></div><figcaption><b>Heartbleed: un latido de 1 byte que pide 64 KB.</b> De arriba abajo corre el tiempo. En el paso ①, el cliente envía un mensaje de latido que trae 1 byte pero declara 64 KB. En el ②, el servidor no comprueba que el largo declarado coincida con el recibido. En el ③, responde con 64 KB: el byte del cliente más lo que hubiera en su memoria. En el ④, el cliente lee contraseñas, cookies de sesión o claves privadas, y puede repetir la petición. Abajo, la corrección de la versión 1.0.1g.</figcaption></figure><div class="prose"><p>La cronología es corta. El investigador Neel Mehta, de Google, avisó en privado al proyecto el 1 de abril de 2014, y por su cuenta la firma finlandesa Codenomicon lo había encontrado el 3 de abril. El 7 de abril se hizo público junto con la versión corregida (1.0.1g). Los primeros recuentos estimaron que cerca del 17 % de los servidores web seguros, unos 500.000, eran vulnerables, y miles tardaron semanas en actualizarse.</p><p>Lo que importa para este capítulo es lo que se supo después sobre cómo se sostenía el proyecto. Las «dos personas» del título eran dos Steve: Stephen Henson, el único integrante del equipo que trabajaba en OpenSSL a tiempo completo, y Steve Marquess, presidente de la fundación del proyecto, que gestionaba los contratos y pedía públicamente más financiamiento. El resto eran voluntarios con otros empleos. Sus responsables explicaron que las donaciones eran del orden de unos 2.000 USD al año; uno de ellos, Ben Laurie, lo describió como un proyecto «completamente sin financiamiento». El error mismo lo había escrito un voluntario externo, y lo había revisado una sola persona, Henson. Es el cuadro del pastor y su vaca: el mundo entero dependía de esa revisión.</p><p>Las reacciones muestran los dos lados. Hubo quien culpó al código (OpenSSL tenía fama de difícil de leer, y de ese descontento nació LibreSSL, la bifurcación del proyecto OpenBSD, y más tarde BoringSSL, de Google). Hubo quien culpó a las empresas que, durante años, usaron OpenSSL sin pagarle. Ambas cosas son ciertas, y la segunda dio lugar a algo nuevo: el 24 de abril de 2014 la Linux Foundation anunció la <b>Core Infrastructure Initiative</b> (iniciativa para la infraestructura crítica), un fondo de varias empresas para sostener proyectos así, con OpenSSL como primer candidato. No es un final feliz de forma automática: la pregunta que quedó es por qué hizo falta un desastre para financiar lo que ya era evidente.</p></div><div class="caso"><b>Un caso real</b><p><b>Un error pequeño en un proyecto sin presupuesto.</b> Heartbleed no fue obra de nadie con mala intención: fue una comprobación de límites que faltó en código que escribió un voluntario y revisó una persona. Lo que lo hizo grave fue la escala (cientos de miles de servidores usaban la biblioteca) y la falta de revisión (el proyecto no tenía quién pudiera dedicarle más). Distintas partes lo cuentan distinto: para unos es un problema de calidad del código en C, para otros de financiamiento, y para los usuarios, de cuánto confiaban sin saberlo. El estudio técnico de cómo se explota y se corrige está en <a href="https://aaramirez.github.io/seguridad-informatica/11-cadena-de-suministro.html" target="_blank" rel="noopener">Seguridad informática</a>.</p></div></section>
+<section><h2>left-pad (2016): once líneas que rompieron miles de proyectos</h2><div class="prose"><p>Si Heartbleed fue una falla de memoria, el siguiente caso es casi cómico por lo pequeño. <b>npm</b> es el registro público donde la comunidad de JavaScript publica sus paquetes; con <code>npm install</code> se bajan los que un proyecto declara en su <b>manifiesto</b> (<i>manifest</i>, el archivo <code>package.json</code> que lista las dependencias). Una <b>dependencia transitiva</b> (<i>transitive dependency</i>) es la dependencia de una dependencia: nadie la eligió, pero llega con las otras.</p><p>El 22 de marzo de 2016, Azer Koçulu, un programador independiente, retiró de npm sus 273 paquetes. Había un conflicto de fondo: una empresa de mensajería, Kik, tenía una marca llamada «Kik» y reclamó el nombre de uno de sus paquetes pequeños, también llamado <code>kik</code>. Koçulu se negó; npm, que arbitró, le dio el nombre a la empresa. Koçulu, molesto, dijo que ya no quería ser parte de npm y retiró todo, incluido <code>left-pad</code>: una función de <b>once líneas</b> que rellena un texto a la izquierda con espacios o ceros (alinear números, por ejemplo).</p><p>Miles de proyectos que dependían de <code>left-pad</code> de forma transitiva dejaron de compilar, entre ellos herramientas muy usadas como Babel y Webpack, de las que dependen a su vez aplicaciones de empresas conocidas. En unas dos horas npm restauró manualmente la versión desde una copia de seguridad, y cambió su política: un paquete ya no se puede retirar pasadas 24 horas si otros dependen de él. Los mantenedores de Babel y de otros proyectos lanzaron correcciones que quitaban la dependencia.</p><p>El caso se discutió sobre todo como un debate de diseño: ¿es razonable que haya paquetes de once líneas y que un ecosistema dependa de cientos de ellos? Los críticos dicen que es fragilidad; los defensores, que reutilizar es justo lo que se busca. Pero el debate ético está en otro lado. Koçulu tenía derecho a retirar lo suyo (la licencia se lo permitía), la empresa tenía derecho a defender su marca, npm tenía derecho a arbitrar, y quienes dependían de <code>left-pad</code> no habían pactado nada con nadie. <b>Ninguna de las partes violó una regla escrita, y aun así miles de proyectos fallaron.</b> Es lo que pasa en los comunes: las reglas están pensadas para cada actor y no para el conjunto.</p></div><figure class="fig fig-arquitectura" id="05-diagrama-2"><div class="lienzo"><svg viewBox="0 0 900 470" style="min-width:760px" role="img" aria-label="La cadena de dependencias de la app de reparto, con cifras simuladas. Arriba, la app web de Reparto Ejemplo. Debajo, 48 dependencias directas. Debajo, otros niveles de dependencias transitivas hasta un total de 1.240 paquetes. De ellos, 410 tienen un solo mantenedor activo (33 por ciento) y 31 reciben algún financiamiento. Una flecha punteada marca que si un paquete profundo con un solo mantenedor falla, sube por la cadena hasta la app, aunque nadie en el equipo lo haya elegido." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e05b-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e05b-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e05b-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e05b-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e05b-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="e05b-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e05b-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">LO QUE DEPENDE DE QUÉ: LA CADENA DE LA APP (CIFRAS SIMULADAS)</text>
+<rect x="330" y="44" width="240" height="56" rx="8" class="c-apl" style="fill-opacity:0.6"/>
+<text x="450.0" y="66" class="t t-b" text-anchor="middle">App web de Reparto Ejemplo</text>
+<rect x="150" y="130" width="600" height="62" rx="8" class="c-tra" style="fill-opacity:0.6"/>
+<text x="450.0" y="152" class="t t-b" text-anchor="middle">48 dependencias directas</text>
+<text x="450.0" y="171" class="t t-s" text-anchor="middle">Las que el equipo eligió y escribió en el manifiesto (package.json).</text>
+<rect x="100" y="222" width="700" height="62" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="450.0" y="244" class="t t-b" text-anchor="middle">Dependencias de las dependencias</text>
+<text x="450.0" y="263" class="t t-s" text-anchor="middle">Segundo y tercer nivel: unos 540 paquetes que nadie del equipo eligió.</text>
+<rect x="50" y="314" width="800" height="62" rx="8" class="c-enl" style="fill-opacity:0.6"/>
+<text x="450.0" y="336" class="t t-b" text-anchor="middle">Hasta 1.240 paquetes en total</text>
+<text x="450.0" y="355" class="t t-s" text-anchor="middle">Los últimos niveles: pequeños, muy compartidos, casi siempre invisibles.</text>
+<path d="M450 100L450 130" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e05b-m)"/>
+<path d="M450 192L450 222" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e05b-m)"/>
+<path d="M450 284L450 314" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e05b-m)"/>
+<rect x="40" y="396" width="250" height="62" rx="8" class="c-fis" style="fill-opacity:0.6"/>
+<text x="165.0" y="418" class="t t-b" text-anchor="middle">410 con un solo mantenedor</text>
+<text x="165.0" y="437" class="t t-s" text-anchor="middle">33 % del árbol.</text>
+<rect x="325" y="396" width="250" height="62" rx="8" class="c-fis" style="fill-opacity:0.6"/>
+<text x="450.0" y="418" class="t t-b" text-anchor="middle">31 con algún financiamiento</text>
+<text x="450.0" y="437" class="t t-s" text-anchor="middle">Un 2,5 % del árbol.</text>
+<rect x="610" y="396" width="250" height="62" rx="8" class="caja"/>
+<text x="735.0" y="418" class="t t-b" text-anchor="middle">Una falla profunda sube</text>
+<text x="735.0" y="437" class="t t-s" text-anchor="middle">y llega a la app sin avisar.</text>
+<path d="M840 396L880 396L880 252L802 252" class="ln s-warm" fill="none" style="stroke-width:2;stroke-dasharray:6 4" marker-end="url(#e05b-w)"/>
+</svg></div><figcaption><b>La cadena de dependencias de la app (cifras simuladas).</b> Arriba la app web; debajo, 48 dependencias directas, las que el equipo escribió en el manifiesto; debajo, los niveles de dependencias transitivas, hasta 1.240 paquetes en total. De ellos, 410 (33 %) tienen un solo mantenedor activo y 31 reciben algún financiamiento. Una falla en un paquete profundo sube por la cadena y llega a la app sin avisar.</figcaption></figure><div class="prose"><p>Esa cadena es la de Reparto Ejemplo, y por eso el capítulo la simula. La app web depende directamente de 48 paquetes; con todos los transitivos, de <b>1.240</b>. Si un paquete en lo más hondo del árbol desaparece, o cambia de dueño, o publica una versión con algo escondido, nadie del equipo lo verá hasta que la compilación falle, o hasta que no falle y el problema esté dentro. Una nota sobre la ley: lo que un proyecto abierto <i>no</i> promete (la mayoría de las licencias dice «tal cual, sin garantía») significa que cuando falla no hay a quién reclamar.</p><p>Otro episodio del mismo tipo, más reciente: en enero de 2022, el autor de las bibliotecas <code>colors</code> y <code>faker</code> publicó versiones con ciclos infinitos o vacías, en protesta, según dijo, porque empresas que las usaban no las financiaban. Aquí el daño no fue un accidente sino una decisión de quien mantenía. Ver caso por caso qué se debe al autor y qué a los usuarios es un buen ejercicio para los cinco marcos.</p></div></section>
+<section><h2>Desgaste de los mantenedores y la puerta trasera de xz (2024)</h2><div class="prose"><p>La palabra de esta sección es <b>desgaste</b> (<i>burnout</i>): cansancio profundo de quien trabaja mucho, sin apoyo ni reconocimiento. En el software abierto, el desgaste tiene una forma típica. Alguien escribe algo útil por gusto; el proyecto crece; llegan miles de reportes, peticiones y exigencias («¿cuándo sale la versión nueva?»); el trabajo se vuelve una obligación sin sueldo y sin descanso. Un dato inquietante lo resume: se llama <b>factor autobús</b> (<i>bus factor</i>) al número de personas que tendrían que ser atropelladas por un autobús para que un proyecto quede sin quien lo entienda. En muchos proyectos esenciales vale 1.</p><p>El caso que lo muestra con más crudeza es <b>xz</b>. <b>XZ Utils</b> es un programa y una biblioteca (<code>liblzma</code>) de compresión de datos, presente en casi todas las distribuciones de Linux. Su mantenedor desde hacía años, Lasse Collin, trabajaba solo. En 2022, desde cuentas nuevas, aparecieron mensajes en la lista de correo exigiendo que publicara más rápido y sumara a otra persona; Collin respondió, públicamente, que su capacidad estaba limitada por problemas de salud mental de largo plazo y que era un proyecto de pasatiempo sin pago. Una cuenta llamada <b>Jia Tan</b> llevaba desde octubre de 2021 enviando parches útiles, y en 2022 y 2023 fue ganando permisos hasta publicar versiones por sí misma.</p><p>El 24 de febrero y el 9 de marzo de 2024 se publicaron las versiones 5.6.0 y 5.6.1, que escondían una <b>puerta trasera</b> (<i>backdoor</i>: acceso secreto a un sistema). El código malicioso estaba disfrazado de archivos de prueba y lo activaba el script de compilación, de modo que no aparecía en el código fuente que alguien leyera a simple vista. Al compilarse en ciertas distribuciones, <code>liblzma</code> quedaba enlazada con el servidor de acceso remoto <code>sshd</code> (SSH, <i>Secure Shell</i>), y un atacante que tuviera una clave privada específica podría ejecutar órdenes en la máquina sin contraseña.</p><p>Lo descubrió Andres Freund, un ingeniero que trabajaba en el sistema PostgreSQL y que probaba una distribución de desarrollo de Debian: notó que las conexiones por SSH gastaban más procesador y tardaban unos cientos de milisegundos de más. Lo reportó en privado el 28 de marzo y lo publicó el 29 de marzo de 2024. El defecto recibió el identificador <b>CVE-2024-3094</b> y la calificación máxima, <b>CVSS</b> 10 (<i>Common Vulnerability Scoring System</i>, escala de 0 a 10 de gravedad). Casi ninguna distribución estable había alcanzado esas versiones, y por eso no hubo un desastre de escala mundial.</p></div><figure class="fig fig-comparacion" id="05-diagrama-3"><div class="lienzo"><svg viewBox="0 0 920 350" style="min-width:760px" role="img" aria-label="Línea de tiempo de tres casos. Heartbleed: la extensión Heartbeat entra a OpenSSL en marzo de 2012 y el error se descubre y se hace público el 7 de abril de 2014; el proyecto tenía un único desarrollador de tiempo completo. left-pad: el 22 de marzo de 2016 un desarrollador retira 273 paquetes de npm, entre ellos uno de 11 líneas, y fallan miles de compilaciones durante unas dos horas. xz: entre 2021 y 2024 una cuenta gana confianza hasta ser mantenedora, incluye una puerta trasera en las versiones 5.6.0 y 5.6.1, y Andres Freund la descubre y la hace pública el 28 y 29 de marzo de 2024." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e05c-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e05c-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e05c-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e05c-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e05c-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="e05c-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e05c-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">TRES CASOS, TRES MANERAS DE FALLAR UN BIEN COMÚN</text>
+<path d="M40 100L880 100" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e05c-m)"/>
+<circle cx="40" cy="100" r="5" class="caja"/>
+<text x="40" y="84" class="t t-s t-b" text-anchor="middle">2012</text>
+<circle cx="210" cy="100" r="5" class="caja"/>
+<text x="210" y="84" class="t t-s t-b" text-anchor="middle">2014</text>
+<circle cx="380" cy="100" r="5" class="caja"/>
+<text x="380" y="84" class="t t-s t-b" text-anchor="middle">2016</text>
+<circle cx="550" cy="100" r="5" class="caja"/>
+<text x="550" y="84" class="t t-s t-b" text-anchor="middle">2021</text>
+<circle cx="720" cy="100" r="5" class="caja"/>
+<text x="720" y="84" class="t t-s t-b" text-anchor="middle">2024</text>
+<rect x="20" y="130" width="280" height="170" rx="8" class="c-fis" style="fill-opacity:0.6"/>
+<text x="32" y="152" class="t t-b" text-anchor="start">Heartbleed · Abr. 2014</text>
+<text x="32" y="171" class="t t-s" text-anchor="start">Falta una comprobación de límites en la</text>
+<text x="32" y="186" class="t t-s" text-anchor="start">extensión Heartbeat (2012). Se filtra</text>
+<text x="32" y="201" class="t t-s" text-anchor="start">memoria de unos 17 % de los servidores web</text>
+<text x="32" y="216" class="t t-s" text-anchor="start">seguros.</text>
+<text x="32" y="234" class="t t-s" text-anchor="start">Quién lo sostenía: unos pocos voluntarios,</text>
+<text x="32" y="249" class="t t-s" text-anchor="start">uno a tiempo completo.</text>
+<rect x="320" y="130" width="280" height="170" rx="8" class="c-enl" style="fill-opacity:0.6"/>
+<text x="332" y="152" class="t t-b" text-anchor="start">left-pad · Mar. 2016</text>
+<text x="332" y="171" class="t t-s" text-anchor="start">Un autor retira 273 paquetes tras un</text>
+<text x="332" y="186" class="t t-s" text-anchor="start">conflicto de nombre. Una pieza de 11</text>
+<text x="332" y="201" class="t t-s" text-anchor="start">líneas rompe compilaciones de miles de</text>
+<text x="332" y="216" class="t t-s" text-anchor="start">proyectos durante unas dos horas.</text>
+<text x="332" y="234" class="t t-s" text-anchor="start">Quién lo sostenía: una persona.</text>
+<rect x="620" y="130" width="280" height="170" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="632" y="152" class="t t-b" text-anchor="start">xz · Mar. 2024</text>
+<text x="632" y="171" class="t t-s" text-anchor="start">Una cuenta gana confianza durante unos dos</text>
+<text x="632" y="186" class="t t-s" text-anchor="start">años y deja una puerta trasera en sshd</text>
+<text x="632" y="201" class="t t-s" text-anchor="start">(CVE-2024-3094, CVSS 10). Se descubre por</text>
+<text x="632" y="216" class="t t-s" text-anchor="start">un retraso de cientos de milisegundos.</text>
+<text x="632" y="234" class="t t-s" text-anchor="start">Quién lo sostenía: un mantenedor agotado.</text>
+<text x="20" y="328" class="t t-xs t-m" text-anchor="start">Fechas y cifras en el texto del capítulo, con sus fuentes en «Para saber más».</text>
+</svg></div><figcaption><b>Tres casos, tres maneras de fallar un bien común.</b> Heartbleed (abril de 2014): una falta de comprobación en un proyecto con un solo desarrollador de tiempo completo. left-pad (marzo de 2016): un autor retira 273 paquetes y, con ellos, una pieza de 11 líneas de la que dependían miles de compilaciones. xz (marzo de 2024): una cuenta gana confianza durante unos dos años y deja una puerta trasera. En los tres, quien lo sostenía era una persona o muy pocas.</figcaption></figure><div class="prose"><p>La lección técnica y la ética son distintas. Técnicamente, fue una <b>ingeniería social</b> (<i>social engineering</i>: manipular a personas, no máquinas, para lograr acceso) a largo plazo, paciente y bien planeada. Éticamente, la pregunta es qué había alrededor del mantenedor: un proyecto crítico para millones de sistemas se sostenía en una persona agotada que aceptó ayuda de quien se ofreció a dársela. <b>No se sabe con certeza quién estaba detrás de Jia Tan</b>; hay hipótesis, pero ninguna confirmada con una fuente pública, y el curso no las da por hechas. Lo verificable es la cadena de decisiones y los puntos donde pudo detenerse:</p></div><figure class="fig fig-flujo" id="05-diagrama-4"><div class="lienzo"><svg viewBox="0 0 920 500" style="min-width:760px" role="img" aria-label="La cadena del ataque a xz, con los puntos en que pudo detenerse. Primero, el proyecto xz lo mantiene una sola persona, con presión pública de cuentas que pedían más ritmo. Segundo, una cuenta nueva, Jia Tan, contribuye parches útiles durante más de un año. Tercero, gana permisos de mantenedor en 2023. Cuarto, en febrero y marzo de 2024 publica las versiones 5.6.0 y 5.6.1 con código malicioso escondido en archivos de prueba y activado por el script de compilación. Quinto, las distribuciones en desarrollo la empaquetan. Sexto, Andres Freund nota el retraso de sshd y la reporta el 29 de marzo de 2024. Debajo de cada paso, el punto de control que pudo detener el ataque: más mantenedores, revisión de nuevos mantenedores, compilaciones reproducibles, pruebas de rendimiento y revisión del script de compilación." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e05d-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e05d-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e05d-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e05d-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e05d-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="e05d-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e05d-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">LA CADENA DEL ATAQUE A XZ Y DÓNDE PUDO DETENERSE</text>
+<rect x="20" y="50" width="140" height="170" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="32" y="72" class="t t-s t-b" text-anchor="start">1 · Un solo</text>
+<text x="32" y="89" class="t t-s t-b" text-anchor="start">mantenedor</text>
+<text x="32" y="108" class="t t-s" text-anchor="start">Presión en la lista</text>
+<text x="32" y="123" class="t t-s" text-anchor="start">de correo para que</text>
+<text x="32" y="138" class="t t-s" text-anchor="start">publique más</text>
+<text x="32" y="153" class="t t-s" text-anchor="start">rápido.</text>
+<path d="M160 135L168 135" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e05d-m)"/>
+<rect x="168" y="50" width="140" height="170" rx="8" class="c-tra" style="fill-opacity:0.6"/>
+<text x="180" y="72" class="t t-s t-b" text-anchor="start">2 · Una cuenta</text>
+<text x="180" y="89" class="t t-s t-b" text-anchor="start">amable</text>
+<text x="180" y="108" class="t t-s" text-anchor="start">Parches útiles</text>
+<text x="180" y="123" class="t t-s" text-anchor="start">durante más de un</text>
+<text x="180" y="138" class="t t-s" text-anchor="start">año; confianza</text>
+<text x="180" y="153" class="t t-s" text-anchor="start">ganada.</text>
+<path d="M308 135L316 135" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e05d-m)"/>
+<rect x="316" y="50" width="140" height="170" rx="8" class="c-enl" style="fill-opacity:0.6"/>
+<text x="328" y="72" class="t t-s t-b" text-anchor="start">3 · Se vuelve</text>
+<text x="328" y="89" class="t t-s t-b" text-anchor="start">mantenedora</text>
+<text x="328" y="108" class="t t-s" text-anchor="start">En 2023 recibe</text>
+<text x="328" y="123" class="t t-s" text-anchor="start">permisos de</text>
+<text x="328" y="138" class="t t-s" text-anchor="start">publicar versiones.</text>
+<path d="M456 135L464 135" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e05d-m)"/>
+<rect x="464" y="50" width="140" height="170" rx="8" class="c-apl" style="fill-opacity:0.6"/>
+<text x="476" y="72" class="t t-s t-b" text-anchor="start">4 · Publica 5.6.0</text>
+<text x="476" y="89" class="t t-s t-b" text-anchor="start">y 5.6.1</text>
+<text x="476" y="108" class="t t-s" text-anchor="start">Código malicioso en</text>
+<text x="476" y="123" class="t t-s" text-anchor="start">archivos de prueba,</text>
+<text x="476" y="138" class="t t-s" text-anchor="start">activado por la</text>
+<text x="476" y="153" class="t t-s" text-anchor="start">compilación.</text>
+<path d="M604 135L612 135" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e05d-m)"/>
+<rect x="612" y="50" width="140" height="170" rx="8" class="c-fis" style="fill-opacity:0.6"/>
+<text x="624" y="72" class="t t-s t-b" text-anchor="start">5 · Entra a las</text>
+<text x="624" y="89" class="t t-s t-b" text-anchor="start">distribuciones</text>
+<text x="624" y="108" class="t t-s" text-anchor="start">Versiones de</text>
+<text x="624" y="123" class="t t-s" text-anchor="start">desarrollo la</text>
+<text x="624" y="138" class="t t-s" text-anchor="start">empaquetan.</text>
+<path d="M752 135L760 135" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e05d-m)"/>
+<rect x="760" y="50" width="140" height="170" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="772" y="72" class="t t-s t-b" text-anchor="start">6 · Alguien lo</text>
+<text x="772" y="89" class="t t-s t-b" text-anchor="start">nota</text>
+<text x="772" y="108" class="t t-s" text-anchor="start">Freund nota que</text>
+<text x="772" y="123" class="t t-s" text-anchor="start">sshd tarda más y</text>
+<text x="772" y="138" class="t t-s" text-anchor="start">avisa (28 y 29 mar.</text>
+<text x="772" y="153" class="t t-s" text-anchor="start">2024).</text>
+<text x="20" y="432" class="t t-xs t-b t-m" text-anchor="start">Debajo de cada paso, el punto de control que pudo detenerlo</text>
+<rect x="20" y="264" width="140" height="150" rx="8" class="caja"/>
+<text x="32" y="286" class="t t-s" text-anchor="start">Más de un</text>
+<text x="32" y="301" class="t t-s" text-anchor="start">mantenedor y</text>
+<text x="32" y="316" class="t t-s" text-anchor="start">alguien que</text>
+<text x="32" y="331" class="t t-s" text-anchor="start">descanse a quien se</text>
+<text x="32" y="346" class="t t-s" text-anchor="start">agota.</text>
+<path d="M90.0 220L90.0 262" class="ln s-warm" fill="none" style="stroke-width:2;stroke-dasharray:6 4" marker-end="url(#e05d-w)"/>
+<rect x="168" y="264" width="140" height="150" rx="8" class="caja"/>
+<text x="180" y="286" class="t t-s" text-anchor="start">Pedir pruebas de</text>
+<text x="180" y="301" class="t t-s" text-anchor="start">identidad y</text>
+<text x="180" y="316" class="t t-s" text-anchor="start">trayectoria antes</text>
+<text x="180" y="331" class="t t-s" text-anchor="start">de dar permisos.</text>
+<path d="M238.0 220L238.0 262" class="ln s-warm" fill="none" style="stroke-width:2;stroke-dasharray:6 4" marker-end="url(#e05d-w)"/>
+<rect x="316" y="264" width="140" height="150" rx="8" class="caja"/>
+<text x="328" y="286" class="t t-s" text-anchor="start">Revisar quién</text>
+<text x="328" y="301" class="t t-s" text-anchor="start">cambia el script de</text>
+<text x="328" y="316" class="t t-s" text-anchor="start">compilación, no</text>
+<text x="328" y="331" class="t t-s" text-anchor="start">solo el código.</text>
+<path d="M386.0 220L386.0 262" class="ln s-warm" fill="none" style="stroke-width:2;stroke-dasharray:6 4" marker-end="url(#e05d-w)"/>
+<rect x="464" y="264" width="140" height="150" rx="8" class="caja"/>
+<text x="476" y="286" class="t t-s" text-anchor="start">Compilar desde el</text>
+<text x="476" y="301" class="t t-s" text-anchor="start">código fuente y</text>
+<text x="476" y="316" class="t t-s" text-anchor="start">comparar con el</text>
+<text x="476" y="331" class="t t-s" text-anchor="start">archivo publicado.</text>
+<path d="M534.0 220L534.0 262" class="ln s-warm" fill="none" style="stroke-width:2;stroke-dasharray:6 4" marker-end="url(#e05d-w)"/>
+<rect x="612" y="264" width="140" height="150" rx="8" class="caja"/>
+<text x="624" y="286" class="t t-s" text-anchor="start">Fijar versiones y</text>
+<text x="624" y="301" class="t t-s" text-anchor="start">esperar antes de</text>
+<text x="624" y="316" class="t t-s" text-anchor="start">adoptar una recién</text>
+<text x="624" y="331" class="t t-s" text-anchor="start">publicada.</text>
+<path d="M682.0 220L682.0 262" class="ln s-warm" fill="none" style="stroke-width:2;stroke-dasharray:6 4" marker-end="url(#e05d-w)"/>
+<rect x="760" y="264" width="140" height="150" rx="8" class="caja"/>
+<text x="772" y="286" class="t t-s" text-anchor="start">Medir tiempos de</text>
+<text x="772" y="301" class="t t-s" text-anchor="start">arranque y de</text>
+<text x="772" y="316" class="t t-s" text-anchor="start">conexión en las</text>
+<text x="772" y="331" class="t t-s" text-anchor="start">pruebas continuas.</text>
+<path d="M830.0 220L830.0 262" class="ln s-warm" fill="none" style="stroke-width:2;stroke-dasharray:6 4" marker-end="url(#e05d-w)"/>
+<text x="20" y="456" class="t t-s" text-anchor="start">Nadie hizo una sola cosa mal por sí sola: el ataque funcionó porque ninguna revisión era de nadie en particular.</text>
+<text x="20" y="478" class="t t-xs t-m" text-anchor="start">Un caso real de ingeniería social lenta; la defensa es repartir la carga, no culpar a quien estaba agotado.</text>
+</svg></div><figcaption><b>La cadena del ataque a xz y dónde pudo detenerse.</b> Un solo mantenedor bajo presión pública; una cuenta nueva que contribuye parches útiles durante más de un año; permisos de mantenedor en 2023; las versiones 5.6.0 y 5.6.1 con código malicioso en archivos de prueba, activado en la compilación; las distribuciones en desarrollo la empaquetan; alguien nota el retraso y avisa. Debajo de cada paso, un punto de control: más mantenedores, revisión de nuevos mantenedores, revisión del script de compilación, compilaciones reproducibles (<i>reproducible builds</i>: compilar el mismo código y obtener siempre el mismo programa, byte a byte), esperar antes de adoptar versiones recientes y medir tiempos en las pruebas continuas.</figcaption></figure><div class="prose"><p>Para tu trabajo en Reparto Ejemplo, lo práctico no es la culpa de nadie sino la lista de controles: fijar las versiones (y esperar unos días antes de adoptar una recién publicada), registrar de dónde viene cada dependencia, mirar si el proyecto tiene más de un mantenedor y, para los críticos, mirar quién publica y cómo. Cómo se analizan en detalle las cadenas de suministro (la lista de materiales de software o SBOM, <i>Software Bill of Materials</i>; las firmas; las compilaciones reproducibles) está en <a href="https://aaramirez.github.io/seguridad-informatica/11-cadena-de-suministro.html" target="_blank" rel="noopener">Seguridad informática</a>, y cómo se divulga una falla de este tipo en el capítulo 10, <a href="10-seguridad-y-divulgacion.html">Seguridad, hacking y divulgación responsable</a>.</p></div><div class="practica"><div class="practica-title"><span class="tag">En la terminal</span><h3>Cuenta cuántas personas sostienen una dependencia</h3></div><p>Necesitas <code>git</code> (comprueba con <code>git --version</code>). Clonarás solo el historial (sin los archivos) de <code>left-pad</code>, que es público y chico, y pedirás cuántas personas han hecho commits en el último año y en toda su historia. Cambia la dirección por la de una dependencia que uses de verdad.</p><div class="cmds"><div class="cmd-panel" data-so="win mac linux"><div class="cmd-l"><code>git clone --filter=blob:none --no-checkout https://github.com/left-pad/left-pad.git left-pad</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>cd left-pad</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>git shortlog -sn --since=1.year.ago HEAD</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>git shortlog -sn HEAD</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>git log -1 --format=%ad</code><button type="button" class="copiar">Copiar</button></div></div></div><ol class="steps"><li><span>La primera lista cuenta commits por persona en el último año; la segunda, en toda la historia.</span></li><li><span>Anota la fecha del último commit.</span></li><li><span>Repite con una dependencia directa de uno de tus proyectos (la dirección está en su <code>package.json</code> o en su página de npm).</span></li></ol><p><b>Qué observar:</b> <code>left-pad</code> no tiene ningún commit en el último año, y en toda su historia pocas personas pusieron la mayor parte de los cambios. Eso no es un defecto: es un paquete terminado. Pero muestra qué dato mirar (cuánta gente, cuán reciente) y qué <i>no</i> dice: un proyecto con una sola persona activa puede estar sano o a punto de cerrar.</p></div></section>
+<section><h2>Empresas que usan sin devolver, cambios de licencia y bifurcaciones</h2><div class="prose"><p>Hasta aquí el problema era de pocas personas sin recursos. Hay un segundo, el contrario: <b>empresas con recursos que construyen un negocio sobre el trabajo de otras</b>. Y un tercero, cuando la empresa que creó el proyecto siente que otras gigantes se llevan lo que ella sembró.</p><p>La reacción de varias empresas fue <b>cambiar la licencia</b> de un proyecto que antes era abierto, para impedir que otras lo ofrecieran como servicio. Se ven en casos públicos (cada uno con su versión de lo ocurrido):</p><ul><li><b>Elastic</b> (Elasticsearch y Kibana): en enero de 2021 pasó de la licencia Apache 2.0 a una doble licencia, la SSPL (<i>Server Side Public License</i>, que obliga a quien ofrece el programa como servicio a publicar también el código de su plataforma) y la Elastic License, que restringen ofrecer el producto como servicio. Amazon respondió con una <b>bifurcación</b> (<i>fork</i>, una copia del código que sigue su propio camino) llamada OpenSearch. En 2024 Elastic volvió a ofrecer una opción abierta (la AGPL, <i>Affero General Public License</i>).</li><li><b>HashiCorp</b> (Terraform): en agosto de 2023 cambió a la BSL (<i>Business Source License</i>, licencia de fuente empresarial), que deja leer y usar el código pero prohíbe ofrecerlo como producto competidor, y pasados unos años (hasta cuatro) se convierte en una licencia abierta; no es abierta según la OSI (<i>Open Source Initiative</i>). La respuesta fue la bifurcación <b>OpenTofu</b>, bajo la Linux Foundation.</li><li><b>Redis</b>: en marzo de 2024 pasó a las licencias RSALv2 (<i>Redis Source Available License</i>, que permite usar y modificar el código pero no venderlo como servicio gestionado) y SSPL, y la comunidad y la Linux Foundation lanzaron la bifurcación <b>Valkey</b>. En mayo de 2025 Redis añadió la AGPL a su versión 8.</li></ul><p>Se les llama <b>fuente disponible</b> (<i>source-available</i>): puedes leer el código, pero la licencia limita usos y por eso no cumple la definición de código abierto de la OSI (ver <a href="04-propiedad-intelectual-y-licencias.html">capítulo 4</a>). Las partes tienen argumentos que merecen respeto. La empresa creadora dice: «invertimos años y nos ven como un recurso; las nubes ganan con nuestro trabajo». Las nubes y la comunidad dicen: «ustedes eligieron una licencia abierta y la gente construyó sobre esa promesa». Hay un punto en que ambas coinciden: la licencia sola no resuelve la reciprocidad.</p></div><figure class="fig fig-flujo" id="05-diagrama-5"><div class="lienzo"><svg viewBox="0 0 920 470" style="min-width:760px" role="img" aria-label="El ciclo de un cambio de licencia y una bifurcación. Una empresa crea y mantiene un proyecto abierto. Otras empresas, entre ellas grandes nubes, lo ofrecen como servicio y ganan dinero sin aportar. La empresa dueña cambia la licencia a una que restringe ese uso, por ejemplo la SSPL o la Business Source License. La comunidad y las empresas afectadas bifurcan la última versión con licencia abierta y la mantienen bajo una fundación. Algunas empresas luego regresan a una licencia abierta, como Elastic con la AGPL en 2024 y Redis con la AGPL en 2025." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e05e-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e05e-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e05e-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e05e-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e05e-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="e05e-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e05e-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">CAMBIO DE LICENCIA Y BIFURCACIÓN: EL CICLO, CON CASOS REALES</text>
+<rect x="20" y="50" width="200" height="130" rx="8" class="c-fis" style="fill-opacity:0.6"/>
+<text x="32" y="72" class="t t-b" text-anchor="start">1 · Proyecto abierto</text>
+<text x="32" y="91" class="t t-s" text-anchor="start">Una empresa lo crea y lo</text>
+<text x="32" y="106" class="t t-s" text-anchor="start">mantiene con licencia</text>
+<text x="32" y="121" class="t t-s" text-anchor="start">permisiva.</text>
+<rect x="260" y="50" width="200" height="130" rx="8" class="c-tra" style="fill-opacity:0.6"/>
+<text x="272" y="72" class="t t-b" text-anchor="start">2 · Otros lo ofrecen</text>
+<text x="272" y="91" class="t t-s" text-anchor="start">Grandes nubes lo venden como</text>
+<text x="272" y="106" class="t t-s" text-anchor="start">servicio y la empresa dueña</text>
+<text x="272" y="121" class="t t-s" text-anchor="start">siente que no recibe nada.</text>
+<rect x="500" y="50" width="200" height="130" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="512" y="72" class="t t-b" text-anchor="start">3 · Cambia la licencia</text>
+<text x="512" y="91" class="t t-s" text-anchor="start">Una licencia que restringe</text>
+<text x="512" y="106" class="t t-s" text-anchor="start">ese uso: SSPL, BSL.</text>
+<rect x="740" y="50" width="160" height="130" rx="8" class="c-enl" style="fill-opacity:0.6"/>
+<text x="752" y="72" class="t t-b" text-anchor="start">4 · Bifurcación</text>
+<text x="752" y="91" class="t t-s" text-anchor="start">La comunidad copia la</text>
+<text x="752" y="106" class="t t-s" text-anchor="start">última versión</text>
+<text x="752" y="121" class="t t-s" text-anchor="start">abierta.</text>
+<path d="M220 115L260 115" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e05e-m)"/>
+<path d="M460 115L500 115" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e05e-m)"/>
+<path d="M700 115L740 115" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e05e-m)"/>
+<rect x="20" y="230" width="880" height="90" rx="8" class="caja"/>
+<text x="32" y="252" class="t t-b" text-anchor="start">Casos públicos</text>
+<text x="32" y="271" class="t t-s" text-anchor="start">Elastic pasa a SSPL en 2021 y Amazon bifurca OpenSearch; HashiCorp pasa a BSL en agosto de 2023 y nace OpenTofu; Redis pasa a RSALv2/SSPL en</text>
+<text x="32" y="286" class="t t-s" text-anchor="start">2024 y nace Valkey bajo la Linux Foundation.</text>
+<rect x="20" y="350" width="430" height="90" rx="8" class="c-apl" style="fill-opacity:0.6"/>
+<text x="32" y="372" class="t t-b" text-anchor="start">5 · A veces se regresa</text>
+<text x="32" y="391" class="t t-s" text-anchor="start">Elastic añade la AGPL en 2024; Redis la añade en 2025 con la</text>
+<text x="32" y="406" class="t t-s" text-anchor="start">versión 8.</text>
+<rect x="480" y="350" width="420" height="90" rx="8" class="c-fis" style="fill-opacity:0.6"/>
+<text x="492" y="372" class="t t-b" text-anchor="start">La pregunta ética</text>
+<text x="492" y="391" class="t t-s" text-anchor="start">¿Qué se debe a quien creó el proyecto, y qué a quienes confiaron</text>
+<text x="492" y="406" class="t t-s" text-anchor="start">en una licencia abierta?</text>
+<path d="M820 180L820 228" class="ln s-warm" fill="none" style="stroke-width:2" marker-end="url(#e05e-w)"/>
+</svg></div><figcaption><b>Cambio de licencia y bifurcación: el ciclo, con casos reales.</b> Un proyecto abierto se vuelve popular; otras empresas lo ofrecen como servicio y la creadora siente que no recibe nada; la creadora cambia la licencia; la comunidad bifurca la última versión abierta y la mantiene bajo una fundación; a veces, la creadora regresa a una licencia abierta. Elastic, HashiCorp y Redis recorrieron este camino entre 2021 y 2025.</figcaption></figure><div class="prose"><p>Un caso que no tiene que ver con licencias: en diciembre de 2021 la falla Log4Shell en la biblioteca de registros Apache Log4j afectó a millones de sistemas y obligó a un pequeño equipo de voluntarios a trabajar contra el reloj. Otra vez, un uso gigantesco sobre un soporte diminuto.</p><p><b>¿Se le debe algo a quien mantiene un proyecto abierto?</b> Con los marcos del capítulo <a href="02-marcos-eticos.html">2, Marcos éticos aplicados</a> se obtienen cinco respuestas que se complementan:</p><div class="tbl"><table><thead><tr><th>Marco</th><th>Qué dice sobre aportar a lo que se usa</th></tr></thead><tbody><tr><td>Consecuencias</td><td>Si cae un paquete crítico, el daño lo sufren los usuarios de la app; aportar es un seguro barato frente a un daño grande.</td></tr><tr><td>Deberes</td><td>Una regla universal «usar sin aportar nunca» destruiría lo que se usa: no puede quererse para todos. Hay un deber de reciprocidad.</td></tr><tr><td>Virtud</td><td>La gratitud y la justicia piden devolver; quien usa sin devolver, aunque no viole nada, no es ejemplo de ninguna.</td></tr><tr><td>Contrato</td><td>Detrás del velo de la ignorancia, nadie sabe si será quien usa o quien mantiene: elegiría una regla que no deje a los mantenedores sin apoyo.</td></tr><tr><td>Cuidado</td><td>Las dependencias son relaciones entre personas: quien depende cuida a quien lo sostiene, sobre todo si es frágil.</td></tr></tbody></table></div><p>Ninguna de las cinco dice cuánto ni a quién. Eso es una decisión, y es la de la siguiente sección.</p></div></section>
+<section><h2>Financiar los comunes: fundaciones, patrocinios y fondos públicos</h2><div class="prose"><p>Hay cuatro caminos, que ninguno resuelve solo el problema:</p><ul><li><b>Fundaciones y consorcios</b>: la Apache Software Foundation, la Linux Foundation, la Python Software Foundation o la Eclipse Foundation reúnen aportes de empresas y personas y dan un gobierno neutral a proyectos. De ese tipo es la Core Infrastructure Initiative de 2014. Su riesgo: las empresas que más aportan pueden pesar más en las decisiones.</li><li><b>Patrocinio individual</b>: plataformas como <b>GitHub Sponsors</b> y <b>Open Collective</b> permiten pagar a una persona o a un proyecto. Llega directo, pero es poco y desigual: pocos proyectos famosos concentran casi todo.</li><li><b>Contratos de soporte</b>: servicios como Tidelift cobran a las empresas por garantías de mantenimiento y reparten parte a quienes mantienen. Convierte al mantenedor en proveedor, con obligaciones.</li><li><b>Fondos públicos</b>: el <b>Sovereign Tech Agency</b> de Alemania (nació como Sovereign Tech Fund en 2022, con fondos del Parlamento) invierte en infraestructura abierta de la que depende la economía: ha financiado, por ejemplo, a OpenSSH (acceso remoto seguro), a PyPI (<i>Python Package Index</i>, el registro público de paquetes de Python) y a GNOME y KDE (dos entornos de escritorio de Linux, la interfaz gráfica que se ve en pantalla). En la Unión Europea hay programas de la misma familia, como los fondos NGI (<i>Next Generation Internet</i>). Su riesgo es depender de las prioridades políticas de un país.</li></ul></div><figure class="fig fig-comparacion" id="05-diagrama-6"><div class="lienzo"><svg viewBox="0 0 920 360" style="min-width:760px" role="img" aria-label="Cuatro maneras de financiar los bienes comunes digitales. Fundaciones y consorcios, como la Linux Foundation, la Apache Software Foundation o la Core Infrastructure Initiative nacida tras Heartbleed. Patrocinio directo y plataformas, como GitHub Sponsors u Open Collective, que da poco a muchos. Contratos con empresas que sostienen un proyecto, como Tidelift. Fondos públicos, como el Sovereign Tech Agency de Alemania. Cada una dice quién paga, qué ventaja tiene y qué riesgo trae." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e05f-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e05f-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e05f-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e05f-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e05f-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="e05f-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e05f-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">CUATRO MANERAS DE PAGAR POR LO COMÚN</text>
+<rect x="20" y="50" width="210" height="240" rx="8" class="c-fis" style="fill-opacity:0.6"/>
+<text x="32" y="72" class="t t-s t-b" text-anchor="start">Fundaciones y consorcios</text>
+<text x="32" y="91" class="t t-s" text-anchor="start">Pagan miembros corporativos.</text>
+<text x="32" y="106" class="t t-s" text-anchor="start">Ejemplos: Linux Foundation,</text>
+<text x="32" y="121" class="t t-s" text-anchor="start">Apache, la iniciativa CII tras</text>
+<text x="32" y="136" class="t t-s" text-anchor="start">Heartbleed.</text>
+<text x="32" y="154" class="t t-s" text-anchor="start">Ventaja: dinero estable y</text>
+<text x="32" y="169" class="t t-s" text-anchor="start">gobierno neutral.</text>
+<text x="32" y="187" class="t t-s" text-anchor="start">Riesgo: las empresas grandes</text>
+<text x="32" y="202" class="t t-s" text-anchor="start">mandan en la agenda.</text>
+<rect x="243" y="50" width="210" height="240" rx="8" class="c-tra" style="fill-opacity:0.6"/>
+<text x="255" y="72" class="t t-s t-b" text-anchor="start">Patrocinio individual</text>
+<text x="255" y="91" class="t t-s" text-anchor="start">Personas y empresas pequeñas</text>
+<text x="255" y="106" class="t t-s" text-anchor="start">aportan por GitHub Sponsors u</text>
+<text x="255" y="121" class="t t-s" text-anchor="start">Open Collective.</text>
+<text x="255" y="139" class="t t-s" text-anchor="start">Ventaja: llega directo a quien</text>
+<text x="255" y="154" class="t t-s" text-anchor="start">mantiene.</text>
+<text x="255" y="172" class="t t-s" text-anchor="start">Riesgo: poco y desigual; pocos</text>
+<text x="255" y="187" class="t t-s" text-anchor="start">proyectos famosos se llevan</text>
+<text x="255" y="202" class="t t-s" text-anchor="start">casi todo.</text>
+<rect x="466" y="50" width="210" height="240" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="478" y="72" class="t t-s t-b" text-anchor="start">Contratos de soporte</text>
+<text x="478" y="91" class="t t-s" text-anchor="start">Una empresa paga por garantías</text>
+<text x="478" y="106" class="t t-s" text-anchor="start">y mantenimiento; modelos como</text>
+<text x="478" y="121" class="t t-s" text-anchor="start">Tidelift reparten parte a los</text>
+<text x="478" y="136" class="t t-s" text-anchor="start">mantenedores.</text>
+<text x="478" y="154" class="t t-s" text-anchor="start">Ventaja: ingreso a cambio de un</text>
+<text x="478" y="169" class="t t-s" text-anchor="start">servicio.</text>
+<text x="478" y="187" class="t t-s" text-anchor="start">Riesgo: convierte al mantenedor</text>
+<text x="478" y="202" class="t t-s" text-anchor="start">en proveedor con obligaciones.</text>
+<rect x="689" y="50" width="210" height="240" rx="8" class="c-enl" style="fill-opacity:0.6"/>
+<text x="701" y="72" class="t t-s t-b" text-anchor="start">Fondos públicos</text>
+<text x="701" y="91" class="t t-s" text-anchor="start">Un Estado paga por</text>
+<text x="701" y="106" class="t t-s" text-anchor="start">infraestructura crítica; el</text>
+<text x="701" y="121" class="t t-s" text-anchor="start">Sovereign Tech Agency, creado</text>
+<text x="701" y="136" class="t t-s" text-anchor="start">en Alemania en 2022, es un</text>
+<text x="701" y="151" class="t t-s" text-anchor="start">ejemplo.</text>
+<text x="701" y="169" class="t t-s" text-anchor="start">Ventaja: escala y foco en lo</text>
+<text x="701" y="184" class="t t-s" text-anchor="start">crítico.</text>
+<text x="701" y="202" class="t t-s" text-anchor="start">Riesgo: depende de la política</text>
+<text x="701" y="217" class="t t-s" text-anchor="start">de un país.</text>
+<text x="20" y="320" class="t t-s" text-anchor="start">Ninguna sola alcanza: los proyectos mejor sostenidos combinan dos o tres.</text>
+<text x="20" y="340" class="t t-xs t-m" text-anchor="start">Los nombres son ejemplos públicos; el curso no recomienda ninguno.</text>
+</svg></div><figcaption><b>Cuatro maneras de pagar por lo común.</b> Fundaciones y consorcios (dinero estable, riesgo de que manden las empresas grandes); patrocinio individual (llega directo, pero es poco y desigual); contratos de soporte (ingreso a cambio de un servicio, con obligaciones); fondos públicos (escala y foco en lo crítico, con riesgo político). Los proyectos mejor sostenidos suelen combinar dos o tres.</figcaption></figure><div class="prose"><p>Además del dinero existe lo que <b>no</b> es dinero y también cuenta: tiempo del equipo para revisar y mantener (ceder horas de trabajo a un proyecto del que se depende), informes de error bien escritos, pruebas y documentación. En 2016 la investigadora Nadia Eghbal publicó para la Fundación Ford <i>Roads and Bridges</i> (caminos y puentes), un informe sobre «el trabajo invisible» de la infraestructura digital, que usa la imagen de las carreteras: nadie las valora hasta que se cierran.</p><p>Aquí entra tu laboratorio. Adriana Castillo, la directora de tecnología, te pide una propuesta: «tenemos un presupuesto pequeño para sostener lo que usamos; ¿a quién se lo damos?». El lab te deja elegir una estrategia sobre el árbol simulado de la app, ver qué paquetes críticos quedan sin respaldo y mirar cómo juzgaría cada marco tu regla.</p></div><div class="lab" id="05-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>El árbol de dependencias de la app de reparto: mira cuántos paquetes tienen un solo mantenedor y quién los financia</h3></div><p class="hint">Cada punto es un paquete de los 1.240 del árbol simulado: rojo si lo sostiene una sola persona, verde si alguien lo financia. Pulsa uno para ver cuántos paquetes quedarían sin mantenimiento si su mantenedor se va. Después fija un presupuesto con el deslizador, elige una estrategia (no patrocinar, los más usados, los frágiles críticos o al azar) y mira a quién afecta, con la lectura de los cinco marcos.</p><style>
+[id="05-lab-1"] .e51-sub{font:700 .78rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:6px 0 4px}
+[id="05-lab-1"] .e51-ctl{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font:500 .9rem var(--f-body)}
+[id="05-lab-1"] .e51-ctl select{padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:500 .9rem var(--f-body)}
+[id="05-lab-1"] .e51-arbol{width:100%;height:auto;display:block;background:var(--card);border:1px solid var(--line);border-radius:8px}
+[id="05-lab-1"] .e51-arbol text{fill:var(--muted);font:600 10px var(--f-body)}
+[id="05-lab-1"] .e51-arbol circle{cursor:pointer;stroke:none}
+[id="05-lab-1"] .e51-arbol .m0{fill:var(--muted);opacity:.45}
+[id="05-lab-1"] .e51-arbol .m1{fill:var(--warm)}
+[id="05-lab-1"] .e51-arbol .fin{fill:var(--good);stroke:var(--ink);stroke-width:1}
+[id="05-lab-1"] .e51-arbol .apag{opacity:.12}
+[id="05-lab-1"] .e51-arbol .afec{fill:var(--accent);opacity:1}
+[id="05-lab-1"] .e51-arbol .sel{fill:var(--ink);opacity:1;stroke:var(--warm);stroke-width:2}
+[id="05-lab-1"] .e51-ley{display:flex;flex-wrap:wrap;gap:4px 14px;font:500 .82rem var(--f-body);color:var(--muted);margin-top:4px}
+[id="05-lab-1"] .e51-ley i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+[id="05-lab-1"] .e51-est{display:grid;gap:6px}
+[id="05-lab-1"] .e51-est label{display:grid;grid-template-columns:auto 1fr;gap:2px 8px;align-items:start;border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--card);font:500 .9rem var(--f-body);cursor:pointer}
+[id="05-lab-1"] .e51-est label.on{border-color:var(--accent);background:var(--accent-soft)}
+[id="05-lab-1"] .e51-est small{grid-column:2;color:var(--muted);font:400 .82rem var(--f-body)}
+[id="05-lab-1"] .e51-barras{display:grid;gap:8px}
+[id="05-lab-1"] .e51-b{display:grid;grid-template-columns:minmax(120px,250px) minmax(0,1fr) 96px;gap:8px;align-items:center;font:500 .85rem var(--f-body)}
+[id="05-lab-1"] .e51-pista{height:14px;border-radius:7px;background:var(--paper);border:1px solid var(--line);overflow:hidden}
+[id="05-lab-1"] .e51-pista i{display:block;height:100%;transition:width .25s}
+[id="05-lab-1"] .e51-b em{font:700 .8rem var(--f-display);font-style:normal;text-align:right}
+[id="05-lab-1"] .e51-marcos{display:grid;gap:3px;font:400 .86rem var(--f-body);margin:4px 0 0;padding:0;list-style:none}
+[id="05-lab-1"] .e51-marcos b{font-family:var(--f-display)}
+@media (max-width:620px){[id="05-lab-1"] .e51-b{grid-template-columns:minmax(0,1fr) 80px}[id="05-lab-1"] .e51-pista{grid-column:1/3;order:3}}
+@media (prefers-reduced-motion:reduce){[id="05-lab-1"] .e51-pista i{transition:none}}
+</style>
+<div class="e51-sub">1. El árbol de dependencias de la app web (simulado con semilla): un punto por paquete</div>
+<div class="e51-ctl">
+  <label>Mostrar:
+    <select id="e51-ver">
+      <option value="todos">Todos los paquetes</option>
+      <option value="uno">Solo los de un mantenedor</option>
+      <option value="fin">Solo los financiados</option>
+      <option value="crit">Solo los críticos (un mantenedor, sin financiar, alcance de 100 paquetes o más)</option>
+    </select>
+  </label>
+  <span>Pulsa un punto: ¿qué pasa si su único mantenedor se va?</span>
+</div>
+<svg class="e51-arbol" id="e51-arbol" viewBox="0 0 760 240" role="img" aria-label="Árbol de 1.240 paquetes por niveles de profundidad. Cada punto es un paquete: rojo si tiene un solo mantenedor activo, gris si tiene varios, verde con borde si recibe financiamiento."></svg>
+<div class="e51-ley" id="e51-ley"><span><i style="background:var(--warm)"></i>un solo mantenedor</span><span><i style="background:var(--muted);opacity:.5"></i>varios mantenedores</span><span><i style="background:var(--good)"></i>con financiamiento</span><span><i style="background:var(--accent)"></i>afectado si el paquete elegido se abandona</span></div>
+<div class="e51-sub">2. Decide: ¿cómo gasta la empresa su presupuesto anual para sostener lo que usa?</div>
+<div class="e51-ctl">
+  <label>Presupuesto: <input type="range" id="e51-pres" min="0" max="30000" step="600" value="0" aria-label="Presupuesto anual en dólares"> <b id="e51-presv">0 USD/año</b></label>
+  <span>Cada patrocinio cuesta 600 USD al año (supuesto del laboratorio).</span>
+</div>
+<div class="e51-est" id="e51-est" role="radiogroup" aria-label="Estrategia de patrocinio"></div>
+<div class="e51-sub">3. A quién afecta</div>
+<div class="e51-barras" id="e51-bar"></div>
+<div class="readout texto" id="e51-out" aria-live="polite"></div>
+<div class="e51-sub">Cómo lo ven los cinco marcos del capítulo 2</div>
+<ul class="e51-marcos" id="e51-marcos"></ul>
+<div class="btns"><button type="button" id="e51-rei">Reiniciar</button></div>
+<p class="hint">El árbol es simulado (semilla fija): el número de paquetes, de mantenedores únicos y de financiados coincide con las cifras del capítulo, pero ningún paquete real tiene los nombres ni las relaciones de aquí. «Alcance» es la cantidad de paquetes que dependen de él, directa o indirectamente. El dinero no garantiza que una persona agotada siga ni que alguien revise lo que publica: reduce un riesgo, no lo elimina.</p></div><div class="prose"><p>Al probarlo notarás que <b>no hay una regla única «correcta»</b>: «los más usados» es fácil de explicar y deja a los frágiles; «los frágiles críticos» reduce más el riesgo y exige un criterio que alguien debe defender; el azar no juzga a nadie y casi no mueve el riesgo. Y notarás algo más: aun con dinero, un mantenedor agotado sigue agotado. El dinero ayuda a un humano a seguir; no remplaza a un equipo.</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Mira cómo se financia un proyecto de la lista de dependencias</h3></div><p>Abre en el navegador <code>https://opencollective.com/express</code> (una de las dependencias de la app) y, en otra pestaña, <code>https://scorecard.dev/viewer/?uri=github.com/expressjs/express</code> (los <i>OpenSSF Scorecards</i>, una revisión automática de prácticas de seguridad de un proyecto, entre ellas si está mantenido). No hace falta registro.</p><ol class="steps"><li><span>En Open Collective, busca cuánto dinero ha recibido el proyecto en el último año, cuánto gastó y en qué.</span></li><li><span>En Scorecard, mira la puntuación de «Maintained» y «Contributors».</span></li><li><span>Repite con una dependencia directa de uno de tus proyectos que sea chica.</span></li></ol><p><b>Qué observar:</b> los proyectos grandes y conocidos suelen tener una página de apoyo con ingresos visibles; los chicos, a veces ninguna. Compara el ingreso con la cantidad de proyectos que dependen de ellos. La puntuación de Scorecard es una señal (no una garantía): mira qué comprueba cada punto antes de fiarte de la cifra.</p></div></section>
+<section><h2>Wikipedia, OpenStreetMap y los datos abiertos</h2><div class="prose"><p>Los comunes digitales no son solo código. <b>Wikipedia</b> (2001) es una enciclopedia escrita por voluntarios bajo la licencia Creative Commons de atribución y compartir igual; la sostiene la Fundación Wikimedia, financiada sobre todo por donaciones de muchas personas pequeñas, con una regla notable: no tiene publicidad. <b>OpenStreetMap</b> (OSM, <i>OpenStreetMap</i>; fundado en 2004 por Steve Coast) es un mapa del mundo construido por mapeadores voluntarios, con licencia <b>ODbL</b> (<i>Open Database License</i>, licencia de base de datos abierta), que obliga a citar al proyecto y a compartir con la misma licencia las bases derivadas. Y los <b>datos abiertos</b> (<i>open data</i>) son los que gobiernos y organismos publican para que cualquiera los reutilice: calendarios, presupuestos, transporte, calidad del aire.</p><p>Reparto Ejemplo vive de eso sin que se note. Para calcular una ruta, <code>osrm-backend</code> usa datos de OpenStreetMap; los mapas de la app web se dibujan con <code>leaflet</code> sobre mapas de la comunidad. Ahí aparece un deber concreto que la licencia sí exige: <b>la atribución</b> («© colaboradores de OpenStreetMap»), y las condiciones de la ODbL si la empresa publica una base derivada. Y aparece uno que la licencia no exige pero la ética sí sugiere: la comunidad que corrige los mapas de Ciudad Ejemplo (una calle nueva en El Prado, un sentido mal marcado en San Rafael) es la que hace que las rutas sean correctas. Las políticas de uso de los servidores de la comunidad, además, limitan el uso intensivo: una empresa con 120.000 pedidos al día no puede apoyarse en servidores voluntarios sin acuerdo, y debe alojar los suyos o pagar a un proveedor.</p><p>Estos tres ejemplos muestran lo que Ostrom describió: <b>los comunes funcionan cuando tienen reglas, vigilancia, comunidad y un modelo de sostén</b>. También muestran su fragilidad: dependen de que muchas personas aporten y pocas se aprovechen, y de que el gobierno del proyecto no quede capturado por unos pocos. El «dato abierto» tiene su propio dilema, que se tratará en el capítulo 6, <a href="06-privacidad-y-vigilancia.html">Privacidad y vigilancia</a>: lo que se abre, también puede cruzarse para identificar personas.</p></div><div class="ml"><b>En la práctica</b><p><b>Dónde vive esto hoy.</b> Para medir la salud de una dependencia se usan los <i>OpenSSF Scorecards</i> (<code>scorecard.dev</code>), el repositorio del proyecto (contribuidores, actividad, <code>SECURITY.md</code>) y el propio registro: <code>npm fund</code>, <code>npm view</code> y <code>pip-licenses</code>. Para sostener proyectos se usan GitHub Sponsors, Open Collective, Tidelift, los fondos de fundaciones y los programas públicos como el Sovereign Tech Agency. Todos son ejemplos públicos del mercado: ninguno es necesario para aplicar la idea, que empieza por mirar el árbol y decidir una regla.</p></div></section>
+<section><h2>La idea clave</h2><div class="prose"><p>Una licencia dice lo que puedes hacer; no dice lo que le debes a quien lo sostiene. Heartbleed (un proyecto con un solo desarrollador de tiempo completo), left-pad (once líneas de las que dependían miles de compilaciones) y xz (un mantenedor agotado y una puerta trasera) muestran que la infraestructura compartida falla por quién la mantiene tanto como por cómo está escrita. La tragedia de los comunes no es inevitable (Ostrom), pero pide reglas, vigilancia y un modelo de sostén: fundaciones, patrocinio, contratos y fondos públicos. La infraestructura compartida necesita quien la sostenga: usarla crea una obligación, aunque la licencia no la pida.</p></div></section>
+<section><h2>Pruébate</h2><div class="quiz"><h3>Pruébate</h3><details><summary>¿Por qué una biblioteca de software abierto es un «bien público» y qué problema clásico produce?</summary><p>No es rival (copiarla no la gasta) ni excluible (la licencia permite usarla), así que cada usuario gana sin pagar y es un polizón en potencia; lo que se desgasta es el tiempo de quien mantiene.</p></details><details><summary>La app declara 48 dependencias y al instalarlas aparecen 1.240 paquetes. ¿Cómo se llaman las 1.192 restantes y por qué importan?</summary><p>Son dependencias transitivas, las de las dependencias. Nadie del equipo las eligió, pero su falla o cambio de dueño llega a la app.</p></details><details><summary>¿Qué tuvo en común el estado de OpenSSL antes de Heartbleed, left-pad y xz?</summary><p>En los tres, el bien común dependía de una persona o de muy pocas, sin presupuesto ni respaldo; eso convirtió un error, un conflicto o un ataque en un problema para miles.</p></details><details><summary>¿Qué es un «código abierto» según la OSI y por qué una licencia como la SSPL o la BSL no lo es?</summary><p>La definición de la OSI exige, entre otras cosas, no discriminar a personas ni usos; las licencias SSPL y BSL restringen usos (por ejemplo, ofrecerlo como servicio), así que son «fuente disponible».</p></details><details><summary>Una empresa dice «no violamos ninguna licencia al no aportar nada». ¿Es un buen argumento ético?</summary><p>Es un argumento legal, no ético: la licencia fija lo permitido; la ética pregunta por consecuencias, reciprocidad y cuidado, y los cinco marcos señalan alguna obligación de devolver.</p></details><details><summary>Con 6.000 USD al año y patrocinios de 600 USD, ¿a quién eliges, y qué pierdes con tu elección?</summary><p>No hay respuesta única: «los frágiles críticos» reduce más el riesgo pero deja a los poco visibles fuera de tu criterio; «los más usados» es más fácil de defender y puede dejar sin apoyo a un único mantenedor crítico.</p></details></div></section>
+<section><h2>Para investigar</h2><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Qué herramientas estiman el factor autobús (<i>truck factor</i>) de un repositorio público y qué datos del historial usan para calcularlo?<small>Pista: busca «truck factor GitHub repositories».</small></li><li>¿Cómo funcionan las compilaciones reproducibles y cómo habrían ayudado a detectar la puerta trasera de xz?<small>Pista: busca «reproducible builds xz backdoor».</small></li><li>¿Qué es una lista de materiales de software (SBOM) y qué formatos existen?<small>Pista: busca «SBOM SPDX CycloneDX».</small></li><li>Ostrom enunció ocho principios y el capítulo da cuatro ideas. ¿Cuáles son los otros y cuáles se aplican a un proyecto de software?<small>Pista: busca «Ostrom eight principles governing the commons».</small></li><li>¿Qué es la Open Source Pledge y a qué se compromete una empresa que la firma?<small>Pista: busca «Open Source Pledge per developer».</small></li></ol></div></section>
+<section><h2>Para saber más</h2><div class="vids"><span>Para saber más</span><a class="vid" href="https://en.wikipedia.org/wiki/Heartbleed" target="_blank" rel="noopener">Wikipedia, «Heartbleed» <small>cronología, financiamiento de OpenSSL y la iniciativa que siguió, en inglés</small></a><a class="vid" href="https://heartbleed.com/" target="_blank" rel="noopener">Heartbleed.com <small>la explicación original del error, en inglés</small></a><a class="vid" href="https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm" target="_blank" rel="noopener">npm, «Kik, left-pad, and npm» <small>la versión de npm sobre el caso left-pad, en inglés</small></a><a class="vid" href="https://research.swtch.com/xz-timeline" target="_blank" rel="noopener">Russ Cox, «Timeline of the xz open source attack» <small>la cronología con las fuentes, en inglés</small></a><a class="vid" href="https://www.openwall.com/lists/oss-security/2024/03/29/4" target="_blank" rel="noopener">Andres Freund, aviso a Openwall (29 mar. 2024) <small>el reporte original de quien descubrió la puerta trasera, en inglés</small></a><a class="vid" href="https://www.fordfoundation.org/work/learning/research-reports/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure/" target="_blank" rel="noopener">Ford Foundation, «Roads and Bridges» <small>el trabajo invisible de la infraestructura digital, en inglés</small></a><a class="vid" href="https://www.sovereign.tech/" target="_blank" rel="noopener">Sovereign Tech Agency <small>un fondo público de infraestructura abierta, en inglés</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function () {
+  var raiz = document.querySelector('[id="05-lab-1"]');
+  var $ = function (id) { return raiz.querySelector('#e51-' + id); };
+  //GEN-START
+  function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function generar() {
+    var rnd = mulberry32(2016);
+    var TAM = [48, 210, 330, 320, 220, 112], capa = [], first = [];
+    var N = 0;
+    TAM.forEach(function (t, k) { first.push(N); for (var i = 0; i < t; i++) capa.push(k); N += t; });
+    var dep = [], deps = [];
+    for (var i = 0; i < N; i++) { dep.push([]); deps.push([]); }
+    for (i = first[1]; i < N; i++) {
+      var k = capa[i], nPadres = Math.min(60, Math.floor(Math.pow(1 - rnd(), -1 / 1.2))), elegidos = [];
+      for (var q = 0; q < nPadres; q++) {
+        var lo = q === 0 ? first[k - 1] : Math.max(0, first[k] - 260), hi = first[k];
+        var sel = lo + Math.floor(rnd() * (hi - lo));
+        if (elegidos.indexOf(sel) < 0) elegidos.push(sel);
+      }
+      elegidos.forEach(function (p) { dep[i].push(p); deps[p].push(i); });
+    }
+    var alcance = [];
+    for (i = 0; i < N; i++) {
+      var vis = {}, pila = [i], n = 0; vis[i] = 1;
+      while (pila.length) { var x = pila.pop(); n++; dep[x].forEach(function (y) { if (!vis[y]) { vis[y] = 1; pila.push(y); } }); }
+      alcance.push(n - 1);
+    }
+    function muestra(m, w) {
+      var ks = []; for (var z = 0; z < N; z++) ks.push([-Math.log(rnd() + 1e-9) / w(z), z]);
+      ks.sort(function (a, b) { return a[0] - b[0]; });
+      var s = {}; for (z = 0; z < m; z++) s[ks[z][1]] = 1; return s;
+    }
+    var uno = muestra(410, function (z) { return 1 + capa[z] * 0.6; });
+    var fin = muestra(31, function (z) { return (alcance[z] + 1) * (uno[z] ? 0.2 : 1); });
+    return { N: N, capa: capa, first: first, dep: dep, alcance: alcance, uno: uno, fin: fin, rnd: rnd, TAM: TAM };
+  }
+  //GEN-END
+  var G = generar(), N = G.N;
+  var UMBRAL = 100;
+  var nombresA = ['pad', 'fecha', 'texto', 'url', 'mapa', 'cola', 'cache', 'json', 'ruta', 'color', 'lista', 'hilo', 'moneda', 'cifra', 'paquete', 'tiles', 'puente', 'filtro'];
+  var nombresB = ['util', 'base', 'core', 'mini', 'kit', 'lite', 'plus', 'x', 'parse', 'lib'];
+  var nombres = [];
+  for (var i = 0; i < N; i++) nombres.push(nombresA[(i * 7 + 3) % nombresA.length] + '-' + nombresB[(i * 5 + Math.floor(i / 11)) % nombresB.length] + '-' + i);
+  function esUno(i) { return !!G.uno[i]; }
+  var apoyados = {}, sel = -1;
+  function nf(x, d) { var s = Number(x).toFixed(d || 0).split('.'); s[0] = s[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.'); return s.join(','); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function finan(i) { return !!G.fin[i] || !!apoyados[i]; }
+  function critico(i) { return esUno(i) && !finan(i) && G.alcance[i] >= UMBRAL; }
+  function criticosTotal() { var n = 0; for (var i = 0; i < N; i++) if (critico(i)) n++; return n; }
+  var CRIT0 = (function () { var n = 0; for (var i = 0; i < N; i++) if (esUno(i) && !G.fin[i] && G.alcance[i] >= UMBRAL) n++; return n; })();
+  var ESTR = [
+    ['nada', 'No patrocinar: solo usar', 'Es lo de hoy: nadie de la empresa aporta, salvo que la licencia lo pida.'],
+    ['usados', 'Los más usados', 'Sube a los de mayor alcance, tengan uno o varios mantenedores. Fácil de justificar; no siempre ayuda al más frágil.'],
+    ['fragiles', 'Los frágiles críticos', 'Un solo mantenedor, sin financiar y con mucho alcance. Apunta al riesgo, pero deja fuera lo menos conocido.'],
+    ['azar', 'Parejo, al azar', 'Un sorteo entre quienes aún no reciben dinero. Reparte sin juzgar, y es poco eficaz contra el riesgo.']
+  ];
+  var MARCOS = {
+    nada: ['Consecuencias', 'Ahorra dinero y acumula riesgo: si un paquete crítico cae, el costo lo pagan los usuarios de la app.', 'Deberes', 'La licencia lo permite; queda por ver si la reciprocidad es un deber o una cortesía.', 'Virtud', 'Quien usa sin devolver rara vez es ejemplo de justicia o de gratitud.', 'Contrato', 'Detrás del velo, quienes mantienen no aceptarían una regla que no les devuelve nada.', 'Cuidado', 'Las relaciones de dependencia no se cuidan solas: hay personas detrás de cada paquete.'],
+    usados: ['Consecuencias', 'Cubre mucho uso, aunque el dinero llega donde ya hay más recursos.', 'Deberes', 'Es una regla clara y universal: se paga según cuánto se depende.', 'Virtud', 'Es prudente, pero deja sin ver a los discretos.', 'Contrato', 'Podría aceptarse como regla general, con un tope para los muy grandes.', 'Cuidado', 'Atiende a quien ya es visible y descuida a los frágiles.'],
+    fragiles: ['Consecuencias', 'Reduce más riesgo por dólar, que es lo que más importa si el árbol cae.', 'Deberes', 'Protege a quienes, sin ser vistos, sostienen a otros.', 'Virtud', 'Generosidad con criterio: busca a quien más lo necesita.', 'Contrato', 'Es lo que elegirías sin saber si serías el mantenedor agotado.', 'Cuidado', 'Pone el foco en las personas más expuestas, que es lo que pide este marco.'],
+    azar: ['Consecuencias', 'Reduce poco el riesgo por dólar: gasta parejo y no donde importa.', 'Deberes', 'Trata igual a todos, pero ignora lo que cada uno aporta o necesita.', 'Virtud', 'Evita la parcialidad, aunque pierde la prudencia.', 'Contrato', 'Aceptable detrás del velo si no hay mejor información.', 'Cuidado', 'No mira a nadie en particular, justo lo que pide el cuidado.']
+  };
+  var estr = 'nada';
+  function ordena() {
+    var lista = [], i;
+    for (i = 0; i < N; i++) {
+      if (finan(i)) continue;
+      if (estr === 'usados') lista.push([-G.alcance[i], i]);
+      else if (estr === 'fragiles' && esUno(i)) lista.push([-G.alcance[i], i]);
+    }
+    if (estr === 'azar') {
+      var r = 12345, cand = [];
+      for (i = 0; i < N; i++) if (!finan(i)) cand.push(i);
+      for (i = cand.length - 1; i > 0; i--) { r = (r * 1103515245 + 12345) % 2147483648; var j = r % (i + 1), t = cand[i]; cand[i] = cand[j]; cand[j] = t; }
+      return cand;
+    }
+    lista.sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; });
+    return lista.map(function (x) { return x[1]; });
+  }
+  function aplicar() {
+    apoyados = {};
+    var k = Math.floor(+$('pres').value / 600);
+    if (estr === 'nada' || k <= 0) return 0;
+    var o = ordena(); k = Math.min(k, o.length);
+    for (var i = 0; i < k; i++) apoyados[o[i]] = 1;
+    return k;
+  }
+  function afectados(s) {
+    var vis = {}, pila = [s], n = 0, directos = 0; vis[s] = 1;
+    while (pila.length) { var x = pila.pop(); n++; if (G.capa[x] === 0) directos++; G.dep[x].forEach(function (y) { if (!vis[y]) { vis[y] = 1; pila.push(y); } }); }
+    return { set: vis, n: n - 1, directos: directos };
+  }
+  function pos(i) {
+    var k = G.capa[i], idx = i - G.first[k], porFila = 76, x = 66 + (idx % porFila) * 9, y0 = 10;
+    for (var q = 0; q < k; q++) y0 += Math.ceil(G.TAM[q] / porFila) * 9 + 8;
+    return [x, y0 + Math.floor(idx / porFila) * 9 + 4];
+  }
+  function pintarArbol() {
+    var ver = $('ver').value, h = '', af = sel >= 0 ? afectados(sel) : null;
+    var y0 = 10;
+    for (var k = 0; k < G.TAM.length; k++) {
+      h += '<text x="4" y="' + (y0 + 8) + '">' + (k === 0 ? 'Directas' : 'Nivel ' + (k + 1)) + '</text>';
+      y0 += Math.ceil(G.TAM[k] / 76) * 9 + 8;
+    }
+    for (var i = 0; i < N; i++) {
+      var p = pos(i), cl = finan(i) ? 'fin' : esUno(i) ? 'm1' : 'm0';
+      var oculto = ver === 'uno' ? !esUno(i) : ver === 'fin' ? !finan(i) : ver === 'crit' ? !critico(i) : false;
+      if (oculto) cl += ' apag';
+      if (af && af.set[i]) cl = 'afec';
+      if (i === sel) cl = 'sel';
+      h += '<circle class="' + cl + '" data-i="' + i + '" cx="' + p[0] + '" cy="' + p[1] + '" r="3.4"/>';
+    }
+    $('arbol').innerHTML = h;
+  }
+  function barra(nombre, frac, color, texto) {
+    return '<div class="e51-b"><span>' + nombre + '</span><span class="e51-pista"><i style="width:' + Math.max(1, Math.round(Math.min(1, frac) * 100)) + '%;background:' + color + '"></i></span><em>' + texto + '</em></div>';
+  }
+  function pintar() {
+    var k = aplicar(), uno = 0, fin = 0, i;
+    for (i = 0; i < N; i++) { if (esUno(i)) uno++; if (finan(i)) fin++; }
+    var crit = criticosTotal(), unoFin = 0, alcUno = 0, alcUnoFin = 0;
+    for (i = 0; i < N; i++) if (esUno(i)) { alcUno += G.alcance[i]; if (finan(i)) { unoFin++; alcUnoFin += G.alcance[i]; } }
+    var gasto = k * 600;
+    $('presv').textContent = nf(+$('pres').value) + ' USD/año';
+    Array.prototype.forEach.call($('est').children, function (l) { var r = l.querySelector('input'); l.className = r.checked ? 'on' : ''; });
+    $('bar').innerHTML =
+      barra('Tu empresa: paquetes críticos aún sin respaldo', CRIT0 ? crit / CRIT0 : 0, 'var(--warm)', crit + ' de ' + CRIT0) +
+      barra('Mantenedores únicos: alcance cubierto por dinero', alcUno ? alcUnoFin / alcUno : 0, 'var(--good)', nf(100 * alcUnoFin / (alcUno || 1)) + ' %') +
+      barra('Otras empresas que usan los mismos paquetes', CRIT0 ? 1 - crit / CRIT0 : 0, 'var(--accent)', 'beneficio indirecto') +
+      barra('Costo anual para la empresa', gasto / 30000, 'var(--muted)', nf(gasto) + ' USD');
+    var nombre = ESTR.filter(function (e) { return e[0] === estr; })[0][1];
+    var msg = 'El árbol tiene ' + nf(N) + ' paquetes: ' + nf(uno) + ' (' + nf(100 * uno / N) + ' %) con un solo mantenedor activo y ' + nf(fin) + ' con algún financiamiento, de los cuales ' + (fin - k) + ' ya lo recibían. ';
+    if (sel >= 0) { var a = afectados(sel); msg += 'Si «' + nombres[sel] + '» se abandona (' + (esUno(sel) ? 'tiene un solo mantenedor' : 'tiene varios mantenedores, así que es menos probable que caiga') + '), ' + nf(a.n) + ' paquetes que dependen de él quedan sin mantenimiento y ' + nf(a.directos - (G.capa[sel] === 0 ? 1 : 0)) + ' de tus 48 dependencias directas se ven afectadas. '; }
+    if (estr === 'nada' || k === 0) msg += 'Sin patrocinios quedan ' + crit + ' paquetes críticos sin respaldo: no hay una decisión «correcta», pero esta es la que acumula más riesgo.';
+    else msg += 'Con «' + nombre.toLowerCase() + '» y ' + nf(gasto) + ' USD al año respaldas ' + k + ' paquetes y quedan ' + crit + ' críticos sin respaldo (de ' + CRIT0 + '): ' + (crit < CRIT0 / 2 ? 'baja mucho el riesgo.' : crit === CRIT0 ? 'esta regla no toca el riesgo que más pesa.' : 'baja el riesgo, pero queda mucho por cubrir.');
+    $('out').innerHTML = '<span>' + esc(msg) + '</span>';
+    var m = MARCOS[estr], u = $('marcos'); u.innerHTML = '';
+    for (i = 0; i < m.length; i += 2) { var li = document.createElement('li'); li.innerHTML = '<b>' + m[i] + ':</b> ' + esc(m[i + 1]); u.appendChild(li); }
+    pintarArbol();
+  }
+  ESTR.forEach(function (e) {
+    var l = document.createElement('label');
+    l.innerHTML = '<input type="radio" name="e51-estr" value="' + e[0] + '"' + (e[0] === 'nada' ? ' checked' : '') + '><span>' + esc(e[1]) + '</span><small>' + esc(e[2]) + '</small>';
+    l.querySelector('input').addEventListener('change', function () { estr = e[0]; if (estr !== 'nada' && +$('pres').value === 0) $('pres').value = 6000; pintar(); });
+    $('est').appendChild(l);
+  });
+  $('pres').addEventListener('input', pintar);
+  $('ver').addEventListener('change', pintar);
+  $('arbol').addEventListener('click', function (ev) {
+    var t = ev.target; if (!t || !t.dataset || t.dataset.i === undefined) return;
+    var i = +t.dataset.i; sel = sel === i ? -1 : i; pintar();
+  });
+  $('rei').addEventListener('click', function () {
+    estr = 'nada'; sel = -1; $('pres').value = 0; $('ver').value = 'todos';
+    Array.prototype.forEach.call($('est').children, function (l) { var r = l.querySelector('input'); r.checked = r.value === 'nada'; });
+    pintar();
+  });
+  pintar();
+})();
+</script>
+</body>
+</html>

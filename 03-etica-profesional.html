@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ética profesional · Ética y sociedad de la computación · Ética y sociedad de la computación</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Marcos éticos aplicados, ética profesional, propiedad intelectual y licencias de software, privacidad y vigilancia, poder de las plataformas, trabajo y automatización, accesibilidad, divulgación de vulnerabilidades y sostenibilidad, con casos reales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="etica-profesional">
+<header class="topbar"><a class="brand" href="index.html"><b>Ética</b> y sociedad de la computación</a><span class="eyebrow">Curso visual e interactivo · Computación</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 03 DE 12</span><h1>Ética profesional y códigos de conducta</h1><p class="lede">Entras como desarrolladora al equipo de pagos de Reparto Ejemplo. La función nueva, el «pago dividido», cobra dos veces a 1 de cada 2.000 pedidos cuando dos personas pagan en el mismo segundo. El viernes empieza la «Semana del antojo» y se esperan 40.000 pedidos divididos: unos 20 cobros dobles. Tu jefe de equipo te pide lanzar y «arreglarlo en la siguiente versión». Nadie hizo trampa y nadie es un villano; aun así, alguien tiene que decidir qué se le debe a quienes pagan. Este capítulo recorre lo que la profesión se exige a sí misma, cómo se dice que no sin romper un equipo y qué pasa cuando decir que no no basta.</p></header>
+<p class="aviso-curado" role="note">El material de Computación está en proceso de curado: puede tener errores.</p>
+<section><h2>Qué es una profesión y qué le debe al público</h2><div class="prose"><p>El <a href="01-por-que-etica.html">capítulo 1</a> mostró cuatro casos en los que el software hizo daño sin que nadie lo quisiera, y el <a href="02-marcos-eticos.html">capítulo 2</a> dio cinco lentes (consecuencias, deberes, virtud, contrato y cuidado) para mirar un dilema. Falta una pregunta más cercana: <b>¿qué se espera de ti, como persona que escribe software, cuando el dilema llega a tu escritorio?</b> No es lo mismo ser buena persona que ser buena profesional: la segunda tiene obligaciones específicas hacia gente que nunca conocerás.</p></div><div class="analogia"><b>Imagínalo así</b><p>Cuando cruzas un puente no revisas sus cálculos. Confías en que una ingeniera los hizo, los firmó y respondería si fallaran. Esa confianza ciega es posible porque la profesión se comprometió, a cambio de que la sociedad le confíe una tarea que nadie más puede juzgar, a anteponer la seguridad de quien cruza a la comodidad de quien paga. Una <b>profesión</b> (<i>profession</i>) es un oficio con conocimiento especializado, cierta autonomía para ejercerlo y un pacto con el público: «confíen en nosotros porque ustedes no pueden verificarnos, y a cambio nos obligamos».</p></div><div class="prose"><p>Las profesiones clásicas (medicina, derecho, ingeniería civil) sostienen ese pacto con tres piezas: una formación reconocida, un <b>código de ética</b> (<i>code of ethics</i>, el texto en que la profesión escribe sus obligaciones) y, casi siempre, una <b>licencia</b> (<i>licensing</i>, el permiso legal que se pierde si se viola el código). La computación tiene códigos desde hace décadas y formación reconocida, pero en la mayoría de los países no exige licencia para escribir software, ni siquiera el que cobra a millones de personas. Quien programa el cobro de Reparto Ejemplo no firma nada ante nadie.</p><p>Eso cambia de dónde sale la fuerza del código: no de un tribunal profesional, sino de tres presiones más débiles pero reales. La primera es la <b>reputación</b> entre colegas: nadie quiere ser quien dejó pasar el error. La segunda es el <b>empleo</b>: cada vez más empresas piden conocer y aplicar algún código. La tercera, la más importante, es tu propio <b>juicio</b>: el código no te protege ni te obliga, te da un vocabulario compartido para razonar. En palabras del código de la <b>ACM</b> (<i>Association for Computing Machinery</i>, asociación de maquinaria computacional), no es un algoritmo para resolver problemas éticos, sino una base para decidir.</p><p>También hay que separar dos lealtades que se confunden. Quien te contrata tiene derecho a tu esfuerzo, a tu confidencialidad razonable y a tu criterio técnico. El público, que nunca te contrató, tiene derecho a que lo que construyas no lo dañe. La mayoría de los días las dos lealtades coinciden: construir bien es bueno para todos. El capítulo trata de los días en que no.</p></div><figure class="fig fig-esquema" id="03-diagrama-1"><div class="lienzo"><svg viewBox="0 0 920 500" style="min-width:760px" role="img" aria-label="A quién se le debe qué. En el centro, tú, en el equipo de pagos. Alrededor, cuatro destinatarios de obligaciones: el público (usuarios, repartidores y restaurantes), con un trazo más grueso porque es la consideración principal; el empleador, los colegas y la profesión. Cada uno lleva un ejemplo del equipo de pagos de Reparto Ejemplo." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="g31-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="g31-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="g31-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="g31-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">A QUIÉN SE LE DEBE QUÉ</text>
+<rect x="375" y="217" width="170" height="76" rx="8" class="c-tra"/>
+<text x="460" y="249" class="t t-b" text-anchor="middle">Tú</text>
+<text x="460" y="269" class="t t-s" text-anchor="middle">equipo de pagos</text>
+<rect x="250" y="42" width="420" height="118" rx="8" class="c-red"/>
+<text x="460" y="64" class="t t-b" text-anchor="middle">El público</text>
+<text x="460" y="89" class="t t-s" text-anchor="middle">Quienes pagan, reparten y comen: clientes, repartidores y</text>
+<text x="460" y="103" class="t t-s" text-anchor="middle">restaurantes.</text>
+<text x="460" y="123" class="t t-s" text-anchor="middle">Ejemplo: que un pago no se cobre dos veces.</text>
+<rect x="20" y="205" width="290" height="100" rx="8" class="caja"/>
+<text x="165" y="227" class="t t-b" text-anchor="middle">El empleador</text>
+<text x="165" y="252" class="t t-s" text-anchor="middle">Tu esfuerzo, tu criterio técnico y una</text>
+<text x="165" y="266" class="t t-s" text-anchor="middle">confidencialidad razonable.</text>
+<text x="165" y="286" class="t t-s" text-anchor="middle">Ejemplo: cumplir la fecha cuando se puede.</text>
+<rect x="610" y="205" width="290" height="100" rx="8" class="caja"/>
+<text x="755" y="227" class="t t-b" text-anchor="middle">Los colegas</text>
+<text x="755" y="252" class="t t-s" text-anchor="middle">Revisar su código y aceptar la revisión del</text>
+<text x="755" y="266" class="t t-s" text-anchor="middle">tuyo.</text>
+<text x="755" y="286" class="t t-s" text-anchor="middle">Ejemplo: avisar que falta una prueba.</text>
+<rect x="250" y="360" width="420" height="112" rx="8" class="caja"/>
+<text x="460" y="382" class="t t-b" text-anchor="middle">La profesión</text>
+<text x="460" y="407" class="t t-s" text-anchor="middle">Mantener la confianza que la sociedad le da: competencia,</text>
+<text x="460" y="421" class="t t-s" text-anchor="middle">honestidad, no ocultar fallas.</text>
+<text x="460" y="441" class="t t-s" text-anchor="middle">Ejemplo: no validar una frase falsa de marketing.</text>
+<path d="M460 217L460 160" class="ln s-warm" style="stroke-width:4.5" marker-end="url(#g31-w)"/>
+<path d="M375 255L310 255" class="ln" style="stroke-width:2" marker-end="url(#g31-m)"/>
+<path d="M545 255L610 255" class="ln" style="stroke-width:2" marker-end="url(#g31-m)"/>
+<path d="M460 293L460 360" class="ln" style="stroke-width:2" marker-end="url(#g31-m)"/>
+<text x="482" y="196" class="t t-s k-warm" text-anchor="start">primero cuando hay riesgo de daño</text>
+</svg></div><figcaption><b>A quién se le debe qué.</b> En el centro, tú. Alrededor, cuatro destinatarios de obligaciones: el público (usuarios, repartidores, restaurantes), el empleador, los colegas y la profesión. Los trazos son más gruesos hacia el público porque, según el código de la ACM, el bien público es la consideración principal. Cada destinatario lleva un ejemplo del equipo de pagos de Reparto Ejemplo.</figcaption></figure></section>
+<section><h2>El código de ética de la ACM (2018) y el código de ingeniería de software de la IEEE-CS y la ACM</h2><div class="prose"><p>La ACM publicó la versión actual de su <b>Código de Ética y Conducta Profesional</b> (<i>Code of Ethics and Professional Conduct</i>) en 2018, y reemplazó al de 1992. Aplica a sus miembros, pero se usa como referencia en universidades y empresas de todo el mundo. Está escrito como una lista de principios, cada uno con sus pautas, en cuatro secciones:</p><ul><li><b>Sección 1, principios éticos generales</b> (1.1 a 1.7): contribuir al bienestar de la sociedad, reconociendo que todas las personas son afectadas por la computación; evitar el daño; ser honesta y digna de confianza; ser justa y no discriminar; respetar el trabajo necesario para producir ideas y programas (propiedad intelectual); respetar la privacidad; y respetar la confidencialidad.</li><li><b>Sección 2, responsabilidades profesionales</b> (2.1 a 2.9): calidad en los procesos y en los productos; competencia y conducta; conocer y respetar las reglas vigentes; aceptar y dar revisión profesional; evaluar sistemas y sus riesgos de manera completa; trabajar solo en lo que se sabe; fomentar la comprensión pública; acceder a recursos solo con autorización; y diseñar sistemas robustos y de seguridad usable.</li><li><b>Sección 3, liderazgo</b> (3.1 a 3.7): para quien dirige personas o decide sobre sistemas, con el bien público como preocupación central, y un cuidado especial con los sistemas que pasan a ser parte de la infraestructura de la sociedad.</li><li><b>Sección 4, cumplimiento</b> (4.1 y 4.2): defender los principios y tratar su violación como incompatible con ser miembro de la ACM.</li></ul></div><figure class="fig fig-esquema" id="03-diagrama-2"><div class="lienzo"><svg viewBox="0 0 940 496" style="min-width:820px" role="img" aria-label="El mapa del código de ética de la ACM de 2018. Cuatro secciones: 1, principios éticos generales (1.1 a 1.7); 2, responsabilidades profesionales (2.1 a 2.9); 3, liderazgo (3.1 a 3.7); 4, cumplimiento (4.1 y 4.2). Los principios que usan los laboratorios del capítulo van resaltados: 1.1, 1.2, 1.3, 1.5, 1.6, 1.7, 2.1, 2.3, 2.5, 2.6, 2.7, 2.8, 2.9 y 3.1." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="g32-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="g32-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="g32-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="g32-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">EL CÓDIGO DE LA ACM (2018), EN CUATRO SECCIONES</text>
+<text x="20" y="58" class="t t-b k-apl" text-anchor="start">1  Principios éticos generales</text>
+<rect x="20" y="68" width="92" height="52" rx="6" class="c-tra"/>
+<text x="66" y="85" class="t t-s t-b" text-anchor="middle">1.1</text>
+<text x="66" y="100" class="t t-xs" text-anchor="middle">Bienestar</text>
+<rect x="118" y="68" width="92" height="52" rx="6" class="c-tra"/>
+<text x="164" y="85" class="t t-s t-b" text-anchor="middle">1.2</text>
+<text x="164" y="100" class="t t-xs" text-anchor="middle">Evitar el daño</text>
+<rect x="216" y="68" width="92" height="52" rx="6" class="c-tra"/>
+<text x="262" y="85" class="t t-s t-b" text-anchor="middle">1.3</text>
+<text x="262" y="100" class="t t-xs" text-anchor="middle">Honestidad</text>
+<rect x="314" y="68" width="92" height="52" rx="6" class="caja"/>
+<text x="360" y="85" class="t t-s t-b" text-anchor="middle">1.4</text>
+<text x="360" y="100" class="t t-xs" text-anchor="middle">Justicia</text>
+<rect x="412" y="68" width="92" height="52" rx="6" class="c-tra"/>
+<text x="458" y="85" class="t t-s t-b" text-anchor="middle">1.5</text>
+<text x="458" y="100" class="t t-xs" text-anchor="middle">Propiedad</text>
+<text x="458" y="112" class="t t-xs" text-anchor="middle">intelectual</text>
+<rect x="510" y="68" width="92" height="52" rx="6" class="c-tra"/>
+<text x="556" y="85" class="t t-s t-b" text-anchor="middle">1.6</text>
+<text x="556" y="100" class="t t-xs" text-anchor="middle">Privacidad</text>
+<rect x="608" y="68" width="92" height="52" rx="6" class="c-tra"/>
+<text x="654" y="85" class="t t-s t-b" text-anchor="middle">1.7</text>
+<text x="654" y="100" class="t t-xs" text-anchor="middle">Confidencialidad</text>
+<text x="20" y="152" class="t t-b k-tra" text-anchor="start">2  Responsabilidades profesionales</text>
+<rect x="20" y="162" width="92" height="52" rx="6" class="c-tra"/>
+<text x="66" y="179" class="t t-s t-b" text-anchor="middle">2.1</text>
+<text x="66" y="194" class="t t-xs" text-anchor="middle">Calidad</text>
+<rect x="118" y="162" width="92" height="52" rx="6" class="caja"/>
+<text x="164" y="179" class="t t-s t-b" text-anchor="middle">2.2</text>
+<text x="164" y="194" class="t t-xs" text-anchor="middle">Competencia</text>
+<rect x="216" y="162" width="92" height="52" rx="6" class="c-tra"/>
+<text x="262" y="179" class="t t-s t-b" text-anchor="middle">2.3</text>
+<text x="262" y="194" class="t t-xs" text-anchor="middle">Respetar las</text>
+<text x="262" y="206" class="t t-xs" text-anchor="middle">reglas</text>
+<rect x="314" y="162" width="92" height="52" rx="6" class="caja"/>
+<text x="360" y="179" class="t t-s t-b" text-anchor="middle">2.4</text>
+<text x="360" y="194" class="t t-xs" text-anchor="middle">Revisión</text>
+<rect x="412" y="162" width="92" height="52" rx="6" class="c-tra"/>
+<text x="458" y="179" class="t t-s t-b" text-anchor="middle">2.5</text>
+<text x="458" y="194" class="t t-xs" text-anchor="middle">Evaluar</text>
+<text x="458" y="206" class="t t-xs" text-anchor="middle">riesgos</text>
+<rect x="510" y="162" width="92" height="52" rx="6" class="c-tra"/>
+<text x="556" y="179" class="t t-s t-b" text-anchor="middle">2.6</text>
+<text x="556" y="194" class="t t-xs" text-anchor="middle">Solo lo que</text>
+<text x="556" y="206" class="t t-xs" text-anchor="middle">sabes</text>
+<rect x="608" y="162" width="92" height="52" rx="6" class="c-tra"/>
+<text x="654" y="179" class="t t-s t-b" text-anchor="middle">2.7</text>
+<text x="654" y="194" class="t t-xs" text-anchor="middle">Comprensión</text>
+<text x="654" y="206" class="t t-xs" text-anchor="middle">pública</text>
+<rect x="706" y="162" width="92" height="52" rx="6" class="c-tra"/>
+<text x="752" y="179" class="t t-s t-b" text-anchor="middle">2.8</text>
+<text x="752" y="194" class="t t-xs" text-anchor="middle">Acceso</text>
+<text x="752" y="206" class="t t-xs" text-anchor="middle">autorizado</text>
+<rect x="804" y="162" width="92" height="52" rx="6" class="c-tra"/>
+<text x="850" y="179" class="t t-s t-b" text-anchor="middle">2.9</text>
+<text x="850" y="194" class="t t-xs" text-anchor="middle">Seguridad</text>
+<text x="850" y="206" class="t t-xs" text-anchor="middle">usable</text>
+<text x="20" y="246" class="t t-b k-red" text-anchor="start">3  Liderazgo</text>
+<rect x="20" y="256" width="92" height="52" rx="6" class="c-tra"/>
+<text x="66" y="273" class="t t-s t-b" text-anchor="middle">3.1</text>
+<text x="66" y="288" class="t t-xs" text-anchor="middle">Bien público</text>
+<rect x="118" y="256" width="92" height="52" rx="6" class="caja"/>
+<text x="164" y="273" class="t t-s t-b" text-anchor="middle">3.2</text>
+<text x="164" y="288" class="t t-xs" text-anchor="middle">Resp. sociales</text>
+<rect x="216" y="256" width="92" height="52" rx="6" class="caja"/>
+<text x="262" y="273" class="t t-s t-b" text-anchor="middle">3.3</text>
+<text x="262" y="288" class="t t-xs" text-anchor="middle">Vida laboral</text>
+<rect x="314" y="256" width="92" height="52" rx="6" class="caja"/>
+<text x="360" y="273" class="t t-s t-b" text-anchor="middle">3.4</text>
+<text x="360" y="288" class="t t-xs" text-anchor="middle">Aplicar el</text>
+<text x="360" y="300" class="t t-xs" text-anchor="middle">código</text>
+<rect x="412" y="256" width="92" height="52" rx="6" class="caja"/>
+<text x="458" y="273" class="t t-s t-b" text-anchor="middle">3.5</text>
+<text x="458" y="288" class="t t-xs" text-anchor="middle">Crecer</text>
+<rect x="510" y="256" width="92" height="52" rx="6" class="caja"/>
+<text x="556" y="273" class="t t-s t-b" text-anchor="middle">3.6</text>
+<text x="556" y="288" class="t t-xs" text-anchor="middle">Retirar con</text>
+<text x="556" y="300" class="t t-xs" text-anchor="middle">cuidado</text>
+<rect x="608" y="256" width="92" height="52" rx="6" class="caja"/>
+<text x="654" y="273" class="t t-s t-b" text-anchor="middle">3.7</text>
+<text x="654" y="288" class="t t-xs" text-anchor="middle">Infraestructura</text>
+<text x="20" y="340" class="t t-b k-enl" text-anchor="start">4  Cumplimiento</text>
+<rect x="20" y="350" width="92" height="52" rx="6" class="caja"/>
+<text x="66" y="367" class="t t-s t-b" text-anchor="middle">4.1</text>
+<text x="66" y="382" class="t t-xs" text-anchor="middle">Defender el</text>
+<text x="66" y="394" class="t t-xs" text-anchor="middle">código</text>
+<rect x="118" y="350" width="92" height="52" rx="6" class="caja"/>
+<text x="164" y="367" class="t t-s t-b" text-anchor="middle">4.2</text>
+<text x="164" y="382" class="t t-xs" text-anchor="middle">Violaciones</text>
+<circle cx="30" cy="428" r="7" class="c-tra"/>
+<text x="46" y="432" class="t t-s t-m" text-anchor="start">resaltado: lo usa el laboratorio «Aplica el código»</text>
+<rect x="20" y="448" width="880" height="34" rx="8" class="caja"/>
+<text x="460" y="470" class="t t-s" text-anchor="middle">El bien público es la consideración suprema cuando varios principios chocan (preámbulo del código).</text>
+</svg></div><figcaption><b>El mapa del código de la ACM (2018).</b> Cuatro bloques de principios, de lo más general (arriba) a lo más específico, con su numeración. Los principios que usan los laboratorios de este capítulo van destacados: 1.2 evitar el daño, 1.3 honestidad, 2.5 evaluar riesgos y 2.6 competencia, entre otros.</figcaption></figure><div class="prose"><p>Tres rasgos del código importan más que su lista. Primero, <b>no es una receta</b>: el propio texto advierte que varios principios pueden aplicar a la vez y que el bien público es la consideración suprema cuando chocan. Segundo, <b>pide pensar en todos los afectados</b>: el 1.1 empieza diciendo que todas las personas son partes interesadas de la computación, y manda dar más atención a quienes están en desventaja cuando los intereses chocan. Tercero, <b>admite excepciones razonadas</b>: 2.3 manda respetar las reglas (leyes y políticas de la organización) salvo que haya una justificación ética de peso, y en ese caso pide intentar cambiarlas por los cauces existentes antes de violarlas y aceptar la responsabilidad de lo que se decida.</p><p>El segundo texto es el <b>Código de ética y práctica profesional de la ingeniería de software</b> (<i>Software Engineering Code of Ethics and Professional Practice</i>), de 1999, elaborado en conjunto por la ACM y la <b>IEEE-CS</b> (<i>Institute of Electrical and Electronics Engineers Computer Society</i>, sociedad de computación del instituto de ingenieros eléctricos y electrónicos). Tiene ocho principios que nombran los destinatarios de las obligaciones: <b>público</b>, <b>cliente y empleador</b>, <b>producto</b>, <b>juicio</b>, <b>gestión</b>, <b>profesión</b>, <b>colegas</b> y <b>uno mismo</b>. El primero dice que los ingenieros de software actuarán de forma coherente con el interés público, y el resto se redacta para que no lo contradiga: servir al empleador está bien <i>de una manera coherente con el interés público</i>.</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Encuentra en el código de la ACM lo que dice sobre tres situaciones</h3></div><p>Abre el código en <code>https://ethics.acm.org/code-of-ethics/</code> y busca, sin registrarte, las respuestas a tres preguntas: (1) ¿qué principio dice que no debes hablar en nombre de tu organización si no estás autorizada?; (2) ¿cuál menciona los conflictos de interés?; (3) ¿qué principio habla de «dar la voz de alarma» (<i>blow the whistle</i>) y qué advertencia añade?</p><ol class="steps"><li><span>Anota el número del principio y la frase del título en cada caso.</span></li><li><span>Lee la pauta completa del principio de la pregunta 3 y subraya la última frase.</span></li><li><span>Compara con la versión del código de ingeniería de software en <code>https://www.computer.org/education/code-of-ethics</code>: ¿qué principio equivale al 1.2?</span></li></ol><p><b>Qué observar:</b> las respuestas son 1.3 (honestidad y confiabilidad), 1.3 otra vez y 1.2 (evitar el daño). La pauta de 1.2 pide informar de los riesgos y, si los líderes no actúan, admite avisar hacia afuera, pero advierte que informar de manera caprichosa o equivocada también puede dañar y manda evaluar antes la situación con cuidado. En el código de ingeniería de software es el principio 1, «público». Verás que el código da criterio y no un procedimiento.</p></div></section>
+<section><h2>Competencia, honestidad y no hacer daño</h2><div class="prose"><p>Tres ideas del código sostienen casi todo lo demás. La <b>competencia</b> (<i>competence</i>, 2.2 y 2.6) no es saberlo todo: es saber qué sabes. Si te piden construir algo para lo que te falta una habilidad, el código pide decirlo a quien te lo encargó para que decida si te da tiempo para aprender, lo asigna a otra persona o desiste. La <b>honestidad</b> (<i>honesty</i>, 1.3) es más que no mentir: incluye ser transparente con las capacidades, limitaciones y posibles problemas de un sistema ante quienes corresponda. Y <b>evitar el daño</b> (<i>avoid harm</i>, 1.2) incluye una obligación que se olvida: si un daño no fue intencional, quienes lo causaron deben deshacerlo o mitigarlo en lo posible.</p><p>El código es notablemente concreto en un punto: el daño se evita siguiendo <b>buenas prácticas</b> (<i>best practices</i>) aceptadas, salvo que haya una razón ética de peso para no hacerlo. En el caso de Reparto Ejemplo, la buena práctica ya existe y la conoce cualquier equipo de pagos. Mira primero cómo nace la falla. El cobro de una parte lee su estado, ve «pendiente» y cobra; pero la confirmación de la otra persona dispara un reintento automático de «las partes pendientes del grupo», que hace la misma lectura en el mismo segundo:</p><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">def cobrar_parte(pedido_id, persona):</span>
+<span class="ln">    estado = leer_estado(pedido_id, persona)        # las dos solicitudes leen «pendiente»</span>
+<span class="ln">    if estado == "pendiente":</span>
+<span class="ln">        cobrar(persona, monto_de(pedido_id, persona))   # las dos cobran</span>
+<span class="ln">        marcar_pagada(pedido_id, persona)               # la segunda llega tarde</span></code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div><p>Es una <b>condición de carrera</b> (<i>race condition</i>): el resultado depende del orden, no determinado, en que dos operaciones tocan el mismo dato. Es el mismo tipo de falla que en el capítulo 1 mató a pacientes del Therac-25, aunque aquí el daño es de dinero y se puede devolver. El curso de Sistemas operativos explica la concurrencia en su <a href="https://aaramirez.github.io/sistemas-operativos/temario.html" target="_blank" rel="noopener">temario</a>; aquí interesa la solución, que es corta: dejar que la base de datos decida quién llegó primero, con una <b>restricción de unicidad</b> (<i>unique constraint</i>, una regla que impide guardar dos filas con la misma combinación de pedido y persona), y mandar a la <b>pasarela de pagos</b> (<i>payment gateway</i>, el servicio que procesa el pago con tarjeta) una <b>llave de idempotencia</b> (<i>idempotency key</i>, un identificador que hace que repetir la misma petición no repita el cobro).</p><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">INSERT INTO cobros (pedido_id, persona_id, monto)</span>
+<span class="ln">VALUES (:pedido, :persona, :monto)</span>
+<span class="ln">ON CONFLICT (pedido_id, persona_id) DO NOTHING</span>
+<span class="ln">RETURNING id;   -- si no devuelve fila, otro proceso ya reservó el cobro de esa parte: no cobrar</span></code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div><p>Con eso, la fila funciona como una reserva: solo quien logra insertarla cobra, y el segundo intento ve que ya existe y no cobra.</p></div><figure class="fig fig-flujo" id="03-diagrama-3"><div class="lienzo"><svg viewBox="0 0 940 590" style="min-width:840px" role="img" aria-label="Diagrama de secuencia de la condición de carrera del pago dividido, con tres líneas de vida: la solicitud A (la confirmación de pago), la base de datos y la solicitud B (el reintento automático). Sin restricción de unicidad: uno, la solicitud A lee el estado de la parte; dos, la solicitud B lee el estado de la misma parte en el mismo segundo; tres y cuatro, la base de datos responde pendiente a las dos; cinco y seis, las dos cobran la misma parte, un cobro doble. Con restricción de unicidad: siete, la solicitud A intenta insertar el cobro; ocho, la solicitud B intenta insertar el mismo cobro casi a la vez; nueve, la base de datos devuelve la fila a A y A cobra una vez; diez, la base de datos no devuelve fila a B porque ya existe, y B no cobra. La base de datos decide quién llegó primero y queda un solo cobro por parte." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="g33-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="g33-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="22" class="t t-xs t-b t-m" text-anchor="start">LA CONDICIÓN DE CARRERA DEL PAGO DIVIDIDO: DOS SOLICITUDES, UNA MISMA PARTE</text>
+<rect x="30" y="40" width="200" height="46" rx="8" class="c-apl"/>
+<text x="130" y="60" class="t t-b" text-anchor="middle">Solicitud A</text>
+<text x="130" y="76" class="t t-s" text-anchor="middle">confirmación de pago</text>
+<rect x="300" y="40" width="200" height="46" rx="8" class="c-tra"/>
+<text x="400" y="60" class="t t-b" text-anchor="middle">Base de datos</text>
+<text x="400" y="76" class="t t-s" text-anchor="middle">tabla de cobros</text>
+<rect x="570" y="40" width="200" height="46" rx="8" class="c-apl"/>
+<text x="670" y="60" class="t t-b" text-anchor="middle">Solicitud B</text>
+<text x="670" y="76" class="t t-s" text-anchor="middle">reintento automático</text>
+<line x1="130" y1="86" x2="130" y2="515" class="vida"/>
+<line x1="400" y1="86" x2="400" y2="515" class="vida"/>
+<line x1="670" y1="86" x2="670" y2="515" class="vida"/>
+<text x="20" y="110" class="t t-xs t-b t-m" text-anchor="start">SIN RESTRICCIÓN DE UNICIDAD</text>
+<line x1="130" y1="135" x2="394" y2="135" class="ln s-apl" style="stroke-width:1.8" marker-end="url(#g33-a)"/>
+<text x="265" y="127" class="t t-s" text-anchor="middle">① lee el estado de la parte</text>
+<line x1="670" y1="170" x2="406" y2="170" class="ln s-apl" style="stroke-width:1.8" marker-end="url(#g33-a)"/>
+<text x="538" y="162" class="t t-s" text-anchor="middle">② en el mismo segundo, lee lo mismo</text>
+<line x1="400" y1="205" x2="136" y2="205" class="ln ln-d s-tra" style="stroke-width:1.8" marker-end="url(#g33-t)"/>
+<text x="268" y="197" class="t t-s" text-anchor="middle">③ responde «pendiente»</text>
+<line x1="400" y1="240" x2="664" y2="240" class="ln ln-d s-tra" style="stroke-width:1.8" marker-end="url(#g33-t)"/>
+<text x="532" y="232" class="t t-s" text-anchor="middle">④ responde «pendiente»</text>
+<rect x="40" y="260" width="180" height="34" rx="8" class="c-red"/>
+<text x="130" y="281" class="t t-s" text-anchor="middle">⑤ cobra la parte</text>
+<rect x="580" y="260" width="180" height="34" rx="8" class="c-red"/>
+<text x="670" y="281" class="t t-s" text-anchor="middle">⑥ cobra la misma parte</text>
+<rect x="290" y="260" width="220" height="34" rx="8" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="400" y="281" class="t t-s t-b k-warm" text-anchor="middle">Cobro doble</text>
+<line x1="20" y1="316" x2="920" y2="316" class="ln ln-d"/>
+<text x="20" y="338" class="t t-xs t-b t-m" text-anchor="start">CON RESTRICCIÓN DE UNICIDAD</text>
+<line x1="130" y1="365" x2="394" y2="365" class="ln s-apl" style="stroke-width:1.8" marker-end="url(#g33-a)"/>
+<text x="265" y="357" class="t t-s" text-anchor="middle">⑦ INSERT del cobro de la parte</text>
+<line x1="670" y1="400" x2="406" y2="400" class="ln s-apl" style="stroke-width:1.8" marker-end="url(#g33-a)"/>
+<text x="538" y="392" class="t t-s" text-anchor="middle">⑧ INSERT del mismo cobro, casi a la vez</text>
+<line x1="400" y1="435" x2="136" y2="435" class="ln ln-d s-tra" style="stroke-width:1.8" marker-end="url(#g33-t)"/>
+<text x="268" y="427" class="t t-s" text-anchor="middle">⑨ devuelve la fila nueva</text>
+<line x1="400" y1="470" x2="664" y2="470" class="ln ln-d s-tra" style="stroke-width:1.8" marker-end="url(#g33-t)"/>
+<text x="532" y="462" class="t t-s" text-anchor="middle">⑩ no devuelve fila: ya existe</text>
+<rect x="40" y="486" width="180" height="34" rx="8" class="c-apl"/>
+<text x="130" y="507" class="t t-s" text-anchor="middle">cobra una vez</text>
+<rect x="580" y="486" width="180" height="34" rx="8" class="c-apl"/>
+<text x="670" y="507" class="t t-s" text-anchor="middle">no cobra y termina</text>
+<rect x="790" y="104" width="130" height="198" rx="8" class="c-red"/>
+<text x="855" y="126" class="t t-xs t-b" text-anchor="middle">FASE 1</text>
+<text x="855" y="150" class="t t-s" text-anchor="middle">Las dos solicitudes</text>
+<text x="855" y="166" class="t t-s" text-anchor="middle">leen «pendiente»</text>
+<text x="855" y="182" class="t t-s" text-anchor="middle">antes de que alguien</text>
+<text x="855" y="198" class="t t-s" text-anchor="middle">la marque pagada:</text>
+<text x="855" y="214" class="t t-s" text-anchor="middle">las dos cobran.</text>
+<rect x="790" y="330" width="130" height="198" rx="8" class="c-tra"/>
+<text x="855" y="352" class="t t-xs t-b" text-anchor="middle">FASE 2</text>
+<text x="855" y="376" class="t t-s" text-anchor="middle">La base de datos</text>
+<text x="855" y="392" class="t t-s" text-anchor="middle">acepta un solo</text>
+<text x="855" y="408" class="t t-s" text-anchor="middle">INSERT por parte:</text>
+<text x="855" y="424" class="t t-s" text-anchor="middle">el segundo falla</text>
+<text x="855" y="440" class="t t-s" text-anchor="middle">y no cobra.</text>
+<rect x="20" y="540" width="900" height="38" rx="6" class="caja" style="stroke-dasharray:6 4"/>
+<text x="470" y="564" class="t t-s" text-anchor="middle">La base de datos decide quién llegó primero: queda un solo cobro por parte, sin importar el orden exacto.</text>
+</svg></div><figcaption><b>La condición de carrera del pago dividido, con y sin restricción de unicidad.</b> Tres líneas de vida: la solicitud A (confirmación de pago), la base de datos y la solicitud B (reintento automático); el tiempo corre hacia abajo. En la fase 1, las dos solicitudes leen «pendiente» en el mismo segundo y las dos cobran: cobro doble. En la fase 2, con la restricción, las dos intentan insertar y la base de datos acepta solo la primera; la segunda no recibe fila y no cobra.</figcaption></figure><div class="prose"><p>Que el arreglo sea pequeño importa éticamente: la falla no es un riesgo inevitable del negocio sino una omisión conocida. Las pruebas de carga y la revisión de código del curso de <a href="https://aaramirez.github.io/desarrollo-de-aplicaciones/08-pruebas.html" target="_blank" rel="noopener">Ingeniería de software</a> son parte de la <b>calidad</b> (2.1) que el código pide, y la ausencia de una prueba concurrente es la verdadera causa de que la falla llegara hasta aquí. Eso, además, define el estándar de cuidado: lo que se espera de ti no es no equivocarte nunca, es que hagas lo razonable para encontrar la falla y que cuentes lo que encontraste.</p><p>La honestidad tiene una cara tecnológica menos obvia: lo que se dice del sistema. Presentar como «cifrado de extremo a extremo» lo que solo cifra el tránsito, o llamar «sin cargos ocultos» a un precio que cambia al final, es una falta de 1.3 aunque el código funcione. Volkswagen (capítulo 1) es el caso extremo: código escrito para mentir. El caso cotidiano es una frase de marketing que alguien te pide validar.</p></div></section>
+<section><h2>Conflictos de interés y lealtades divididas</h2><div class="prose"><p>Un <b>conflicto de interés</b> (<i>conflict of interest</i>) existe cuando una ventaja personal, financiera o de otro tipo puede torcer, o parecer que tuerce, el juicio con el que debes decidir por otros. No es lo mismo que una mala acción: puedes tener el conflicto y decidir bien, y el problema sigue siendo que nadie puede comprobarlo. Por eso el código de la ACM, en 1.3, no prohíbe los conflictos: pide ser <b>franca</b> (<i>forthright</i>) sobre cualquier circunstancia que genere conflictos reales o <i>percibidos</i> de interés, o que debilite la independencia del juicio.</p><p>Los conflictos comunes en una empresa de software tienen forma conocida:</p><ul><li><b>Financieros</b>: recomendar un proveedor del que tienes acciones, o una empresa de tu familia.</li><li><b>De doble función</b>: revisar tu propio código, o evaluar la herramienta que tú elegiste.</li><li><b>De competencia</b>: trabajar por fuera para una empresa rival, o llevarte código y listas de clientes.</li><li><b>De lealtad</b>: el pedido de un directivo que te obliga a escoger entre «lo que dijo mi jefe» y «lo que le prometimos a los restaurantes».</li></ul><p>Un ejemplo de la app. Rubén Mejía, el director de operaciones, pide una herramienta de monitoreo de repartidores y tú conoces a un proveedor cuyo dueño es tu cuñado. Hay cuatro respuestas posibles: callar y recomendarlo, callar y no participar, decirlo y recomendarlo igual, y decirlo y apartarte de la decisión. Las tres últimas son defendibles; la primera es la que el código sanciona, no por el proveedor sino por haberlo ocultado. La regla práctica es <b>revelar, apartarse y dejar constancia</b> (<i>disclose, recuse, document</i>): quien decide ve la información y la decisión queda en manos de alguien sin el conflicto.</p><p>La otra cara es la <b>lealtad dividida</b> entre el empleador y otros a quienes se debe algo. Los acuerdos de confidencialidad (<i>non-disclosure agreements</i>, NDA) son legítimos: el código de la ACM pide honrar la confidencialidad (1.7), pero con una excepción explícita: no cuando la información sea evidencia de la violación de una ley, de reglas de la organización o del propio código, y entonces solo se revela a autoridades apropiadas, después de pensar si esa revelación es coherente con el código. Un NDA no puede convertir a un profesional en cómplice, y también por eso el código de ingeniería de software dice que se sirve al empleador <i>de una manera coherente con el interés público</i>.</p></div></section>
+<section><h2>Decir que no: plazos, presiones y fechas de lanzamiento</h2><div class="prose"><p>La presión por lanzar rara vez se presenta como presión: llega como una fecha, una campaña, una frase («lo arreglamos en la siguiente versión») que casi siempre es razonable. Mauricio Quiroga, el director ejecutivo, no quiere hacer daño: quiere que la «Semana del antojo» salga el viernes porque la campaña ya está pagada. Tu jefe de equipo tampoco: heredó la fecha. Lo que lo hace un problema ético, y no solo de gestión, es que tú eres quien conoce la falla.</p><p>Primero, la distancia entre la <b>deuda técnica</b> (<i>technical debt</i>, el atajo que se paga después con intereses) y la <b>falla conocida que daña a usuarios</b>. La deuda técnica es un préstamo que haces tú, con tu propio código. Una falla que cobra de más a clientes es un préstamo que haces con el dinero de otros que no fueron consultados. Se pueden hacer los dos, pero no con las mismas reglas.</p><p>Un caso real muestra cuánto cuesta no decir que no. En la noche del 27 de enero de 1986, antes del lanzamiento del transbordador espacial Challenger, los ingenieros de Morton Thiokol, el fabricante de los cohetes, recomendaron no lanzar con temperaturas por debajo de 53 °F (unos 12 °C), la más baja a la que habían volado los sellos de caucho, y la previsión era de unos 26 °F. Según el informe de la Comisión Rogers, la dirección de la empresa, tras una conferencia con la NASA, revisó la decisión en una reunión aparte y cambió su recomendación a favor del lanzamiento. El ingeniero Roger Boisjoly declaró que se le pidió a un directivo «quitarse el sombrero de ingeniero y ponerse el de gerente». El Challenger se lanzó con el aire a 36 °F (unos 2 °C) y, según la Comisión Rogers, la junta más fría rondaba los 28 °F (unos −2 °C); se desintegró a los 73 segundos, con siete personas a bordo.</p></div><figure class="fig fig-flujo" id="03-diagrama-4"><div class="lienzo"><svg viewBox="0 0 940 500" style="min-width:840px" role="img" aria-label="La noche del 27 de enero de 1986 antes del lanzamiento del Challenger, en tres carriles: los ingenieros de Thiokol, la dirección de Thiokol y la NASA. Uno: los ingenieros recomiendan no lanzar bajo 53 grados Fahrenheit. Dos: la NASA objeta. Tres: la dirección de Thiokol se reúne aparte. Cuatro: la dirección cambia y recomienda lanzar. Cinco: envía la recomendación por fax. Dos puntos marcan dónde alguien pudo detenerlo: el cambio de criterio sin datos nuevos y el fax que cierra la discusión." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="g34-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="g34-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="g34-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="g34-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">LA NOCHE DEL 27 DE ENERO DE 1986 (HORA DEL ESTE)</text>
+<rect x="20" y="52" width="900" height="88" rx="8" class="caja"/>
+<text x="34" y="92" class="t t-b" text-anchor="start">Ingenieros de</text>
+<text x="34" y="109" class="t t-b" text-anchor="start">Thiokol</text>
+<rect x="20" y="152" width="900" height="88" rx="8" class="caja"/>
+<text x="34" y="192" class="t t-b" text-anchor="start">Dirección de</text>
+<text x="34" y="209" class="t t-b" text-anchor="start">Thiokol</text>
+<rect x="20" y="252" width="900" height="88" rx="8" class="caja"/>
+<text x="34" y="292" class="t t-b" text-anchor="start">NASA</text>
+<text x="34" y="309" class="t t-b" text-anchor="start">(Marshall)</text>
+<rect x="170" y="66" width="124" height="60" rx="8" class="c-tra"/>
+<circle cx="184" cy="80" r="10" class="caja"/>
+<text x="184" y="84" class="t t-s t-b" text-anchor="middle">1</text>
+<text x="240" y="90" class="t t-s" text-anchor="middle">Recomiendan no</text>
+<text x="240" y="104" class="t t-s" text-anchor="middle">lanzar bajo 53</text>
+<text x="240" y="118" class="t t-s" text-anchor="middle">°F</text>
+<rect x="330" y="266" width="124" height="60" rx="8" class="c-red"/>
+<circle cx="344" cy="280" r="10" class="caja"/>
+<text x="344" y="284" class="t t-s t-b" text-anchor="middle">2</text>
+<text x="400" y="290" class="t t-s" text-anchor="middle">Objeta la</text>
+<text x="400" y="304" class="t t-s" text-anchor="middle">recomendación</text>
+<rect x="490" y="166" width="124" height="60" rx="8" class="c-apl"/>
+<circle cx="504" cy="180" r="10" class="caja"/>
+<text x="504" y="184" class="t t-s t-b" text-anchor="middle">3</text>
+<text x="560" y="190" class="t t-s" text-anchor="middle">Pide un receso</text>
+<text x="560" y="204" class="t t-s" text-anchor="middle">y se reúne</text>
+<text x="560" y="218" class="t t-s" text-anchor="middle">aparte</text>
+<rect x="650" y="166" width="124" height="60" rx="8" class="c-apl"/>
+<circle cx="664" cy="180" r="10" class="caja"/>
+<text x="664" y="184" class="t t-s t-b" text-anchor="middle">4</text>
+<text x="720" y="190" class="t t-s" text-anchor="middle">Cambia:</text>
+<text x="720" y="204" class="t t-s" text-anchor="middle">recomienda</text>
+<text x="720" y="218" class="t t-s" text-anchor="middle">lanzar</text>
+<rect x="790" y="166" width="120" height="60" rx="8" class="c-apl"/>
+<circle cx="804" cy="180" r="10" class="caja"/>
+<text x="804" y="184" class="t t-s t-b" text-anchor="middle">5</text>
+<text x="858" y="190" class="t t-s" text-anchor="middle">Envía el fax</text>
+<text x="858" y="204" class="t t-s" text-anchor="middle">con la</text>
+<text x="858" y="218" class="t t-s" text-anchor="middle">recomendación</text>
+<path d="M294 96L350 266" class="ln" style="stroke-width:1.6" marker-end="url(#g34-m)"/>
+<path d="M454 266L510 226" class="ln" style="stroke-width:1.6" marker-end="url(#g34-m)"/>
+<path d="M614 196L650 196" class="ln" style="stroke-width:1.8" marker-end="url(#g34-m)"/>
+<path d="M774 196L790 196" class="ln" style="stroke-width:1.8" marker-end="url(#g34-m)"/>
+<circle cx="712" cy="164" r="9" class="caja s-warm"/>
+<text x="712" y="168" class="t t-s t-b k-warm" text-anchor="middle">!</text>
+<circle cx="850" cy="164" r="9" class="caja s-warm"/>
+<text x="850" y="168" class="t t-s t-b k-warm" text-anchor="middle">!</text>
+<circle cx="552" cy="164" r="0.1" class="caja"/>
+<circle cx="34" cy="372" r="9" class="caja s-warm"/>
+<text x="34" y="376" class="t t-s t-b k-warm" text-anchor="middle">!</text>
+<text x="52" y="377" class="t t-b" text-anchor="start">Dónde alguien pudo detenerlo</text>
+<circle cx="34" cy="410" r="9" class="caja s-warm"/>
+<text x="34" y="414" class="t t-s t-b k-warm" text-anchor="middle">!</text>
+<text x="52" y="414" class="t t-s" text-anchor="start">El cambio de criterio: la recomendación pasó de «no lanzar» a «lanzar» sin datos nuevos que lo justificaran, según el informe de la</text>
+<text x="52" y="428" class="t t-s" text-anchor="start">Comisión Rogers (hallazgo 4: la dirección revirtió su posición para complacer a un cliente importante).</text>
+<circle cx="34" cy="460" r="9" class="caja s-warm"/>
+<text x="34" y="464" class="t t-s t-b k-warm" text-anchor="middle">!</text>
+<text x="52" y="464" class="t t-s" text-anchor="start">El fax: con la recomendación de lanzar ya enviada, revertirla exigía reabrir una decisión comunicada. Que cada postura quede por escrito</text>
+<text x="52" y="478" class="t t-s" text-anchor="start">es lo que permite saber después quién dijo qué.</text>
+</svg></div><figcaption><b>La noche del 27 de enero de 1986.</b> Una línea de tiempo con tres carriles: los ingenieros de Thiokol, la dirección de Thiokol y la NASA. Los ingenieros recomiendan no lanzar bajo 53 °F; la NASA objeta; la dirección de Thiokol se reúne aparte y cambia su posición; se envía por fax la recomendación de lanzar. Los puntos marcados son los lugares donde alguien pudo detener el proceso: el cambio de criterio sin datos nuevos y el fax que cierra la discusión.</figcaption></figure><div class="prose"><p>La lección no es «los directivos son malos»: es que <b>la fecha había pasado a ser el criterio</b>, y los datos, la excusa para discutirlo. Es el mismo patrón que se reconstruyó en el capítulo 1 con el Boeing 737 MAX. Un criterio ético para decir que no, que sirve en cualquier equipo, puede resumirse en cinco preguntas: ¿qué tan grave es el daño?; ¿se puede revertir?; ¿quién lo carga (¿quien decidió o quien nunca fue consultado?); ¿qué tan probable es y cuándo ocurrirá?; y ¿se puede detectar y corregir rápido si ocurre?</p><div class="tbl"><table><thead><tr><th></th><th>Therac-25</th><th>Challenger</th><th>Pago dividido</th></tr></thead><tbody><tr><td>Gravedad</td><td>Muerte y lesiones</td><td>Siete muertes</td><td>Un cobro de más (8,50 USD en un pedido medio dividido entre dos)</td></tr><tr><td>Reversible</td><td>No</td><td>No</td><td>Sí, con un reembolso</td></tr><tr><td>Quién carga</td><td>Pacientes</td><td>Tripulación</td><td>Una pequeña fracción de quienes pagan</td></tr><tr><td>Probabilidad</td><td>Baja, pero acumulada</td><td>Alta con el frío</td><td>Segura: con 40.000 pedidos, la probabilidad de cero fallas es de 2 en 1.000 millones</td></tr><tr><td>Detección</td><td>No hubo alerta</td><td>Ya se había visto en vuelos</td><td>Fácil: cada cobro doble queda registrado</td></tr></tbody></table></div><p>Con esa tabla, decir que no deja de ser un gesto de rebeldía y pasa a ser una evaluación. Y la respuesta rara vez es «no se lanza»: es «no se lanza <b>así</b>». El cálculo del pago dividido es este: con 40.000 pedidos divididos y una falla de 1 en 2.000, se esperan <b>20 cobros dobles</b>, con una variación habitual de 11 a 29, que suman unos <b>170 USD</b> que hay que devolver. Si el arreglo tarda dos semanas con el mismo volumen, se esperan unos 40; si tarda cuatro, unos 80.</p></div><div class="practica"><div class="practica-title"><span class="tag">En la terminal</span><h3>Calcula cuántos cobros dobles esperar con la falla del pago dividido</h3></div><p>Necesitas Python 3. Crea un archivo <code>pago.py</code> con el programa de abajo y ejecútalo. Es el cálculo del texto: una distribución binomial (<i>binomial distribution</i>) con 40.000 intentos y probabilidad de falla de 1 entre 2.000.</p><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">import math</span>
+<span class="ln">pedidos, tasa = 40_000, 1 / 2000</span>
+<span class="ln">esperados = pedidos * tasa</span>
+<span class="ln">sigma = math.sqrt(pedidos * tasa * (1 - tasa))</span>
+<span class="ln">p_cero = (1 - tasa) ** pedidos</span>
+<span class="ln">print(f"esperados: {esperados:.1f}  sigma: {sigma:.1f}  P(0 fallas): {p_cero:.2e}")</span></code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><p class="cmd-nota">Windows (PowerShell)</p><div class="cmd-l"><code>python pago.py</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>python3 pago.py</code><button type="button" class="copiar">Copiar</button></div></div></div><ol class="steps"><li><span>Anota los tres números.</span></li><li><span>Cambia <code>tasa</code> a <code>1 / 20000</code> (diez veces menos falla) y vuelve a correr.</span></li><li><span>Cambia <code>pedidos</code> a <code>4_000</code> (una semana normal) y vuelve a correr.</span></li></ol><p><b>Qué observar:</b> con los valores del texto salen 20,0 cobros esperados, una desviación de 4,5 y una probabilidad de cero fallas de unos 2 en 1.000 millones (2,05e-09): no es una posibilidad que «a lo mejor no pase», es una certeza con fecha. Con una falla diez veces menor siguen saliendo 2 cobros esperados y la probabilidad de cero fallas es de solo 13,5 %. Una falla «rara» multiplicada por la escala deja de serlo, que es una de las razones del capítulo 1 por las que los dilemas del software son distintos.</p></div><div class="prose"><p>Decir que no tiene una técnica. Lo que funciona, por orden: <b>verificar y documentar</b> (reproduce la falla y escribe pasos, frecuencia e impacto en el <b>ticket</b>, el registro del problema en la herramienta de seguimiento, o <i>issue tracker</i>); <b>decirlo por escrito</b>, con cifras y sin adjetivos; <b>proponer una alternativa</b>, que es lo que más cambia el resultado (lanzar con el pago dividido limitado a dos personas, activar el reembolso automático de duplicados, retrasar el lanzamiento dos días, o aplicar el arreglo de la llave de idempotencia); y <b>escalar</b>, no como amenaza sino como camino previsto, si tu jefe no puede decidir.</p></div><figure class="fig fig-flujo" id="03-diagrama-5"><div class="lienzo"><svg viewBox="0 0 940 540" style="min-width:820px" role="img" aria-label="La escalera de escalamiento, de abajo hacia arriba, en seis peldaños: uno, verificar y documentar; dos, hablar con tu jefe por escrito; tres, proponer una alternativa concreta; cuatro, escalar dentro de la empresa; cinco, acudir a una autoridad externa; seis, informar al público. A la derecha, la condición para subir a cada peldaño. Cada peldaño sube el costo personal y baja el control sobre lo que ocurre después." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="g35-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="g35-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="g35-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="g35-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">LA ESCALERA, DE ABAJO HACIA ARRIBA</text>
+<text x="720" y="24" class="t t-xs t-b t-m" text-anchor="start">CONDICIÓN PARA SUBIR</text>
+<rect x="20" y="430" width="440" height="66" rx="8" class="caja"/>
+<circle cx="40" cy="452" r="11" class="caja"/>
+<text x="40" y="456" class="t t-s t-b" text-anchor="middle">1</text>
+<text x="60" y="456" class="t t-b" text-anchor="start">Verificar y documentar</text>
+<text x="60" y="474" class="t t-s" text-anchor="start">Reproduces la falla y la dejas en un ticket con pasos,</text>
+<text x="60" y="488" class="t t-s" text-anchor="start">frecuencia e impacto.</text>
+<text x="720" y="456" class="t t-s" text-anchor="start">Siempre: no cuesta nada y ordena</text>
+<text x="720" y="470" class="t t-s" text-anchor="start">los hechos.</text>
+<path d="M460 463L712 463" class="ln ln-d" style="stroke-width:1"/>
+<rect x="60" y="352" width="440" height="66" rx="8" class="c-tra"/>
+<circle cx="80" cy="374" r="11" class="caja"/>
+<text x="80" y="378" class="t t-s t-b" text-anchor="middle">2</text>
+<text x="100" y="378" class="t t-b" text-anchor="start">Hablar con tu jefe</text>
+<text x="100" y="396" class="t t-s" text-anchor="start">Por escrito, con cifras y sin adjetivos.</text>
+<text x="720" y="378" class="t t-s" text-anchor="start">Si la falla es real y puede</text>
+<text x="720" y="392" class="t t-s" text-anchor="start">afectar a otras personas.</text>
+<path d="M500 385L712 385" class="ln ln-d" style="stroke-width:1"/>
+<rect x="100" y="274" width="440" height="66" rx="8" class="c-tra"/>
+<circle cx="120" cy="296" r="11" class="caja"/>
+<text x="120" y="300" class="t t-s t-b" text-anchor="middle">3</text>
+<text x="140" y="300" class="t t-b" text-anchor="start">Proponer una alternativa</text>
+<text x="140" y="318" class="t t-s" text-anchor="start">Límite de pagadores, reembolso automático o retraso de dos</text>
+<text x="140" y="332" class="t t-s" text-anchor="start">días.</text>
+<text x="720" y="300" class="t t-s" text-anchor="start">Si tu jefe mantiene la fecha y</text>
+<text x="720" y="314" class="t t-s" text-anchor="start">no cambia nada.</text>
+<path d="M540 307L712 307" class="ln ln-d" style="stroke-width:1"/>
+<rect x="140" y="196" width="440" height="66" rx="8" class="c-apl"/>
+<circle cx="160" cy="218" r="11" class="caja"/>
+<text x="160" y="222" class="t t-s t-b" text-anchor="middle">4</text>
+<text x="180" y="222" class="t t-b" text-anchor="start">Escalar dentro</text>
+<text x="180" y="240" class="t t-s" text-anchor="start">Dirección de tecnología, abogada de la empresa o canal de</text>
+<text x="180" y="254" class="t t-s" text-anchor="start">ética.</text>
+<text x="720" y="222" class="t t-s" text-anchor="start">Si el riesgo sigue sin atender y</text>
+<text x="720" y="236" class="t t-s" text-anchor="start">tu jefe no puede decidir.</text>
+<path d="M580 229L712 229" class="ln ln-d" style="stroke-width:1"/>
+<rect x="180" y="118" width="440" height="66" rx="8" class="c-red"/>
+<circle cx="200" cy="140" r="11" class="caja"/>
+<text x="200" y="144" class="t t-s t-b" text-anchor="middle">5</text>
+<text x="220" y="144" class="t t-b" text-anchor="start">Autoridad externa</text>
+<text x="220" y="162" class="t t-s" text-anchor="start">Regulador de consumo o de datos, según el caso.</text>
+<text x="720" y="144" class="t t-s" text-anchor="start">Si hay daño grave o infracción</text>
+<text x="720" y="158" class="t t-s" text-anchor="start">de la ley y lo interno falló.</text>
+<path d="M620 151L712 151" class="ln ln-d" style="stroke-width:1"/>
+<rect x="220" y="40" width="440" height="66" rx="8" class="c-red"/>
+<circle cx="240" cy="62" r="11" class="caja"/>
+<text x="240" y="66" class="t t-s t-b" text-anchor="middle">6</text>
+<text x="260" y="66" class="t t-b" text-anchor="start">Informar al público</text>
+<text x="260" y="84" class="t t-s" text-anchor="start">Prensa o divulgación pública, con pruebas.</text>
+<text x="720" y="66" class="t t-s" text-anchor="start">Solo con peligro inminente o</text>
+<text x="720" y="80" class="t t-s" text-anchor="start">encubrimiento, y con asesoría.</text>
+<path d="M660 73L712 73" class="ln ln-d" style="stroke-width:1"/>
+<path d="M14 500L14 60" class="ln" style="stroke-width:1.6" marker-end="url(#g35-m)"/>
+<text x="700" y="520" class="t t-s t-m" text-anchor="end">Cada peldaño sube el costo personal y baja el control sobre lo que ocurre después.</text>
+</svg></div><figcaption><b>La escalera de escalamiento.</b> Seis peldaños: verificar y documentar, hablar con tu jefe, proponer una alternativa, escalar dentro de la empresa (la dirección de tecnología, la abogada de la empresa, el canal de ética), acudir a una autoridad externa y, al final, informar al público. A la derecha, la condición para subir un peldaño: que el anterior no haya resuelto un riesgo real. Cada peldaño sube el costo personal y baja el control sobre lo que ocurre después.</figcaption></figure><div class="lab" id="03-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Escalera de escalamiento: tu jefe pide lanzar con una falla conocida</h3></div><p class="hint">Sube la escalera peldaño a peldaño o quédate donde te parezca proporcionado. Elige cómo responde la dirección (escucha o se niega) y qué tan grave es el daño (el del caso, o una variante grave hipotética). Mira cuántas personas resultan afectadas y cuánto te cuesta a ti, al equipo y a la empresa, y compara tu decisión con la de cada marco del capítulo 2.</p><style>
+[id="03-lab-1"] .opciones{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+[id="03-lab-1"] .e03a-esc{display:grid;gap:6px}
+[id="03-lab-1"] .e03a-p{display:grid;grid-template-columns:30px minmax(0,1fr);gap:4px 10px;align-items:start;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--card);opacity:.55}
+[id="03-lab-1"] .e03a-p.hecho{opacity:1;border-color:var(--accent);background:var(--accent-soft)}
+[id="03-lab-1"] .e03a-p.aqui{opacity:1;border-color:var(--accent);box-shadow:inset 4px 0 0 var(--accent)}
+[id="03-lab-1"] .e03a-p.fin{border-color:var(--warm);box-shadow:inset 4px 0 0 var(--warm);background:var(--warm-soft)}
+[id="03-lab-1"] .e03a-n{font:700 .85rem var(--f-display);width:26px;height:26px;border-radius:50%;border:1.5px solid var(--muted);display:grid;place-items:center;color:var(--ink)}
+[id="03-lab-1"] .e03a-t{font:700 .92rem var(--f-display);color:var(--ink)}
+[id="03-lab-1"] .e03a-d{font:400 .88rem var(--f-body);color:var(--muted);grid-column:2}
+[id="03-lab-1"] .e03a-resp{border-left:4px solid var(--accent);background:var(--accent-soft);padding:10px 14px;border-radius:0 8px 8px 0;font:400 .95rem var(--f-body);color:var(--ink)}
+[id="03-lab-1"] .e03a-bars{display:grid;gap:8px}
+[id="03-lab-1"] .e03a-b{display:grid;grid-template-columns:minmax(120px,170px) minmax(0,1fr) minmax(70px,90px);gap:8px;align-items:center;font:500 .88rem var(--f-display)}
+[id="03-lab-1"] .e03a-bar{height:14px;border-radius:7px;background:var(--paper);border:1px solid var(--line);overflow:hidden}
+[id="03-lab-1"] .e03a-bar i{display:block;height:100%;width:0;transition:width .25s}
+[id="03-lab-1"] .e03a-b output{font:600 .82rem var(--f-mono);color:var(--ink);text-align:right}
+[id="03-lab-1"] .e03a-m{display:grid;gap:6px}
+[id="03-lab-1"] .e03a-m div{border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--card);font:400 .88rem var(--f-body)}
+[id="03-lab-1"] .e03a-m b{font-family:var(--f-display);color:var(--accent)}
+[id="03-lab-1"] .e03a-sub{font:700 .78rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+@media (max-width:520px){[id="03-lab-1"] .e03a-b{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}[id="03-lab-1"] .e03a-bar{grid-column:1/-1;order:3}}
+@media (prefers-reduced-motion:reduce){[id="03-lab-1"] .e03a-bar i{transition:none}}
+</style>
+<div class="opciones">
+  <label>Cómo responde la dirección
+    <select id="e03a-dir"><option value="escucha">Escucha una propuesta concreta</option><option value="niega">Se niega a todo cambio interno</option></select>
+  </label>
+  <label>Qué tan grave es el daño
+    <select id="e03a-dano"><option value="menor">El del caso: un cobro doble, reembolsable</option><option value="grave">Variante grave (hipotética): 400 personas con cargos que el banco no revierte</option></select>
+  </label>
+</div>
+<div class="e03a-sub">Tu jefe de equipo dice: «lanzamos el viernes y lo arreglamos en la siguiente versión»</div>
+<div class="e03a-esc" id="e03a-esc"></div>
+<div class="e03a-resp" id="e03a-resp" aria-live="polite"></div>
+<div class="btns">
+  <button type="button" class="primary" id="e03a-sube">Subir al siguiente peldaño</button>
+  <button type="button" id="e03a-para">Quedarme aquí</button>
+  <button type="button" id="e03a-salto">Saltar directo a la prensa</button>
+  <button type="button" id="e03a-rei">Reiniciar</button>
+</div>
+<div class="e03a-sub">A quién le cuesta (índice cualitativo de 0 a 100, ilustrativo)</div>
+<div class="e03a-bars" id="e03a-bars"></div>
+<div class="readout texto" id="e03a-out" aria-live="polite"></div>
+<div class="e03a-sub" id="e03a-mt" hidden>Cómo lo juzga cada marco del capítulo 2</div>
+<div class="e03a-m" id="e03a-m" hidden></div>
+<p class="hint">Los índices no son mediciones: ordenan los costos de cada camino para que los compares. En la variante grave el número de personas es hipotético. Los 20 cobros dobles esperados y los 170 USD salen del cálculo del capítulo (40.000 pedidos divididos y una falla de 1 de cada 2.000).</p></div></section>
+<section><h2>Denunciar: canales internos, prensa y la protección de quien denuncia</h2><div class="prose"><p><b>Denunciar</b> (<i>whistleblowing</i>, literalmente «tocar el silbato») es informar de un riesgo o una irregularidad a alguien que puede detenerlo, cuando quien debía hacerlo no lo hizo. Es un peldaño alto de la escalera y no un primer recurso. El código de la ACM, en 1.2, lo admite de manera explícita («puede ser necesario dar la voz de alarma») y a la vez lo pone con cuidado: informar de forma caprichosa o equivocada también daña, así que antes hay que evaluar bien la situación. Entre los canales hay un orden típico:</p><ol class="steps"><li><span><b>Canal interno</b>: tu jefe, el jefe de tu jefe, el área de cumplimiento o ética, el área jurídica, o una línea de denuncia anónima si existe. Ventajas: es rápido, la empresa puede corregir sin daño y conserva tu protección. Debilidad: la empresa decide si te escucha.</span></li><li><span><b>Autoridad competente</b>: un regulador (de protección al consumidor, de datos, de seguridad de productos), una fiscalía o un organismo sectorial. Tiene poder de investigar, pero actúa sobre lo que la ley le permite, no sobre toda falta ética.</span></li><li><span><b>Público y prensa</b>: el último recurso, el que más daña a la empresa y el que menos protege a quien lo usa si lo hace sin base.</span></li></ol></div><figure class="fig fig-flujo" id="03-diagrama-6"><div class="lienzo"><svg viewBox="0 0 940 580" style="min-width:820px" role="img" aria-label="Los tres canales de denuncia encadenados: interno, autoridad competente y público. Para pasar del interno a la autoridad hace falta que el interno no haya funcionado o sea probable que no funcione, o que haya riesgo de represalia o de destrucción de pruebas. Para pasar al público, un peligro inminente o manifiesto para el interés público, o que lo anterior no haya resuelto el problema. En cada paso se guarda fecha, a quién se dijo, qué se dijo y qué respondieron." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="g36-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="g36-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="g36-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="g36-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">TRES CANALES, EN ORDEN</text>
+<text x="420" y="24" class="t t-xs t-b t-m" text-anchor="start">PARA PASAR AL SIGUIENTE CANAL</text>
+<rect x="20" y="44" width="370" height="126" rx="8" class="c-tra"/>
+<text x="205" y="66" class="t t-b" text-anchor="middle">1 Canal interno</text>
+<text x="205" y="91" class="t t-s" text-anchor="middle">Tu jefe, el jefe de tu jefe, cumplimiento o ética, el</text>
+<text x="205" y="105" class="t t-s" text-anchor="middle">área jurídica o una línea anónima.</text>
+<text x="205" y="125" class="t t-s" text-anchor="middle">Rápido y con protección; la empresa decide si te escucha.</text>
+<rect x="420" y="44" width="480" height="126" rx="8" class="caja"/>
+<text x="436" y="66" class="t t-s" text-anchor="start">• El canal interno no atendió el riesgo, o es probable que no lo haga.</text>
+<text x="436" y="86" class="t t-s" text-anchor="start">• Hay riesgo de represalia o de que se destruyan pruebas.</text>
+<path d="M205 170L205 194" class="ln" style="stroke-width:1.8" marker-end="url(#g36-m)"/>
+<path d="M390 107L420 107" class="ln ln-d" style="stroke-width:1.4" marker-end="url(#g36-m)"/>
+<rect x="20" y="194" width="370" height="126" rx="8" class="c-apl"/>
+<text x="205" y="216" class="t t-b" text-anchor="middle">2 Autoridad competente</text>
+<text x="205" y="241" class="t t-s" text-anchor="middle">Un regulador de consumo, de datos o de seguridad; una</text>
+<text x="205" y="255" class="t t-s" text-anchor="middle">fiscalía.</text>
+<text x="205" y="275" class="t t-s" text-anchor="middle">Tiene poder para investigar, pero solo actúa dentro de lo</text>
+<text x="205" y="289" class="t t-s" text-anchor="middle">que la ley le permite.</text>
+<rect x="420" y="194" width="480" height="126" rx="8" class="caja"/>
+<text x="436" y="216" class="t t-s" text-anchor="start">• Tras avisar a la autoridad no se actuó, o no se hizo a tiempo.</text>
+<text x="436" y="236" class="t t-s" text-anchor="start">• Hay un peligro inminente o manifiesto para el interés público, o daño</text>
+<text x="436" y="250" class="t t-s" text-anchor="start">irreversible.</text>
+<path d="M205 320L205 344" class="ln" style="stroke-width:1.8" marker-end="url(#g36-m)"/>
+<path d="M390 257L420 257" class="ln ln-d" style="stroke-width:1.4" marker-end="url(#g36-m)"/>
+<rect x="20" y="344" width="370" height="126" rx="8" class="c-red"/>
+<text x="205" y="366" class="t t-b" text-anchor="middle">3 Público y prensa</text>
+<text x="205" y="391" class="t t-s" text-anchor="middle">Un medio, una publicación o una audiencia pública.</text>
+<text x="205" y="411" class="t t-s" text-anchor="middle">El que más daña a la empresa y el que menos protege si se</text>
+<text x="205" y="425" class="t t-s" text-anchor="middle">usa sin base.</text>
+<rect x="420" y="344" width="480" height="126" rx="8" class="caja"/>
+<text x="436" y="366" class="t t-s" text-anchor="start">• Es el último canal: la protección legal depende de que se hayan</text>
+<text x="436" y="380" class="t t-s" text-anchor="start">cumplido las condiciones anteriores.</text>
+<text x="436" y="400" class="t t-s" text-anchor="start">• Conviene consultar a una persona abogada antes.</text>
+<rect x="20" y="500" width="880" height="56" rx="8" class="caja" style="stroke-dasharray:5 4"/>
+<text x="460" y="524" class="t t-b" text-anchor="middle">En cada paso guarda: fecha · a quién se lo dijiste · qué dijiste · qué respondió.</text>
+<text x="460" y="544" class="t t-s t-m" text-anchor="middle">Esto es una guía, no asesoría legal: la protección varía según el país.</text>
+</svg></div><figcaption><b>Los canales de denuncia.</b> Tres canales encadenados: interno, autoridad competente y público. Las flechas llevan la condición para pasar al siguiente, tomada de la lógica de la Directiva europea 2019/1937: el interno no funcionó o es probable que no funcione; hay riesgo de represalia, de destrucción de pruebas o de encubrimiento; o hay un peligro inminente o manifiesto para el interés público. Abajo, lo que hay que guardar en cada paso: fecha, a quién se dijo, qué se dijo y qué respondió.</figcaption></figure><div class="prose"><p>La <b>protección de quien denuncia</b> (<i>whistleblower protection</i>) es dispar y depende del país. En Estados Unidos, la ley Sarbanes-Oxley (2002) protege contra represalias a empleados de empresas que cotizan en bolsa que informan de ciertos fraudes, y otras leyes cubren sectores concretos. En la Unión Europea, la <b>Directiva 2019/1937</b> protege a quienes informan de infracciones del derecho de la Unión en áreas como la protección del consumidor, la privacidad y los datos personales o la seguridad de las redes y sistemas de información, y los Estados debían trasponerla antes del 17 de diciembre de 2021. Esa protección distingue tres vías (interna, externa y divulgación pública) y fija condiciones para la última. Dos advertencias importan: la protección cubre sobre todo <b>infracciones de la ley</b>, no cualquier escrúpulo ético; y en muchos países de la región el marco es parcial. Esto no es asesoría legal: ante una situación real conviene consultar a una persona abogada, a un sindicato o a una asociación profesional.</p><p>Los casos que se recuerdan muestran el costo. Roger Boisjoly, el ingeniero de Thiokol, recibió en 1988 el premio de libertad y responsabilidad científica de la AAAS (la asociación estadounidense para el avance de la ciencia) por su advertencia, y las fuentes difieren en cómo terminó su carrera en la empresa: lo que sí consta es que habló ante la comisión y que su historia se estudia desde entonces como un caso de integridad profesional. En computación, Frances Haugen, exgerente de producto de Facebook, entregó documentos internos a la prensa y declaró el 5 de octubre de 2021 ante un subcomité del Senado de Estados Unidos sobre lo que la empresa sabía de los efectos de sus productos en menores. Las dos historias se discuten (hay quien las ve como actos de valor y quien discute si faltó contexto), y esa discusión es parte de lo que el capítulo quiere que veas: denunciar es una decisión de juicio, no de reflejo.</p><p>Hay una práctica sensata, sea cual sea el caso: <b>documenta en el momento</b> (qué viste, cuándo, qué dijiste y a quién), <b>llévate solo lo necesario</b> (una copia de lo que sostiene tu denuncia, no una base de datos con datos de personas: eso podría ser una violación en sí misma, y el principio 2.8 pide acceder a recursos solo con autorización o cuando lo exige el bien público), <b>usa el canal interno primero</b> salvo que haya motivo para no hacerlo, y <b>consulta</b> antes de dar el paso externo.</p></div></section>
+<section><h2>Responsabilidad cuando el software falla: quién responde</h2><div class="prose"><p>Cuando el software falla, la pregunta «¿quién es el responsable?» parece simple y no lo es. Hay varias capas: quien escribió el código, quien lo revisó, quien decidió la fecha, la empresa que lo vende, quien lo operó, y el regulador que debía vigilarlo. Dennis Thompson llamó a esto, desde 1980 y para el gobierno, el <b>problema de las muchas manos</b> (<i>the problem of many hands</i>): cuando muchas personas contribuyen a un resultado, parece que nadie lo hizo. Helen Nissenbaum lo aplicó al software en 1996: los sistemas son tan complejos y repartidos que es fácil que cada quien se sienta una pieza más.</p><p>El caso más claro de lo que pasa en la práctica es el atropello de Tempe. El 18 de marzo de 2018, un vehículo de prueba de Uber, un Volvo XC90 con su sistema de conducción automatizada activado y una conductora de respaldo (<i>safety driver</i>) a bordo, atropelló y mató a Elaine Herzberg, de 49 años, que cruzaba una calle oscura en Tempe, Arizona. La <b>NTSB</b> (<i>National Transportation Safety Board</i>, junta nacional de seguridad del transporte de Estados Unidos) señaló, en 2019, como causa probable que la conductora no vigilaba la calle por estar distraída con su teléfono, y como factores que contribuyeron la evaluación de riesgos de seguridad de Uber, la supervisión de los conductores de respaldo y el control insuficiente por parte del estado. La fiscalía decidió no presentar cargos penales contra Uber, y en 2023 la conductora se declaró culpable de poner en peligro a otra persona y recibió tres años de libertad vigilada.</p></div><figure class="fig fig-esquema" id="03-diagrama-7"><div class="lienzo"><svg viewBox="0 0 940 484" style="min-width:840px" role="img" aria-label="Quién respondió en Tempe en 2018, cuatro eslabones. La conductora de respaldo: según la NTSB no vigilaba la calle y estaba distraída con su teléfono; en 2023 se declaró culpable de poner en peligro y recibió tres años de libertad vigilada. El sistema de conducción: según la NTSB detectó a la peatona segundos antes, sin clasificarla de forma estable, y el frenado de emergencia no estaba habilitado bajo control automático. Uber: evaluación de riesgos de seguridad insuficiente y supervisión deficiente de las conductoras; la fiscalía no presentó cargos penales contra la empresa. La autoridad: supervisión insuficiente de las pruebas en vía pública; el gobernador suspendió el permiso de Uber en marzo de 2018." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="g37-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="g37-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="g37-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="g37-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">LA CADENA DE LA RESPONSABILIDAD: TEMPE, 18 DE MARZO DE 2018</text>
+<rect x="20" y="44" width="212" height="56" rx="8" class="c-red"/>
+<text x="126" y="68" class="t t-b" text-anchor="middle">Conductora de respaldo</text>
+<rect x="20" y="112" width="212" height="150" rx="8" class="caja"/>
+<text x="30" y="130" class="t t-xs t-b t-m" text-anchor="start">LA INVESTIGACIÓN</text>
+<text x="30" y="148" class="t t-s" text-anchor="start">Según la NTSB: no vigilaba la</text>
+<text x="30" y="162" class="t t-s" text-anchor="start">calle, distraída con su</text>
+<text x="30" y="176" class="t t-s" text-anchor="start">teléfono (causa probable).</text>
+<rect x="20" y="274" width="212" height="96" rx="8" class="caja"/>
+<text x="30" y="292" class="t t-xs t-b t-m" text-anchor="start">DESPUÉS</text>
+<text x="30" y="310" class="t t-s" text-anchor="start">2023: se declara culpable de</text>
+<text x="30" y="324" class="t t-s" text-anchor="start">poner en peligro y recibe tres</text>
+<text x="30" y="338" class="t t-s" text-anchor="start">años de libertad vigilada.</text>
+<path d="M232 72L242 72" class="ln" style="stroke-width:1.4"/>
+<rect x="242" y="44" width="212" height="56" rx="8" class="c-apl"/>
+<text x="348" y="68" class="t t-b" text-anchor="middle">Sistema de conducción</text>
+<rect x="242" y="112" width="212" height="150" rx="8" class="caja"/>
+<text x="252" y="130" class="t t-xs t-b t-m" text-anchor="start">LA INVESTIGACIÓN</text>
+<text x="252" y="148" class="t t-s" text-anchor="start">Según la NTSB: detectó a la</text>
+<text x="252" y="162" class="t t-s" text-anchor="start">peatona segundos antes, sin</text>
+<text x="252" y="176" class="t t-s" text-anchor="start">clasificarla de forma estable;</text>
+<text x="252" y="190" class="t t-s" text-anchor="start">el frenado de emergencia no</text>
+<text x="252" y="204" class="t t-s" text-anchor="start">estaba habilitado bajo control</text>
+<text x="252" y="218" class="t t-s" text-anchor="start">automático.</text>
+<rect x="242" y="274" width="212" height="96" rx="8" class="caja"/>
+<text x="252" y="292" class="t t-xs t-b t-m" text-anchor="start">DESPUÉS</text>
+<text x="252" y="310" class="t t-s" text-anchor="start">Uber suspendió sus pruebas de</text>
+<text x="252" y="324" class="t t-s" text-anchor="start">vehículos autónomos tras el</text>
+<text x="252" y="338" class="t t-s" text-anchor="start">choque.</text>
+<path d="M454 72L464 72" class="ln" style="stroke-width:1.4"/>
+<rect x="464" y="44" width="212" height="56" rx="8" class="c-tra"/>
+<text x="570" y="68" class="t t-b" text-anchor="middle">Uber, la empresa</text>
+<rect x="464" y="112" width="212" height="150" rx="8" class="caja"/>
+<text x="474" y="130" class="t t-xs t-b t-m" text-anchor="start">LA INVESTIGACIÓN</text>
+<text x="474" y="148" class="t t-s" text-anchor="start">Según la NTSB: evaluación de</text>
+<text x="474" y="162" class="t t-s" text-anchor="start">riesgos de seguridad</text>
+<text x="474" y="176" class="t t-s" text-anchor="start">insuficiente y supervisión</text>
+<text x="474" y="190" class="t t-s" text-anchor="start">deficiente de las conductoras</text>
+<text x="474" y="204" class="t t-s" text-anchor="start">de respaldo.</text>
+<rect x="464" y="274" width="212" height="96" rx="8" class="caja"/>
+<text x="474" y="292" class="t t-xs t-b t-m" text-anchor="start">DESPUÉS</text>
+<text x="474" y="310" class="t t-s" text-anchor="start">La fiscalía no presentó cargos</text>
+<text x="474" y="324" class="t t-s" text-anchor="start">penales contra la empresa.</text>
+<path d="M676 72L686 72" class="ln" style="stroke-width:1.4"/>
+<rect x="686" y="44" width="212" height="56" rx="8" class="caja"/>
+<text x="792" y="68" class="t t-b" text-anchor="middle">La autoridad</text>
+<rect x="686" y="112" width="212" height="150" rx="8" class="caja"/>
+<text x="696" y="130" class="t t-xs t-b t-m" text-anchor="start">LA INVESTIGACIÓN</text>
+<text x="696" y="148" class="t t-s" text-anchor="start">Según la NTSB: supervisión</text>
+<text x="696" y="162" class="t t-s" text-anchor="start">insuficiente de las pruebas en</text>
+<text x="696" y="176" class="t t-s" text-anchor="start">vía pública.</text>
+<rect x="686" y="274" width="212" height="96" rx="8" class="caja"/>
+<text x="696" y="292" class="t t-xs t-b t-m" text-anchor="start">DESPUÉS</text>
+<text x="696" y="310" class="t t-s" text-anchor="start">El gobernador suspendió el</text>
+<text x="696" y="324" class="t t-s" text-anchor="start">permiso de Uber en marzo de</text>
+<text x="696" y="338" class="t t-s" text-anchor="start">2018.</text>
+<rect x="20" y="392" width="900" height="76" rx="8" class="caja" style="stroke-dasharray:5 4"/>
+<text x="470" y="416" class="t t-b" text-anchor="middle">Responsabilidad jurídica y responsabilidad moral no coincidieron.</text>
+<text x="470" y="436" class="t t-s" text-anchor="middle">Quien respondió penalmente fue la persona más cercana al hecho; la investigación señaló también decisiones de la empresa y de la</text>
+<text x="470" y="450" class="t t-s" text-anchor="middle">autoridad. El diagrama no emite un veredicto.</text>
+</svg></div><figcaption><b>Quién respondió en Tempe (2018).</b> Cuatro eslabones de la cadena: la conductora de respaldo, el sistema que clasificaba lo que veía, la empresa que lo desplegó y la autoridad que lo permitió. A cada uno le corresponde una columna con lo que señaló la investigación y lo que ocurrió después, con una nota sobre quién terminó respondiendo penalmente. El diagrama no emite un veredicto: muestra por qué la pregunta de la responsabilidad tiene varias respuestas parciales.</figcaption></figure><div class="prose"><p>Hay tres cosas útiles de este caso. Primera: la <b>responsabilidad jurídica</b> (quién paga o va a la cárcel) y la <b>responsabilidad moral</b> (quién pudo y debió actuar) no coinciden. En Tempe, quien respondió penalmente fue la persona más cercana al hecho, y quienes diseñaron el sistema y su supervisión no. Segunda: el código de la ACM asigna parte de la responsabilidad a quienes dirigen: 3.1 pone el bien público como preocupación central, y 3.7 pide cuidado especial con los sistemas que pasan a la infraestructura de la sociedad. Tercera: casi todas las licencias de software dicen «tal cual» (<i>as is</i>, sin garantía) y eso protege al autor de una demanda, pero no borra la pregunta ética de cuánto cuidado se puso.</p><p>Una frase frecuente es «solo hice lo que me pidieron», el argumento que el capítulo 1 vio en los juicios de Volkswagen. Obedecer una orden no traslada la responsabilidad: quien la da responde de darla y quien la ejecuta sabiendo el riesgo, de ejecutarla. El código no pide desobedecer a ciegas, sino agotar lo que está en tu mano (verificar, documentar, proponer, escalar) y dejar constancia de tu objeción: la responsabilidad se reparte, no desaparece.</p><p>Para el equipo de pagos de Reparto Ejemplo la respuesta práctica es modesta y completa: <b>el código de cada pago lo respalda quien lo escribió</b>, que lo prueba; <b>la revisión lo respalda quien lo revisa</b>; <b>la fecha de lanzamiento la respalda quien la fija</b>; y <b>el riesgo conocido lo respalda quien lo oculta</b>. Que haya muchas manos no significa que ninguna responda: significa que cada una responde de lo suyo. Eso incluye documentar lo que pasó y lo que se dijo, porque cuando algo sale mal, la pregunta no es solo qué hiciste sino qué sabías.</p></div><div class="lab" id="03-lab-2"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Aplica el código de la ACM: seis casos breves</h3></div><p class="hint">Para cada uno de seis casos de Reparto Ejemplo, marca los principios del código de la ACM de 2018 que crees que toca. Al revisar verás cuáles son centrales, cuáles son defendibles como complementarios y cuáles no aplican, con la razón en cada caso. Varios principios pueden tocar un mismo caso: eso es lo que el propio código advierte.</p><style>
+[id="03-lab-2"] .e03b-casos{display:grid;gap:10px}
+[id="03-lab-2"] .e03b-c{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--card);display:grid;gap:8px}
+[id="03-lab-2"] .e03b-c.ok{border-color:var(--good);background:var(--good-soft)}
+[id="03-lab-2"] .e03b-c.mal{border-color:var(--warm);background:var(--warm-soft)}
+[id="03-lab-2"] .e03b-q{font:500 .95rem var(--f-body);color:var(--ink)}
+[id="03-lab-2"] .e03b-q b{font:700 .78rem var(--f-display);color:var(--muted);margin-right:6px}
+[id="03-lab-2"] .e03b-chips{display:flex;flex-wrap:wrap;gap:6px}
+[id="03-lab-2"] .e03b-chip{font:600 .78rem var(--f-display);padding:5px 9px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);cursor:pointer}
+[id="03-lab-2"] .e03b-chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+[id="03-lab-2"] .e03b-chip.c{outline:2px solid var(--good)}
+[id="03-lab-2"] .e03b-chip.x{outline:2px dashed var(--warm)}
+[id="03-lab-2"] .e03b-chip.d{outline:2px dotted var(--accent)}
+[id="03-lab-2"] .e03b-fb{font:400 .88rem var(--f-body);color:var(--ink);display:grid;gap:3px}
+[id="03-lab-2"] .e03b-fb b{font-family:var(--f-display)}
+[id="03-lab-2"] .e03b-barra{display:flex;height:14px;border-radius:7px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+[id="03-lab-2"] .e03b-barra i{display:block;height:100%;background:var(--good);transition:width .25s}
+[id="03-lab-2"] .e03b-sub{font:700 .78rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+[id="03-lab-2"] .e03b-ley{font:400 .82rem var(--f-body);color:var(--muted)}
+@media (prefers-reduced-motion:reduce){[id="03-lab-2"] .e03b-barra i{transition:none}}
+</style>
+<div class="e03b-sub">Marca los principios que toca cada caso</div>
+<div class="e03b-casos" id="e03b-casos"></div>
+<div class="btns">
+  <button type="button" class="primary" id="e03b-rev">Revisar mis respuestas</button>
+  <button type="button" id="e03b-rei">Reiniciar</button>
+</div>
+<div class="e03b-barra" role="img" aria-label="Principios centrales acertados"><i id="e03b-bar" style="width:0%"></i></div>
+<div class="readout texto" id="e03b-out" aria-live="polite"></div>
+<p class="e03b-ley">Al revisar: <b>borde verde</b> = principio central que marcaste; <b>borde rojo punteado</b> = principio central que faltó; <b>borde azul punteado fino</b> = principio defendible como complementario. Marcar de más un principio que no aplica no resta puntos, pero se señala.</p>
+<p class="hint">El código no es un algoritmo: varios principios pueden aplicar a un mismo caso, y la lista de «centrales» es una lectura de referencia, no la única posible. Lo importante es que puedas justificar por qué marcaste cada uno.</p></div><div class="caso"><b>Un caso real</b><p>Un fabricante de cohetes, una agencia espacial y una noche de enero. Los ingenieros dijeron con datos que no se debía volar bajo 53 °F; la dirección de su empresa revisó la decisión sin ellos, bajo la presión de un cliente importante, y la reversó. Nadie quería matar a nadie, y la fecha ya era el criterio. La lección no es que los ingenieros siempre tienen razón, sino que una objeción técnica documentada, escrita y fechada deja un rastro: hace que quien decide sepa que decidió, y por eso el código pide dejar constancia.</p></div><div class="ml"><b>En la práctica</b><p><b>Dónde vive esto hoy.</b> Los equipos de software convierten la ética en procesos concretos: revisión de código obligatoria antes de combinar un cambio, pruebas de concurrencia y de carga en <b>integración continua</b> (<i>continuous integration</i>, que corre las pruebas de forma automática con cada cambio), lanzamientos graduales con <b>banderas de funcionalidad</b> (<i>feature flags</i>) para apagar una función sin volver a desplegar, y reembolsos automáticos en el flujo de pago. En el camino de la denuncia, las grandes empresas tienen líneas de ética o de cumplimiento, a menudo con atención anónima, y la Directiva europea de 2019 exige canales internos de denuncia a las empresas con 50 o más personas empleadas. En la formación profesional, la ACM mantiene en <code>ethics.acm.org</code> el código, casos de estudio y materiales para enseñarlo, y el código de ingeniería de software de la IEEE-CS y la ACM es la base de muchos programas universitarios de ingeniería.</p></div></section>
+<section><h2>La idea clave</h2><div class="prose"><p>Ser profesional es tener, además de un contrato con quien te paga, un pacto con quienes usan lo que haces y no pueden verificarlo. Los códigos de la ACM y de ingeniería de software dan el vocabulario: competencia, honestidad, evitar el daño, declarar los conflictos, evaluar riesgos y poner el bien público primero. Decir que no se hace con datos y alternativas, por escrito y subiendo la escalera solo cuanto haga falta; denunciar es el último peldaño y exige juicio y protección legal. Y cuando el software falla, la responsabilidad no se disuelve entre las muchas manos: cada una responde por lo suyo. La obligación con el público está por encima de la obligación con el empleador cuando hay riesgo de daño.</p></div></section>
+<section><h2>Pruébate</h2><div class="quiz"><h3>Pruébate</h3><details><summary>¿Por qué se dice que el código de la ACM «no es un algoritmo»?</summary><p>Porque varios principios pueden aplicar a la vez y a veces chocan; el código da un vocabulario y una prioridad (el bien público), pero la decisión es un juicio que hay que justificar.</p></details><details><summary>Un compañero te pide revisar la herramienta de monitoreo que él mismo eligió, y su proveedor es una empresa de su familia. ¿Qué principio toca y qué se hace?</summary><p>Toca 1.3 (ser franca sobre conflictos reales o percibidos) y el principio de juicio independiente. Se revela, quien decide cambia y se deja constancia.</p></details><details><summary>Con 40.000 pedidos divididos y una falla de 1 en 2.000, ¿cuántos cobros dobles se esperan y por qué «con suerte no pasa» no es una opción?</summary><p>Se esperan 20 (variación habitual de 11 a 29); la probabilidad de cero fallas es de unos 2 en 1.000 millones.</p></details><details><summary>¿Cuándo permite el código de la ACM revelar información confidencial?</summary><p>Cuando es evidencia de una violación de la ley, de las reglas de la organización o del propio código, y entonces solo a las autoridades apropiadas y tras pensar si es coherente con el código (1.7).</p></details><details><summary>¿Por qué el último peldaño de la escalera no es el primero, aunque el daño sea real?</summary><p>Porque cada peldaño sube el costo personal y baja el control sobre el resultado, y la empresa debe tener la oportunidad de corregir; se salta solo si el riesgo es grave, inminente o hay motivos para creer que lo interno no funcionará.</p></details><details><summary>En el atropello de Tempe, ¿por qué la responsabilidad penal y la moral no coincidieron?</summary><p>Se imputó penalmente a la persona más cercana al hecho, mientras que la investigación señaló también fallas de evaluación de riesgos y de supervisión de la empresa y del estado.</p></details></div></section>
+<section><h2>Para investigar</h2><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Qué es un código de ética «aspiracional» frente a uno «de cumplimiento» y cuál de los dos es el de la ACM?<small>Pista: busca «aspirational vs regulatory code of ethics professional».</small></li><li>¿Qué es la deuda técnica y quién acuñó la metáfora?<small>Pista: busca «Ward Cunningham debt metaphor».</small></li><li>¿Qué dice el informe de la Comisión Rogers sobre la cultura de seguridad de la NASA y cómo se la llamó después?<small>Pista: busca «normalization of deviance Vaughan».</small></li><li>¿Qué es un «sistema de gestión de calidad» según ISO 9001 y cómo se relaciona con la responsabilidad de una empresa de software?<small>Pista: busca «ISO 9001 software quality management».</small></li></ol></div></section>
+<section><h2>Para saber más</h2><div class="vids"><span>Para saber más</span><a class="vid" href="https://ethics.acm.org/code-of-ethics/" target="_blank" rel="noopener">ACM, Código de Ética y Conducta Profesional (2018) <small>el texto completo con sus pautas, en inglés</small></a><a class="vid" href="https://www.computer.org/education/code-of-ethics" target="_blank" rel="noopener">IEEE-CS y ACM, Código de ética de la ingeniería de software <small>los ocho principios de 1999, en inglés</small></a><a class="vid" href="https://www.nasa.gov/history/rogersrep/v1ch4.htm" target="_blank" rel="noopener">Comisión Rogers, informe sobre el Challenger, capítulo 4 <small>las temperaturas del lanzamiento, en inglés</small></a><a class="vid" href="https://www.nasa.gov/history/rogersrep/v1ch5.htm" target="_blank" rel="noopener">Comisión Rogers, informe sobre el Challenger, capítulo 5 <small>la teleconferencia del 27 de enero de 1986, en inglés</small></a><a class="vid" href="https://www.ntsb.gov/investigations/Pages/HWY18FH010.aspx" target="_blank" rel="noopener">NTSB, investigación del atropello en Tempe (2018) <small>el informe oficial, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Sarbanes%E2%80%93Oxley_Act" target="_blank" rel="noopener">Wikipedia, «Sarbanes–Oxley Act» <small>la ley estadounidense de 2002 que incluye protección contra represalias, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Roger_Boisjoly" target="_blank" rel="noopener">Wikipedia, «Roger Boisjoly» <small>el ingeniero que advirtió sobre los sellos, en inglés</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function () {
+  var raiz = document.querySelector('[id="03-lab-1"]');
+  var $ = function (id) { return raiz.querySelector('#e03a-' + id); };
+  var PEL = [
+    ['Verificar y documentar', 'Reproduces la falla y la dejas en un ticket con pasos, frecuencia e impacto.'],
+    ['Hablar con tu jefe', 'Se lo dices por escrito, con cifras y sin adjetivos.'],
+    ['Proponer una alternativa', 'Llave de idempotencia (arreglo de unos dos días), límite de pagadores o reembolso automático.'],
+    ['Escalar dentro de la empresa', 'Dirección de tecnología, abogada de la empresa o canal de ética.'],
+    ['Autoridad externa', 'Un regulador de consumo o de datos.'],
+    ['Informar al público', 'Prensa o divulgación pública.']
+  ];
+  var RIESGO = [0, 3, 8, 10, 25, 60, 85], TENSION = [0, 3, 12, 14, 30, 55, 80];
+  var st = { nivel: 0, fin: false, salto: false };
+  function nf(x) { return Number(x).toLocaleString('es-ES', { maximumFractionDigits: 0 }); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function cfg() {
+    var dir = $('dir').value, dano = $('dano').value;
+    var arregloEn = dir === 'escucha' ? 3 : (dano === 'grave' ? 5 : 6);
+    return { dir: dir, dano: dano, base: dano === 'grave' ? 400 : 20, arregloEn: arregloEn };
+  }
+  function metricas() {
+    var c = cfg(), n = st.nivel;
+    var arreglado = n >= c.arregloEn || st.salto;
+    var usuarios = arreglado ? 0 : c.base;
+    var riesgo = st.salto ? 90 : RIESGO[n] + (c.dir === 'niega' && n >= 4 ? 10 : 0);
+    var tension = st.salto ? 85 : TENSION[n];
+    var emp;
+    if (n >= 6) emp = 85; else if (n === 5) emp = c.dano === 'grave' ? 55 : 45; else emp = arreglado ? 10 : (c.dano === 'grave' ? 90 : 15);
+    return { arreglado: arreglado, usuarios: usuarios, riesgo: Math.min(100, riesgo), tension: tension, emp: emp, c: c };
+  }
+  function respuesta() {
+    var c = cfg(), n = st.nivel;
+    if (st.salto) return 'Vas directo a un medio de comunicación, sin ticket, sin aviso a tu jefe ni a la dirección. La nota sale con tu relato y sin la versión de la empresa.';
+    if (n === 0) return 'Aún no has hecho nada. Con la fecha del viernes, la falla se lanzaría tal cual: unos 20 cobros dobles esperados (170 USD que devolver). Elige: subir o quedarte aquí.';
+    if (n === 1) return 'Reproduces la falla con una prueba de dos solicitudes simultáneas y la dejas en un ticket: pasos, 1 de cada 2.000, unos 20 cobros dobles esperados en la semana de campaña.';
+    if (n === 2) return 'Se lo dices a tu jefe por escrito. Responde: «Entiendo, pero Mauricio quiere el viernes y la campaña está pagada; lo vemos en la siguiente versión».';
+    if (n === 3) return c.dir === 'escucha'
+      ? 'Propones lanzar con la llave de idempotencia (unos dos días de arreglo) y reembolso automático de duplicados. Tu jefe lo lleva a la dirección y se acepta: el viernes sale con la mitigación.'
+      : 'Tu jefe responde que no hay tiempo ni presupuesto para cambios, y que «la siguiente versión» lo resuelve.';
+    if (n === 4) return c.dir === 'escucha'
+      ? 'Escalas, aunque ya estaba resuelto: la dirección de tecnología lo registra y confirma lo acordado en el peldaño anterior. No cambia el resultado, pero queda constancia.'
+      : (c.dano === 'grave'
+        ? 'La dirección de tecnología y el área jurídica toman nota y dicen que lo revisarán después del lanzamiento. El daño, en esta variante, es irreversible.'
+        : 'La dirección de tecnología y el área jurídica toman nota y mantienen la fecha: los 20 cobros se reembolsarán uno a uno.');
+    if (n === 5) {
+      if (c.dir === 'escucha') return 'La autoridad de consumo acusa recibo. El problema ya estaba resuelto adentro: se abre una consulta que le cuesta tiempo a todos.';
+      return c.dano === 'grave'
+        ? 'La autoridad abre una consulta con base en tus registros y la empresa congela el lanzamiento hasta corregir la falla.'
+        : 'La autoridad acusa recibo, pero 20 cobros reembolsables no son una infracción que justifique detener un lanzamiento: no actúa.';
+    }
+    return 'Una nota de prensa titula «App cobra dos veces». La empresa corrige en horas por la presión, pero el costo para su reputación y para tu posición en el equipo es muy alto.';
+  }
+  function categoria() {
+    var c = cfg(), n = st.nivel;
+    if (st.salto) return 'G';
+    if (n === 0) return 'A';
+    if (n >= 5) return c.dir === 'niega' ? (c.dano === 'grave' ? 'F' : 'H') : 'E';
+    if (metricas().arreglado) return 'B';
+    return c.dano === 'grave' ? 'D' : 'C';
+  }
+  var VER = {
+    A: 'No hiciste nada: la falla se lanza tal cual. Se esperan unos 20 cobros dobles y 170 USD por devolver, y no queda constancia de que lo sabías o de que lo dijiste. Callar tenía el costo más bajo para ti y el más alto para quienes pagan.',
+    B: 'Te detuviste en el peldaño {n} y funcionó: el daño se evitó con la propuesta concreta del peldaño 3 y sin romper el equipo. Es el camino más proporcionado, pero depende de que la dirección escuche: por eso el siguiente peldaño existe.',
+    C: 'La falla se lanzó, pero el daño es pequeño y reversible. Detenerte dentro de la empresa es defendible si dejaste constancia escrita, pides reembolso automático y avisas a quienes se les cobró de más. Subir a la prensa por esto sería desproporcionado.',
+    D: 'La falla se lanzó con un daño grave e irreversible y te quedaste dentro. Es difícil de defender: el código de la ACM (1.2, 2.5) pide informar a quien pueda actuar, y el siguiente peldaño existe para este caso.',
+    E: 'Subiste más de lo necesario: el problema se podía resolver adentro o era demasiado pequeño para justificar el costo. El código advierte que informar de forma caprichosa o equivocada también daña (1.2).',
+    H: 'La dirección se negó a todo cambio, pero el daño era pequeño y reversible (unos 20 cobros dobles reembolsables): subir a una autoridad externa o a la prensa es difícil de justificar. Lo proporcionado era dejar constancia escrita, pedir el reembolso automático y avisar a quienes se les cobró de más; el código advierte que informar de forma equivocada o desproporcionada también daña (1.2).',
+    F: 'Lo interno falló y el daño era grave: acudir a una autoridad fue proporcionado. Lo que sostiene esta decisión es haber agotado y documentado los peldaños anteriores.',
+    G: 'Saltaste los peldaños: sin ticket, sin aviso a tu jefe y sin propuesta, tu denuncia pierde credibilidad y protección, y la empresa no tuvo oportunidad de corregir. Salvo un peligro inminente, no es proporcionado.'
+  };
+  var MAR = {
+    A: ['Los daños eran seguros y los costos de hablar, bajos: la balanza favorecía hablar.', 'Quien conoce un riesgo para otros tiene el deber de decirlo (1.2, 2.5): callar lo incumple aunque la decisión sea del jefe.', 'Una profesional íntegra no se esconde tras «yo solo sigo la fecha»: la valentía mínima era decirlo.', 'Detrás del velo de la ignorancia no aceptarías «cada quien calla lo que sabe»: podrías ser quien paga.', 'Quienes pagan dependen de que otras personas cuiden sus cuentas; callar rompe esa relación de cuidado.'],
+    B: ['Casi sin daño: se evitaron unos {base} cobros dobles a cambio de dos días de ajuste. Es la mejor relación entre daño y costo.', 'Cumpliste el deber de informar por el canal previsto y respetaste la lealtad con el empleador.', 'Prudencia y valentía en su medida: hablar a tiempo, con datos y con una propuesta.', 'Es una regla que todos aceptarían: quien sabe de un riesgo lo dice con una solución.', 'Cuidaste a quienes pagan sin romper la relación con tu equipo: no hubo que elegir entre unos y otros.'],
+    C: ['Daño pequeño y reversible frente al costo personal de seguir subiendo: detenerse puede ser razonable si se mitiga.', 'Informaste a quien podía decidir. El deber de no dañar sigue vivo: exige reembolso automático y vigilar que no crezca.', 'Templanza y justicia: no todo desacuerdo exige un gesto heroico, pero sí constancia por escrito y seguimiento.', 'Aceptable si la regla incluye reembolso rápido y aviso a quienes se cobró de más; inaceptable si se les oculta.', 'Atiende primero a los afectados concretos: avisarles y devolver el dinero. La relación con el equipo importa, pero no pasa por encima.'],
+    D: ['400 personas con un daño que el banco no revierte pesan más que el costo de seguir subiendo: la balanza pide el siguiente peldaño.', 'El deber de evitar un daño grave no se agota avisando a tu jefe: 1.2 admite ir más allá si los líderes no actúan.', 'Aquí la valentía deja de ser opcional: lo prudente es subir, con datos y sin aspavientos.', 'Ninguna regla justa aceptaría que un daño grave a unos pocos quede en silencio para cumplir una fecha.', 'Las personas más expuestas al daño son las que no tienen voz en la reunión: tu papel es llevar su voz.'],
+    E: ['Costo muy alto (para ti {r}/100, para la empresa {e}/100) para evitar un daño que se podía resolver adentro: la balanza no lo respalda.', 'El código advierte que informar de forma caprichosa o equivocada daña (1.2): faltó agotar lo interno con una propuesta.', 'Falta proporción: la valentía sin prudencia es temeridad.', 'Una regla de «a la prensa por cada falla menor» destruiría la confianza dentro de los equipos: nadie podría aceptarla.', 'Se rompió la relación con tu equipo y con la empresa sin necesidad: había formas de cuidar a los afectados sin esa ruptura.'],
+    H: ['Costo muy alto (para ti {r}/100, para la empresa {e}/100) frente a un daño reversible que un reembolso automático salda: la balanza no respalda subir.', 'Informaste adentro y la dirección decidió; el deber de no dañar se cumple con reembolso y constancia, y el 1.2 pide evaluar antes de informar afuera.', 'La prudencia pide proporción: la valentía de subir se reserva para un daño que lo interno no corrige y que no se puede reparar.', 'Una regla de «a la prensa cada vez que un jefe dice que no» no podría aceptarla nadie: haría imposible trabajar en equipo.', 'Había formas de cuidar a los afectados (reembolso, aviso, seguimiento) sin romper la relación con el equipo.'],
+    F: ['El daño evitado (400 personas) justifica el costo: el cambio llegó cuando lo interno falló.', 'Se cumplió el deber de evitar el daño y de informar a quien puede actuar, con lo interno agotado primero.', 'Valentía y prudencia: subiste solo cuando hizo falta y con pruebas.', 'Es una regla que se acepta: si lo interno falla y el daño es grave, se informa afuera.', 'Pusiste a las personas afectadas por delante de la comodidad de la relación laboral.'],
+    G: ['Costo muy alto (para ti {r}/100, para la empresa {e}/100) y sin evidencia ordenada: aun si el daño fuera real, el camino es el más costoso.', 'Saltar peldaños sin documentar ni avisar adentro debilita tu credibilidad y tu protección: el 1.2 pide evaluar antes de informar.', 'Se confunde la valentía con la prisa: la prudencia pedía el ticket y el aviso.', 'Nadie aceptaría una regla en que cualquiera salta a la prensa sin avisar: el sistema de confianza se rompe.', 'Se descuidó la relación con el equipo, que habría podido cuidar a los afectados desde adentro.']
+  };
+  var MARCOS = ['Consecuencias', 'Deberes', 'Virtud', 'Contrato', 'Cuidado'];
+  function pintarEscalera() {
+    var cont = $('esc'); cont.innerHTML = '';
+    PEL.forEach(function (p, i) {
+      var k = i + 1, d = document.createElement('div');
+      d.className = 'e03a-p' + (st.fin && k === st.nivel ? ' fin' : (k === st.nivel ? ' aqui' : (k < st.nivel ? ' hecho' : '')));
+      if (st.salto) d.className = 'e03a-p' + (k === 6 ? ' fin' : '');
+      d.innerHTML = '<span class="e03a-n">' + k + '</span><span class="e03a-t">' + esc(p[0]) + '</span><span class="e03a-d">' + esc(p[1]) + '</span>';
+      cont.appendChild(d);
+    });
+  }
+  function barra(nombre, v, max, color, texto) {
+    return '<div class="e03a-b"><span>' + esc(nombre) + '</span><span class="e03a-bar"><i style="width:' + Math.min(100, Math.round(v / max * 100)) + '%;background:' + color + '"></i></span><output>' + esc(texto) + '</output></div>';
+  }
+  function pintar() {
+    var m = metricas(), c = m.c;
+    pintarEscalera();
+    $('resp').textContent = respuesta();
+    $('bars').innerHTML =
+      barra('Personas con cobro doble', m.usuarios, c.base, 'var(--warm)', nf(m.usuarios)) +
+      barra('Riesgo para ti', m.riesgo, 100, 'var(--accent)', nf(m.riesgo) + '/100') +
+      barra('Tensión en el equipo', m.tension, 100, 'var(--muted)', nf(m.tension) + '/100') +
+      barra('Costo para la empresa', m.emp, 100, 'var(--good)', nf(m.emp) + '/100');
+    var fin = st.fin || st.salto;
+    $('sube').disabled = fin || st.nivel >= 6;
+    $('para').disabled = fin;
+    $('salto').disabled = fin || st.nivel > 0;
+    $('mt').hidden = !fin; $('m').hidden = !fin;
+    if (fin) {
+      var cat = categoria();
+      var txt = VER[cat].replace('{n}', st.nivel);
+      $('out').innerHTML = '<span>' + esc(txt) + '</span>';
+      var cont = $('m'); cont.innerHTML = '';
+      MAR[cat].forEach(function (t, i) {
+        var d = document.createElement('div');
+        d.innerHTML = '<b>' + MARCOS[i] + ':</b> ' + esc(t.replace('{base}', c.base).replace('{r}', m.riesgo).replace('{e}', m.emp));
+        cont.appendChild(d);
+      });
+    } else {
+      $('out').innerHTML = '<span>Estás en el peldaño ' + st.nivel + ' de 6. Sube si lo que ya hiciste no resolvió el riesgo, o quédate aquí si lo ves proporcionado; la lectura final aparece cuando te detienes.</span>';
+    }
+  }
+  $('sube').addEventListener('click', function () { if (!st.fin && !st.salto && st.nivel < 6) { st.nivel++; pintar(); } });
+  $('para').addEventListener('click', function () { if (!st.fin && !st.salto) { st.fin = true; pintar(); } });
+  $('salto').addEventListener('click', function () { if (!st.fin && st.nivel === 0) { st.salto = true; st.nivel = 6; st.fin = true; pintar(); } });
+  $('rei').addEventListener('click', function () { st = { nivel: 0, fin: false, salto: false }; pintar(); });
+  $('dir').addEventListener('change', pintar);
+  $('dano').addEventListener('change', pintar);
+  pintar();
+})();
+</script>
+<script>
+(function () {
+  var raiz = document.querySelector('[id="03-lab-2"]');
+  var $ = function (id) { return raiz.querySelector('#e03b-' + id); };
+  var PR = {
+    '1.1': 'Bienestar de la sociedad', '1.2': 'Evitar el daño', '1.3': 'Honestidad y confiabilidad', '1.5': 'Respetar el trabajo ajeno (propiedad intelectual)',
+    '1.6': 'Respetar la privacidad', '1.7': 'Honrar la confidencialidad', '2.1': 'Calidad en procesos y productos', '2.3': 'Conocer y respetar las reglas',
+    '2.5': 'Evaluar sistemas y riesgos', '2.6': 'Trabajar solo en áreas de competencia', '2.7': 'Fomentar la comprensión pública', '2.8': 'Acceder a recursos solo si está autorizado',
+    '2.9': 'Sistemas seguros y de seguridad usable', '3.1': 'El bien público, preocupación central'
+  };
+  var SH = { '1.1': 'Bienestar', '1.2': 'Evitar el daño', '1.3': 'Honestidad', '1.5': 'Propiedad intelectual', '1.6': 'Privacidad', '1.7': 'Confidencialidad', '2.1': 'Calidad', '2.3': 'Respetar reglas', '2.5': 'Evaluar riesgos', '2.6': 'Competencia', '2.7': 'Comprensión pública', '2.8': 'Acceso autorizado', '2.9': 'Seguridad usable', '3.1': 'Bien público' };
+  var C = [
+    { t: 'El equipo de pagos sabe que el «pago dividido» cobra dos veces a 1 de cada 2.000 pedidos y lanza sin avisar a soporte ni a los usuarios.',
+      c: ['1.2', '2.5', '1.3'], d: ['2.1', '3.1'],
+      e: 'Central: 1.2 (un daño conocido que se puede mitigar, y quien lo causa debe deshacerlo o mitigarlo), 2.5 (evaluar y reportar riesgos a las partes apropiadas) y 1.3 (ser transparente con los problemas del sistema). Complementarios: 2.1 (calidad: faltó una prueba de concurrencia) y 3.1 (para quien dirige, el bien público como preocupación central).' },
+    { t: 'Una desarrolladora pega en el código de la app una función de un repositorio público con licencia GPL-3.0 y borra el encabezado con la licencia.',
+      c: ['1.5', '2.3'], d: ['1.3'],
+      e: 'Central: 1.5 (respetar el trabajo necesario para producir programas, incluidas sus licencias) y 2.3 (las licencias son reglas vigentes que se respetan). Complementario: 1.3, porque borrar el aviso oculta el origen del código. El capítulo 4 explica qué obliga la GPL.' },
+    { t: 'Un analista de datos abre la ruta de entrega de una persona que conoce para ver dónde vive.',
+      c: ['1.6', '2.8'], d: ['1.7', '1.2'],
+      e: 'Central: 1.6 (privacidad) y 2.8 (acceder a recursos solo cuando se está autorizado: tener acceso técnico no es tener autorización para ese fin). Complementarios: 1.7 (los datos se entregaron en confianza para otro fin) y 1.2 (puede dañar a la persona).' },
+    { t: 'Recomiendas comprar una herramienta de monitoreo; su proveedor es la empresa de tu cuñado y no lo dices.',
+      c: ['1.3', '2.5'], d: [],
+      e: 'Central: 1.3 (ser franca sobre conflictos de interés reales o percibidos) y 2.5 (las evaluaciones deben ser objetivas y creíbles). La falta no es recomendar al proveedor, sino ocultar el vínculo: revelar y apartarse de la decisión era lo esperado.' },
+    { t: 'Marketing quiere anunciar la app como «con cifrado de extremo a extremo», pero solo cifra el tránsito, y te piden validar la frase.',
+      c: ['1.3'], d: ['2.7', '1.6'],
+      e: 'Central: 1.3 (no hacer afirmaciones falsas o engañosas sobre las capacidades del sistema). Complementarios: 2.7 (el público debe poder entender lo que la tecnología hace) y 1.6 (la frase hace creer que hay una protección de la privacidad que no existe).' },
+    { t: 'Te piden diseñar la detección de fraude de los pagos con un modelo de aprendizaje automático. Nunca has hecho uno y aceptas sin decirlo.',
+      c: ['2.6', '1.3'], d: ['2.5', '1.2'],
+      e: 'Central: 2.6 (trabajar solo en áreas de competencia: si te falta experiencia, se dice y el empleador decide dar tiempo, asignar a otra persona o desistir) y 1.3 (ser honesta sobre tus calificaciones y límites). Complementarios: 2.5 (los riesgos de los sistemas de aprendizaje automático piden cuidado extraordinario) y 1.2.' }
+  ];
+  var estado = [], revisado = false;
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function nf(x) { return Number(x).toLocaleString('es-ES'); }
+  function construir() {
+    var cont = $('casos'); cont.innerHTML = ''; estado = [];
+    C.forEach(function (caso, i) {
+      estado.push({});
+      var d = document.createElement('div'); d.className = 'e03b-c'; d.id = 'e03b-k' + i;
+      var chips = '';
+      Object.keys(PR).forEach(function (k) {
+        chips += '<button type="button" class="e03b-chip" data-i="' + i + '" data-k="' + k + '" aria-pressed="false" title="' + esc(PR[k]) + '">' + k + ' ' + esc(SH[k]) + '</button>';
+      });
+      d.innerHTML = '<div class="e03b-q"><b>Caso ' + (i + 1) + '</b>' + esc(caso.t) + '</div><div class="e03b-chips">' + chips + '</div><div class="e03b-fb" id="e03b-f' + i + '" hidden></div>';
+      cont.appendChild(d);
+    });
+    Array.prototype.forEach.call(cont.querySelectorAll('.e03b-chip'), function (b) {
+      b.addEventListener('click', function () {
+        var i = +b.dataset.i, k = b.dataset.k;
+        estado[i][k] = !estado[i][k];
+        b.setAttribute('aria-pressed', estado[i][k] ? 'true' : 'false');
+        if (revisado) limpiar();
+      });
+    });
+  }
+  function limpiar() {
+    revisado = false;
+    C.forEach(function (c, i) {
+      var d = $('k' + i); d.className = 'e03b-c'; $('f' + i).hidden = true;
+      Array.prototype.forEach.call(d.querySelectorAll('.e03b-chip'), function (b) { b.className = 'e03b-chip'; });
+    });
+    $('bar').style.width = '0%';
+    $('out').innerHTML = '<span>Cambiaste una marca: revisa de nuevo para ver el resultado.</span>';
+  }
+  function revisar() {
+    var tot = 0, ac = 0, extra = 0, completos = 0;
+    C.forEach(function (caso, i) {
+      var d = $('k' + i), marc = estado[i], faltan = [], sobran = [], dp = [];
+      Array.prototype.forEach.call(d.querySelectorAll('.e03b-chip'), function (b) {
+        var k = b.dataset.k, on = !!marc[k], central = caso.c.indexOf(k) >= 0, compl = caso.d.indexOf(k) >= 0;
+        b.className = 'e03b-chip' + (central && on ? ' c' : (central ? ' x' : (compl ? ' d' : '')));
+        if (central) { tot++; if (on) ac++; else faltan.push(k); }
+        else if (on && !compl) { sobran.push(k); extra++; }
+        else if (on && compl) dp.push(k);
+      });
+      var ok = faltan.length === 0; if (ok) completos++;
+      d.className = 'e03b-c ' + (ok ? 'ok' : 'mal');
+      var fb = $('f' + i); fb.hidden = false;
+      fb.innerHTML = '<span>' + (ok ? '<b>Tocaste los centrales.</b> ' : '<b>Faltó: ' + faltan.join(', ') + '.</b> ') +
+        (sobran.length ? 'Marcaste de más: ' + sobran.join(', ') + ' (no parecen aplicar). ' : '') + '</span><span>' + esc(caso.e) + '</span>';
+    });
+    revisado = true;
+    $('bar').style.width = Math.round(ac / tot * 100) + '%';
+    var marcado = estado.some(function (m) { return Object.keys(m).some(function (k) { return m[k]; }); });
+    $('out').innerHTML = '<span>' + (marcado
+      ? 'Principios centrales acertados: ' + nf(ac) + ' de ' + nf(tot) + '; casos completos: ' + nf(completos) + ' de ' + nf(C.length) + '; marcas de más: ' + nf(extra) + '. ' +
+        (ac === tot ? 'Leíste el código con amplitud: viste además de lo obvio.' : 'Lo habitual es quedarse con el principio más evidente (el 1.2) y perder los demás: el código pide buscar a los demás afectados y sus obligaciones.')
+      : 'No marcaste ningún principio: elige los que creas que toca cada caso y revisa.') + '</span>';
+  }
+  $('rev').addEventListener('click', revisar);
+  $('rei').addEventListener('click', function () { construir(); revisado = false; $('bar').style.width = '0%'; $('out').innerHTML = '<span>Marca los principios de cada caso y pulsa «Revisar».</span>'; });
+  construir();
+  $('out').innerHTML = '<span>Marca los principios de cada caso y pulsa «Revisar».</span>';
+})();
+</script>
+</body>
+</html>

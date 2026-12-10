@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Por qué ética · Ética y sociedad de la computación · Ética y sociedad de la computación</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Marcos éticos aplicados, ética profesional, propiedad intelectual y licencias de software, privacidad y vigilancia, poder de las plataformas, trabajo y automatización, accesibilidad, divulgación de vulnerabilidades y sostenibilidad, con casos reales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="por-que-etica">
+<header class="topbar"><a class="brand" href="index.html"><b>Ética</b> y sociedad de la computación</a><span class="eyebrow">Curso visual e interactivo · Computación</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 01 DE 12</span><h1>Por qué la computación necesita ética</h1><p class="lede">Un acelerador médico entrega a una paciente cien veces la dosis prescrita porque dos hilos (*threads*, partes del programa que avanzan a la vez) llegaron en mal orden. Cientos de administradores de pequeñas sucursales de correos van a juicio porque el sistema contable dice que les faltan libras que nunca tomaron. Un fabricante escribe una función cuyo único trabajo es reconocer que lo están midiendo. Un avión recibe órdenes de un sensor que miente. En los cuatro casos hubo ingeniería, hubo plazos y hubo decisiones; en ninguno hubo alguien que quisiera el daño. Este capítulo cuenta esos casos con equilibrio, extrae lo que tienen en común y presenta a Reparto Ejemplo, la empresa ficticia que recorre el curso.</p></header>
+<p class="aviso-curado" role="note">El material de Computación está en proceso de curado: puede tener errores.</p>
+<section><h2>Therac-25 (1985-1987): una condición de carrera que mató pacientes</h2><div class="prose"><p>Piensa en un cajero de banco que, mientras tecleas tu retiro, cambia de idea a mitad de la operación y corrige el monto. Si el sistema solo lee el monto una vez, al empezar, y tú corriges justo después, la pantalla dirá una cosa y la caja entregará otra. Ahora cambia el dinero por radiación.</p></div><div class="analogia"><b>Imagínalo así</b><p>Una <b>condición de carrera</b> (<i>race condition</i>) es un error que aparece cuando el resultado depende del orden o del momento exacto en que dos cosas ocurren a la vez, y ese orden no está controlado. Es como dos personas que editan el mismo documento sin avisarse: casi siempre sale bien, y de vez en cuando una pisa a la otra. Lo traicionero es esa palabra, «casi»: las pruebas normales rara vez caen justo en el mal momento.</p></div><div class="prose"><p>El Therac-25 era un <b>acelerador lineal</b> (<i>linear accelerator</i>) de uso médico, fabricado por la empresa canadiense AECL (<i>Atomic Energy of Canada Limited</i>) y en servicio desde 1982 en hospitales de Norteamérica. Trataba tumores con un haz de partículas en dos modos: electrones, con una corriente baja, y rayos X, que se obtienen con una corriente mucho más alta y un blanco metálico interpuesto que frena y reparte el haz. Si ese blanco no está en su lugar y la corriente es la de rayos X, el paciente recibe una dosis desmedida.</p><p>Sus antecesores, el Therac-6 y el Therac-20, tenían <b>seguros de hardware</b> (<i>hardware interlocks</i>): mecanismos físicos que impedían disparar si la configuración era peligrosa, sin importar lo que dijera el software. En el Therac-25 el fabricante confió más en el programa y retiró esos seguros. Parte del código se reutilizó del modelo anterior, donde los seguros físicos ocultaban sus errores: el programa tenía fallas desde antes, pero nadie las veía porque el hardware las frenaba.</p><p>Entre junio de 1985 y enero de 1987, según la investigación de Nancy Leveson y Clark Turner publicada en 1993, seis pacientes recibieron sobredosis masivas en cuatro centros (Marietta, en Georgia; Hamilton, en Ontario; Yakima, en Washington, y Tyler, en Texas). Las estimaciones citadas en ese trabajo hablan de dosis de decenas de miles de unidades de radiación frente a los 200 de un tratamiento típico, del orden de cien veces más. Al menos tres pacientes murieron por esa causa, y otros quedaron con lesiones graves.</p><p>El fallo más conocido era de tipo carrera. El operador escribía los datos del tratamiento en una pantalla y la máquina tardaba unos ocho segundos en colocar sus imanes. Si el operador corregía el modo (de rayos X a electrones, por ejemplo) justo en esa ventana, la pantalla mostraba el modo corregido, pero el equipo conservaba la configuración del modo anterior. Los operadores, entrenados para ser rápidos con el teclado, hacían estas correcciones sin saber que existía la ventana. Cuando algo salía mal, la máquina mostraba un mensaje como «MALFUNCTION 54», sin explicar qué significaba, y los operadores se habían acostumbrado a ver mensajes parecidos decenas de veces al día.</p></div><figure class="fig fig-flujo" id="01-diagrama-1"><div class="lienzo"><svg viewBox="0 0 1000 400" style="min-width:900px" role="img" aria-label="Cadena del daño del Therac-25 en seis pasos: 1982 y 1983, se reutiliza el código y se quitan los seguros de hardware; 1983, un análisis de seguridad que casi no cuenta el software; junio de 1985, el primer accidente y la negativa del fabricante; julio a diciembre de 1985, más accidentes sin que el fabricante encuentre la causa; marzo y abril de 1986, dos muertes en Tyler, un aviso de error opaco y la falla reproducida por una física del hospital; 1987, el último accidente y las correcciones. Se marcan los cuatro primeros pasos como puntos en que alguien pudo detener la cadena." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m01d1-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker><marker id="m01d1-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="m01d1-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="m01d1-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="m01d1-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="m01d1-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">THERAC-25: CÓMO SE ENCADENÓ EL DAÑO (1982 A 1987)</text>
+<rect x="16" y="150" width="148" height="130" rx="6" class="c-fis"/>
+<text x="90.0" y="172" class="t t-s t-b" text-anchor="middle">1. 1982-83</text>
+<text x="90.0" y="194" class="t t-s" text-anchor="middle">Se reutiliza el código</text>
+<text x="90.0" y="208" class="t t-s" text-anchor="middle">del Therac-20 y se</text>
+<text x="90.0" y="222" class="t t-s" text-anchor="middle">quitan los seguros de</text>
+<text x="90.0" y="236" class="t t-s" text-anchor="middle">hardware</text>
+<line x1="164" y1="215" x2="177" y2="215" class="ln s-red" marker-end="url(#m01d1-red)"/>
+<rect x="18" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="90.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="90.0" y="88" class="t t-xs" text-anchor="middle">Mantener un seguro</text>
+<text x="90.0" y="100" class="t t-xs" text-anchor="middle">independiente del</text>
+<text x="90.0" y="112" class="t t-xs" text-anchor="middle">software</text>
+<line x1="90.0" y1="126" x2="90.0" y2="148" class="ln s-warm" marker-end="url(#m01d1-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="178" y="150" width="148" height="130" rx="6" class="c-enl"/>
+<text x="252.0" y="172" class="t t-s t-b" text-anchor="middle">2. 1983</text>
+<text x="252.0" y="194" class="t t-s" text-anchor="middle">El análisis de</text>
+<text x="252.0" y="208" class="t t-s" text-anchor="middle">seguridad casi no</text>
+<text x="252.0" y="222" class="t t-s" text-anchor="middle">cuenta la falla del</text>
+<text x="252.0" y="236" class="t t-s" text-anchor="middle">software; no hay</text>
+<text x="252.0" y="250" class="t t-s" text-anchor="middle">revisión independiente</text>
+<line x1="326" y1="215" x2="339" y2="215" class="ln s-red" marker-end="url(#m01d1-red)"/>
+<rect x="180" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="252.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="252.0" y="88" class="t t-xs" text-anchor="middle">Revisión externa del</text>
+<text x="252.0" y="100" class="t t-xs" text-anchor="middle">código y del análisis</text>
+<line x1="252.0" y1="126" x2="252.0" y2="148" class="ln s-warm" marker-end="url(#m01d1-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="340" y="150" width="148" height="130" rx="6" class="c-red"/>
+<text x="414.0" y="172" class="t t-s t-b" text-anchor="middle">3. Jun 1985</text>
+<text x="414.0" y="194" class="t t-s" text-anchor="middle">Primer paciente herido</text>
+<text x="414.0" y="208" class="t t-s" text-anchor="middle">en Marietta; el</text>
+<text x="414.0" y="222" class="t t-s" text-anchor="middle">fabricante dice que</text>
+<text x="414.0" y="236" class="t t-s" text-anchor="middle">una sobredosis es</text>
+<text x="414.0" y="250" class="t t-s" text-anchor="middle">imposible</text>
+<line x1="488" y1="215" x2="501" y2="215" class="ln s-red" marker-end="url(#m01d1-red)"/>
+<rect x="342" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="414.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="414.0" y="88" class="t t-xs" text-anchor="middle">Investigar en serio el</text>
+<text x="414.0" y="100" class="t t-xs" text-anchor="middle">primer reporte</text>
+<line x1="414.0" y1="126" x2="414.0" y2="148" class="ln s-warm" marker-end="url(#m01d1-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="502" y="150" width="148" height="130" rx="6" class="c-tra"/>
+<text x="576.0" y="172" class="t t-s t-b" text-anchor="middle">4. Jul-Dic 1985</text>
+<text x="576.0" y="194" class="t t-s" text-anchor="middle">Más accidentes</text>
+<text x="576.0" y="208" class="t t-s" text-anchor="middle">(Hamilton, Yakima); el</text>
+<text x="576.0" y="222" class="t t-s" text-anchor="middle">fabricante no halla</text>
+<text x="576.0" y="236" class="t t-s" text-anchor="middle">la causa</text>
+<line x1="650" y1="215" x2="663" y2="215" class="ln s-red" marker-end="url(#m01d1-red)"/>
+<rect x="504" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="576.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="576.0" y="88" class="t t-xs" text-anchor="middle">Avisar a todos los</text>
+<text x="576.0" y="100" class="t t-xs" text-anchor="middle">hospitales y a la</text>
+<text x="576.0" y="112" class="t t-xs" text-anchor="middle">agencia</text>
+<line x1="576.0" y1="126" x2="576.0" y2="148" class="ln s-warm" marker-end="url(#m01d1-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="664" y="150" width="148" height="130" rx="6" class="c-apl"/>
+<text x="738.0" y="172" class="t t-s t-b" text-anchor="middle">5. Mar-Abr 1986</text>
+<text x="738.0" y="194" class="t t-s" text-anchor="middle">En Tyler mueren dos</text>
+<text x="738.0" y="208" class="t t-s" text-anchor="middle">pacientes; el aviso</text>
+<text x="738.0" y="222" class="t t-s" text-anchor="middle">«MALFUNCTION 54» no</text>
+<text x="738.0" y="236" class="t t-s" text-anchor="middle">explica nada; la física</text><text x="738.0" y="250" class="t t-s" text-anchor="middle">del hospital reproduce</text><text x="738.0" y="264" class="t t-s" text-anchor="middle">la falla</text>
+<line x1="812" y1="215" x2="825" y2="215" class="ln s-red" marker-end="url(#m01d1-red)"/>
+<rect x="826" y="150" width="148" height="130" rx="6" class="c-fis"/>
+<text x="900.0" y="172" class="t t-s t-b" text-anchor="middle">6. 1987</text>
+<text x="900.0" y="194" class="t t-s" text-anchor="middle">Un accidente más</text>
+<text x="900.0" y="208" class="t t-s" text-anchor="middle">(Yakima); la agencia</text>
+<text x="900.0" y="222" class="t t-s" text-anchor="middle">(FDA) exige un plan y</text>
+<text x="900.0" y="236" class="t t-s" text-anchor="middle">vuelven los seguros de</text>
+<text x="900.0" y="250" class="t t-s" text-anchor="middle">hardware</text>
+<rect x="16" y="305" width="968" height="50" rx="6" class="caja" style="stroke-dasharray:6 4"/>
+<text x="500" y="335" class="t t-s" text-anchor="middle">Cuatro de los seis pasos eran puntos de parada. Ninguno exigía una tecnología nueva: pedía una pregunta, una revisión o un aviso.</text>
+</svg></div><figcaption><b>La cadena del daño del Therac-25.</b> Seis pasos de izquierda a derecha, de 1982 a 1987. Los cuatro primeros llevan encima, en rojo, el punto en que alguien pudo detener la cadena con medidas ordinarias: mantener un seguro de hardware independiente, revisar el código y el análisis desde fuera, investigar de verdad el primer reporte y avisar a todos los hospitales. Los dos últimos son consecuencias. Lee cada recuadro rojo como una pregunta que nadie hizo.</figcaption></figure><div class="prose"><p>La respuesta inicial del fabricante, ante los primeros reportes, fue que una sobredosis de esa magnitud era imposible con la máquina. El hospital de Tyler, en la segunda de sus dos sobredosis de 1986, logró algo decisivo: la física del hospital y el operador reprodujeron la falla repitiendo la secuencia de teclas, y entonces ya no hubo forma de negar el problema. En 1987 la agencia estadounidense de medicamentos y dispositivos médicos, la FDA (<i>Food and Drug Administration</i>), exigió un plan de corrección. Leveson y Turner concluyen que no hubo un único culpable ni un único error: hubo un software sin revisión independiente, un análisis de seguridad que casi daba por imposible el fallo del programa, una respuesta defensiva ante los reportes y una cultura en la que el sistema, no las personas, tenía la palabra.</p></div><div class="practica"><div class="practica-title"><span class="tag">En la terminal</span><h3>Reproduce en pequeño una condición de carrera</h3></div><p>Con Python 3 vas a simular, a escala, el fallo del Therac-25: un equipo que lee el modo una sola vez, mientras el operador lo corrige en pantalla, con dos hilos del programa que avanzan a la vez. Es un modelo de juguete (usa pausas de menos de un segundo en lugar de ocho), pero tiene la misma forma. Guarda el programa como <code>carrera.py</code>.</p><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">import threading, time</span>
+<span class="ln"></span>
+<span class="ln">pantalla = {"modo": "X"}   # lo que ve y edita el operador (X = rayos X, E = electrones)</span>
+<span class="ln">equipo = {}                # lo que el equipo configuró de verdad</span>
+<span class="ln"></span>
+<span class="ln">def preparar():</span>
+<span class="ln">    modo = pantalla["modo"]          # lee el modo una sola vez, al empezar</span>
+<span class="ln">    time.sleep(0.8)                  # los imanes tardan en moverse</span>
+<span class="ln">    equipo["modo"] = modo</span>
+<span class="ln"></span>
+<span class="ln">def operador(espera):</span>
+<span class="ln">    time.sleep(espera)</span>
+<span class="ln">    pantalla["modo"] = "E"           # el operador corrige el modo en pantalla</span>
+<span class="ln">    if "modo" in equipo:             # si el equipo ya estaba listo, se reconfigura</span>
+<span class="ln">        preparar()</span>
+<span class="ln"></span>
+<span class="ln">def sesion(espera):</span>
+<span class="ln">    pantalla["modo"] = "X"</span>
+<span class="ln">    equipo.clear()</span>
+<span class="ln">    hilos = [threading.Thread(target=preparar), threading.Thread(target=operador, args=(espera,))]</span>
+<span class="ln">    for h in hilos: h.start()</span>
+<span class="ln">    for h in hilos: h.join()</span>
+<span class="ln">    ok = pantalla["modo"] == equipo["modo"]</span>
+<span class="ln">    print(f"corrige a los {espera} s | pantalla: {pantalla['modo']} | equipo: {equipo['modo']} |", "coherente" if ok else "INCONSISTENTE")</span>
+<span class="ln"></span>
+<span class="ln">for espera in (1.5, 0.3, 0.1):</span>
+<span class="ln">    sesion(espera)</span></code></pre><button type="button" class="ver-todo" aria-expanded="false">Ver las 27 líneas</button><button type="button" class="copiar copiar-todo">Copiar</button></div><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><p class="cmd-nota">Windows (PowerShell)</p><div class="cmd-l"><code>python carrera.py</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>python3 carrera.py</code><button type="button" class="copiar">Copiar</button></div></div></div><ol class="steps"><li><span>Anota para cada corrección si el resultado es coherente o inconsistente.</span></li><li><span>Cambia el <code>0.3</code> por <code>0.9</code> y vuelve a correr el programa: ¿dónde queda el límite?</span></li><li><span>Arréglalo: al terminar <code>preparar</code>, compara <code>modo</code> con <code>pantalla["modo"]</code> y, si cambió, vuelve a preparar. Corre otra vez las tres correcciones.</span></li></ol><p><b>Qué observar:</b> la corrección lenta sale bien y las rápidas fallan, igual que en la máquina real: el error depende del momento, no de lo que se teclea. Con un operador veloz el fallo es seguro; con uno lento nunca aparece en una prueba. Fíjate también en que el arreglo cabe en tres líneas: lo caro no fue corregir el código, fue no buscar el problema.</p></div></section>
+<section><h2>El escándalo Horizon del correo británico: cuando se le cree al sistema y no a las personas</h2><div class="prose"><p>Imagina que trabajas en una pequeña tienda que además presta servicios de correo, y al cerrar la caja el sistema dice que faltan 8.000 libras. Tú sabes que no las tomaste. Si llamas a la línea de ayuda te dicen que nadie más ha reportado el problema, y tu contrato dice que los faltantes los pagas tú. ¿A quién le creen?</p><p>Horizon fue el sistema de contabilidad y de caja que la empresa postal británica, el Post Office, instaló desde 1999 en miles de sucursales, la mayoría dirigidas por pequeños empresarios, los <i>subpostmasters</i> (administradores de sucursales por contrato). Lo desarrolló una empresa informática, hoy Fujitsu. Desde sus primeros años aparecieron faltantes de contabilidad que los administradores no podían explicar. El Post Office sostuvo que el sistema era robusto, exigió que cubrieran los saldos de su bolsillo y, en cientos de casos, los procesó por robo, fraude o contabilidad falsa.</p><p>En un país donde la ley presume que un sistema informático funciona correctamente salvo que alguien demuestre lo contrario, esa presunción tuvo un efecto práctico: la carga de la prueba recayó en quien menos podía llevarla. Una persona sin acceso a los registros del sistema tenía que probar que un programa que no podía ver estaba equivocado. Más de 900 personas fueron procesadas entre 2000 y 2014 (una parte importante por el propio Post Office, que tenía facultad de acusar por su cuenta); algunas fueron a la cárcel, otras perdieron sus negocios, su casa o su reputación, y hubo suicidios que los familiares y la investigación pública han relacionado con el caso.</p><p>La primera crítica seria llegó desde la prensa especializada en informática en 2009, y siguió con un grupo de administradores que se organizó en una asociación y llevó el caso a los tribunales civiles. En 2019, la sentencia del juez Fraser en el caso <i>Bates y otros contra Post Office</i> («Horizon Issues») concluyó que el sistema tenía <b>errores y defectos</b> (<i>bugs, errors and defects</i>) capaces de producir faltantes aparentes, y que el Post Office había sostenido durante años una versión de su robustez que no resistía la prueba. El caso civil se cerró ese año con un acuerdo de unos 58 millones de libras. En 2021 la Corte de Apelaciones anuló las primeras condenas, y en 2024, tras la atención pública que despertó una serie de televisión, el Parlamento británico aprobó una ley (<i>Post Office (Horizon System) Offences Act 2024</i>) que anula en bloque las condenas por esos delitos en Inglaterra, Gales e Irlanda del Norte. Una investigación pública independiente (<i>Post Office Horizon IT Inquiry</i>) sigue estableciendo responsabilidades.</p></div><figure class="fig fig-flujo" id="01-diagrama-2"><div class="lienzo"><svg viewBox="0 0 1000 400" style="min-width:900px" role="img" aria-label="Cadena del daño del caso Horizon del correo británico en seis pasos: 1999, instalación del sistema y contratos que culpan al subadministrador; 2000 a 2005, faltantes inexplicables y una mesa de ayuda que dice que nadie más tiene el problema; 2000 a 2014, procesamientos con los datos del sistema como prueba; 2009 a 2015, reportajes y una auditoría forense que la empresa niega; 2019, la sentencia que reconoce los errores; 2021 a 2024, anulación de condenas. Los cuatro primeros pasos se marcan como puntos en que alguien pudo detener la cadena." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m01d2-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker><marker id="m01d2-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="m01d2-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="m01d2-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="m01d2-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="m01d2-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">HORIZON: CÓMO SE ENCADENÓ EL DAÑO (1999 A 2024)</text>
+<rect x="16" y="150" width="148" height="130" rx="6" class="c-fis"/>
+<text x="90.0" y="172" class="t t-s t-b" text-anchor="middle">1. 1999</text>
+<text x="90.0" y="194" class="t t-s" text-anchor="middle">El Post Office instala</text>
+<text x="90.0" y="208" class="t t-s" text-anchor="middle">Horizon en sus</text>
+<text x="90.0" y="222" class="t t-s" text-anchor="middle">sucursales; los</text>
+<text x="90.0" y="236" class="t t-s" text-anchor="middle">contratos hacen</text>
+<text x="90.0" y="250" class="t t-s" text-anchor="middle">responsable al</text>
+<text x="90.0" y="264" class="t t-s" text-anchor="middle">subadministrador de</text>
+<text x="90.0" y="278" class="t t-s" text-anchor="middle">los faltantes</text>
+<line x1="164" y1="215" x2="177" y2="215" class="ln s-red" marker-end="url(#m01d2-red)"/>
+<rect x="18" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="90.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="90.0" y="88" class="t t-xs" text-anchor="middle">Contratos que no</text>
+<text x="90.0" y="100" class="t t-xs" text-anchor="middle">suponen que el sistema</text>
+<text x="90.0" y="112" class="t t-xs" text-anchor="middle">nunca falla</text>
+<line x1="90.0" y1="126" x2="90.0" y2="148" class="ln s-warm" marker-end="url(#m01d2-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="178" y="150" width="148" height="130" rx="6" class="c-enl"/>
+<text x="252.0" y="172" class="t t-s t-b" text-anchor="middle">2. 2000-2005</text>
+<text x="252.0" y="194" class="t t-s" text-anchor="middle">Aparecen faltantes</text>
+<text x="252.0" y="208" class="t t-s" text-anchor="middle">inexplicables; la mesa</text>
+<text x="252.0" y="222" class="t t-s" text-anchor="middle">de ayuda dice que a</text>
+<text x="252.0" y="236" class="t t-s" text-anchor="middle">nadie más le pasa</text>
+<line x1="326" y1="215" x2="339" y2="215" class="ln s-red" marker-end="url(#m01d2-red)"/>
+<rect x="180" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="252.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="252.0" y="88" class="t t-xs" text-anchor="middle">Tratar las quejas</text>
+<text x="252.0" y="100" class="t t-xs" text-anchor="middle">repetidas como un</text>
+<text x="252.0" y="112" class="t t-xs" text-anchor="middle">patrón</text>
+<line x1="252.0" y1="126" x2="252.0" y2="148" class="ln s-warm" marker-end="url(#m01d2-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="340" y="150" width="148" height="130" rx="6" class="c-red"/>
+<text x="414.0" y="172" class="t t-s t-b" text-anchor="middle">3. 2000-2014</text>
+<text x="414.0" y="194" class="t t-s" text-anchor="middle">El propio Post Office</text>
+<text x="414.0" y="208" class="t t-s" text-anchor="middle">procesa a</text>
+<text x="414.0" y="222" class="t t-s" text-anchor="middle">subadministradores con</text>
+<text x="414.0" y="236" class="t t-s" text-anchor="middle">los datos de Horizon</text>
+<text x="414.0" y="250" class="t t-s" text-anchor="middle">como prueba</text>
+<line x1="488" y1="215" x2="501" y2="215" class="ln s-red" marker-end="url(#m01d2-red)"/>
+<rect x="342" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="414.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="414.0" y="88" class="t t-xs" text-anchor="middle">Investigar el sistema</text>
+<text x="414.0" y="100" class="t t-xs" text-anchor="middle">antes de acusar a las</text>
+<text x="414.0" y="112" class="t t-xs" text-anchor="middle">personas</text>
+<line x1="414.0" y1="126" x2="414.0" y2="148" class="ln s-warm" marker-end="url(#m01d2-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="502" y="150" width="148" height="130" rx="6" class="c-tra"/>
+<text x="576.0" y="172" class="t t-s t-b" text-anchor="middle">4. 2009-2015</text>
+<text x="576.0" y="194" class="t t-s" text-anchor="middle">La prensa y una</text>
+<text x="576.0" y="208" class="t t-s" text-anchor="middle">auditoría forense</text>
+<text x="576.0" y="222" class="t t-s" text-anchor="middle">muestran errores; el</text>
+<text x="576.0" y="236" class="t t-s" text-anchor="middle">Post Office los niega</text>
+<text x="576.0" y="250" class="t t-s" text-anchor="middle">y corta la auditoría</text>
+<line x1="650" y1="215" x2="663" y2="215" class="ln s-red" marker-end="url(#m01d2-red)"/>
+<rect x="504" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="576.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="576.0" y="88" class="t t-xs" text-anchor="middle">Escuchar la auditoría y</text>
+<text x="576.0" y="100" class="t t-xs" text-anchor="middle">reabrir los casos</text>
+<line x1="576.0" y1="126" x2="576.0" y2="148" class="ln s-warm" marker-end="url(#m01d2-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="664" y="150" width="148" height="130" rx="6" class="c-apl"/>
+<text x="738.0" y="172" class="t t-s t-b" text-anchor="middle">5. 2019</text>
+<text x="738.0" y="194" class="t t-s" text-anchor="middle">Una sentencia de la</text>
+<text x="738.0" y="208" class="t t-s" text-anchor="middle">Alta Corte concluye</text>
+<text x="738.0" y="222" class="t t-s" text-anchor="middle">que Horizon tenía</text>
+<text x="738.0" y="236" class="t t-s" text-anchor="middle">errores y defectos</text>
+<line x1="812" y1="215" x2="825" y2="215" class="ln s-red" marker-end="url(#m01d2-red)"/>
+<rect x="826" y="150" width="148" height="130" rx="6" class="c-fis"/>
+<text x="900.0" y="172" class="t t-s t-b" text-anchor="middle">6. 2021-2024</text>
+<text x="900.0" y="194" class="t t-s" text-anchor="middle">Se anulan condenas;</text>
+<text x="900.0" y="208" class="t t-s" text-anchor="middle">una ley de 2024 anula</text>
+<text x="900.0" y="222" class="t t-s" text-anchor="middle">en bloque las de</text>
+<text x="900.0" y="236" class="t t-s" text-anchor="middle">Inglaterra, Gales e</text>
+<text x="900.0" y="250" class="t t-s" text-anchor="middle">Irlanda del Norte</text>
+<rect x="16" y="305" width="968" height="50" rx="6" class="caja" style="stroke-dasharray:6 4"/>
+<text x="500" y="335" class="t t-s" text-anchor="middle">Aquí el fallo del software es solo el primer eslabón: lo que hizo el daño fue creerle al sistema y no a las personas durante más de una</text>
+<text x="500" y="351" class="t t-s" text-anchor="middle">década.</text>
+</svg></div><figcaption><b>La cadena del daño del caso Horizon.</b> De 1999 a 2024, en seis pasos. Los cuatro primeros llevan un punto en que alguien pudo detenerla: contratos que no den por hecho que el sistema nunca falla, tratar las quejas repetidas como un patrón, investigar el sistema antes de acusar a las personas y escuchar la auditoría forense. Los dos últimos son la corrección tardía. El error de software es solo el primer eslabón.</figcaption></figure><div class="prose"><p>Conviene contar lo que se sabía entonces, con la justicia que pide el caso. Los sistemas contables grandes tienen errores, y nadie en 1999 esperaba que uno fuera perfecto. Lo que hizo el daño no fue el error, sino la forma de tratarlo: cada queja se atendió como un caso aislado, las evidencias de que otros administradores tenían el mismo problema se mantuvieron separadas, el hecho de que el proveedor podía intervenir las cuentas de una sucursal a distancia se negó durante años, y la institución que operaba el sistema era además quien investigaba y acusaba. Cada decisión, aislada, se podía defender. La cadena completa, no.</p></div></section>
+<section><h2>Volkswagen (2015): código escrito para engañar a la prueba de emisiones</h2><div class="prose"><p>En los casos anteriores nadie quería el daño. Este es distinto: aquí el código hace exactamente lo que alguien decidió que hiciera, y lo que decidió fue engañar.</p><p>Hasta aquí vimos errores. Una <b>función de trampa</b> (<i>defeat device</i>, dispositivo de desactivación) es otra cosa: un software que reconoce cuándo lo están evaluando y se comporta distinto. Los motores diésel de Volkswagen del tipo EA189 necesitaban controlar los <b>óxidos de nitrógeno</b> (NOx, <i>nitrogen oxides</i>), contaminantes del aire que dañan los pulmones, y la forma de hacerlo tenía costos de dinero, de consumo y de rendimiento. El software del motor comparaba datos como la posición del volante, la velocidad, la duración del recorrido y la presión atmosférica. Si el patrón se parecía al de una prueba de laboratorio (el auto sobre rodillos, con el volante quieto), activaba el control completo de emisiones. Fuera de la prueba, lo reducía y el auto contaminaba mucho más.</p><p>El engaño se descubrió por una medición independiente. En 2013 y 2014, un grupo de la Universidad de Virginia Occidental, por encargo de una organización de investigación sobre transporte (el ICCT, <i>International Council on Clean Transportation</i>), midió las emisiones de tres autos diésel en carretera real. Dos eran Volkswagen y emitían entre 5 y 35 veces el límite estadounidense de NOx, según el modelo y el tipo de recorrido; el tercero cumplía. Volkswagen ofreció a las autoridades de California un «retiro voluntario» con un parche de software, que no solucionó el problema, y las autoridades siguieron presionando. En septiembre de 2015, la agencia ambiental de Estados Unidos (la EPA, <i>Environmental Protection Agency</i>) emitió un aviso de infracción y la empresa admitió el dispositivo. Las cifras que se manejan son de unos 11 millones de vehículos en todo el mundo, de los cuales unos 500.000 en Estados Unidos.</p><p>Las consecuencias legales fueron amplias. En Estados Unidos, la empresa acordó en 2016 y 2017 pagos por más de 14.000 millones de dólares a propietarios y a programas ambientales, y en enero de 2017 acordó declararse culpable de cargos penales (la declaración formal fue en marzo de 2017); el acuerdo penal y civil con el Departamento de Justicia sumaba 4.300 millones de dólares. Varios ingenieros y directivos fueron acusados. El ingeniero James Liang, que cooperó con la fiscalía, fue condenado a 40 meses de prisión, y Oliver Schmidt, directivo de cumplimiento ambiental de la empresa en Estados Unidos, a siete años.</p></div><figure class="fig fig-flujo" id="01-diagrama-3"><div class="lienzo"><svg viewBox="0 0 1000 400" style="min-width:900px" role="img" aria-label="Cadena del engaño de Volkswagen en seis pasos: de 2006 a 2008, presión por cumplir un límite de emisiones que el motor no alcanzaba; 2008, la función que detecta la prueba; de 2008 a 2015, instalación en unos once millones de autos y certificación; 2014, las mediciones de una universidad y un retiro voluntario insuficiente; septiembre de 2015, el aviso de la EPA; 2016 y 2017, los acuerdos y las condenas. Los cuatro primeros pasos se marcan como puntos en que alguien pudo detener la cadena." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m01d3-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker><marker id="m01d3-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="m01d3-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="m01d3-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="m01d3-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="m01d3-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">VOLKSWAGEN: CÓMO SE ENCADENÓ EL ENGAÑO (2006 A 2017)</text>
+<rect x="16" y="150" width="148" height="130" rx="6" class="c-fis"/>
+<text x="90.0" y="172" class="t t-s t-b" text-anchor="middle">1. 2006-2008</text>
+<text x="90.0" y="194" class="t t-s" text-anchor="middle">Se quiere vender</text>
+<text x="90.0" y="208" class="t t-s" text-anchor="middle">diésel «limpio» en EE.</text>
+<text x="90.0" y="222" class="t t-s" text-anchor="middle">UU. y el motor no</text>
+<text x="90.0" y="236" class="t t-s" text-anchor="middle">cumple el límite de</text>
+<text x="90.0" y="250" class="t t-s" text-anchor="middle">NOx a tiempo y con el</text>
+<text x="90.0" y="264" class="t t-s" text-anchor="middle">presupuesto</text>
+<line x1="164" y1="215" x2="177" y2="215" class="ln s-red" marker-end="url(#m01d3-red)"/>
+<rect x="18" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="90.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="90.0" y="88" class="t t-xs" text-anchor="middle">Decir que no se llega:</text>
+<text x="90.0" y="100" class="t t-xs" text-anchor="middle">cambiar el plazo o el</text>
+<text x="90.0" y="112" class="t t-xs" text-anchor="middle">diseño</text>
+<line x1="90.0" y1="126" x2="90.0" y2="148" class="ln s-warm" marker-end="url(#m01d3-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="178" y="150" width="148" height="130" rx="6" class="c-enl"/>
+<text x="252.0" y="172" class="t t-s t-b" text-anchor="middle">2. 2008</text>
+<text x="252.0" y="194" class="t t-s" text-anchor="middle">Se escribe una función</text>
+<text x="252.0" y="208" class="t t-s" text-anchor="middle">que detecta la prueba</text>
+<text x="252.0" y="222" class="t t-s" text-anchor="middle">(volante, velocidad,</text>
+<text x="252.0" y="236" class="t t-s" text-anchor="middle">duración) y activa el</text>
+<text x="252.0" y="250" class="t t-s" text-anchor="middle">control solo entonces</text>
+<line x1="326" y1="215" x2="339" y2="215" class="ln s-red" marker-end="url(#m01d3-red)"/>
+<rect x="180" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="252.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="252.0" y="88" class="t t-xs" text-anchor="middle">Negarse a escribirla o</text>
+<text x="252.0" y="100" class="t t-xs" text-anchor="middle">denunciarla</text>
+<line x1="252.0" y1="126" x2="252.0" y2="148" class="ln s-warm" marker-end="url(#m01d3-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="340" y="150" width="148" height="130" rx="6" class="c-red"/>
+<text x="414.0" y="172" class="t t-s t-b" text-anchor="middle">3. 2008-2015</text>
+<text x="414.0" y="194" class="t t-s" text-anchor="middle">Se instala en unos 11</text>
+<text x="414.0" y="208" class="t t-s" text-anchor="middle">millones de autos y se</text>
+<text x="414.0" y="222" class="t t-s" text-anchor="middle">certifica ante las</text>
+<text x="414.0" y="236" class="t t-s" text-anchor="middle">autoridades</text>
+<line x1="488" y1="215" x2="501" y2="215" class="ln s-red" marker-end="url(#m01d3-red)"/>
+<rect x="342" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="414.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="414.0" y="88" class="t t-xs" text-anchor="middle">Que alguien en la</text>
+<text x="414.0" y="100" class="t t-xs" text-anchor="middle">cadena de aprobación</text>
+<text x="414.0" y="112" class="t t-xs" text-anchor="middle">preguntara</text>
+<line x1="414.0" y1="126" x2="414.0" y2="148" class="ln s-warm" marker-end="url(#m01d3-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="502" y="150" width="148" height="130" rx="6" class="c-tra"/>
+<text x="576.0" y="172" class="t t-s t-b" text-anchor="middle">4. 2014</text>
+<text x="576.0" y="194" class="t t-s" text-anchor="middle">Una universidad mide</text>
+<text x="576.0" y="208" class="t t-s" text-anchor="middle">en carretera y ve</text>
+<text x="576.0" y="222" class="t t-s" text-anchor="middle">emisiones muy</text>
+<text x="576.0" y="236" class="t t-s" text-anchor="middle">superiores; el «retiro</text>
+<text x="576.0" y="250" class="t t-s" text-anchor="middle">voluntario» no lo</text>
+<text x="576.0" y="264" class="t t-s" text-anchor="middle">resuelve</text>
+<line x1="650" y1="215" x2="663" y2="215" class="ln s-red" marker-end="url(#m01d3-red)"/>
+<rect x="504" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="576.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="576.0" y="88" class="t t-xs" text-anchor="middle">Reconocer el engaño</text>
+<text x="576.0" y="100" class="t t-xs" text-anchor="middle">cuando llegó la</text>
+<text x="576.0" y="112" class="t t-xs" text-anchor="middle">medición</text>
+<line x1="576.0" y1="126" x2="576.0" y2="148" class="ln s-warm" marker-end="url(#m01d3-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="664" y="150" width="148" height="130" rx="6" class="c-apl"/>
+<text x="738.0" y="172" class="t t-s t-b" text-anchor="middle">5. Sep 2015</text>
+<text x="738.0" y="194" class="t t-s" text-anchor="middle">La agencia ambiental</text>
+<text x="738.0" y="208" class="t t-s" text-anchor="middle">(EPA) emite el aviso</text>
+<text x="738.0" y="222" class="t t-s" text-anchor="middle">de infracción y la</text>
+<text x="738.0" y="236" class="t t-s" text-anchor="middle">empresa lo admite</text>
+<line x1="812" y1="215" x2="825" y2="215" class="ln s-red" marker-end="url(#m01d3-red)"/>
+<rect x="826" y="150" width="148" height="130" rx="6" class="c-fis"/>
+<text x="900.0" y="172" class="t t-s t-b" text-anchor="middle">6. 2016-2017</text>
+<text x="900.0" y="194" class="t t-s" text-anchor="middle">Acuerdos con las</text>
+<text x="900.0" y="208" class="t t-s" text-anchor="middle">autoridades de EE. UU.</text>
+<text x="900.0" y="222" class="t t-s" text-anchor="middle">y condenas a</text>
+<text x="900.0" y="236" class="t t-s" text-anchor="middle">ingenieros y</text>
+<text x="900.0" y="250" class="t t-s" text-anchor="middle">directivos</text>
+<rect x="16" y="305" width="968" height="50" rx="6" class="caja" style="stroke-dasharray:6 4"/>
+<text x="500" y="335" class="t t-s" text-anchor="middle">A diferencia de los otros casos, aquí nadie se equivocó: el código hizo exactamente lo que alguien decidió que hiciera.</text>
+</svg></div><figcaption><b>La cadena del engaño de Volkswagen.</b> De 2006 a 2017. Cuatro de los seis pasos llevan su punto de parada: decir que el motor no llegaba, negarse a escribir la función o denunciarla, que alguien en la cadena de aprobación preguntara, y reconocer el engaño cuando llegó la medición. Es el único caso del capítulo en el que no hubo error: hubo decisión.</figcaption></figure><div class="prose"><p>Lo que enseña este caso es otra cosa que los dos anteriores. Aquí el código <b>funciona exactamente como se pidió</b>, y el dilema ético no está en el programa sino en quienes lo escribieron, lo revisaron y lo callaron. Una función que reconoce la prueba tiene muchos autores: quien la pidió, quien la programó, quien la integró al motor, quien certificó el modelo, quien miró para otro lado. En los juicios, algunos dijeron que seguían órdenes. Ese argumento («solo hice lo que me pidieron») es precisamente el que el capítulo 3 examina con el código de ética profesional.</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Lee cómo describe el engaño un documento oficial</h3></div><p>Abre en el navegador la página de la EPA sobre el caso (<code>https://www.epa.gov/vw/learn-about-volkswagen-violations</code>). Es de solo lectura y no pide registro. Busca la descripción del dispositivo y las fechas, y apunta con tus palabras cómo lo explica la agencia.</p><ol class="steps"><li><span>Anota qué modelos y años aparecen y qué contaminante se menciona.</span></li><li><span>Busca la frase que explica cómo reconoce el software que lo están probando.</span></li><li><span>Anota qué le exige la agencia a la empresa y a los dueños de los autos.</span></li></ol><p><b>Qué observar:</b> el texto oficial describe el dispositivo por su comportamiento (qué mide, qué activa, cuándo), no con adjetivos. Es el lenguaje con el que se hace una acusación que resista un tribunal, y el que usarás tú al documentar una decisión técnica con implicaciones éticas.</p></div></section>
+<section><h2>Boeing 737 MAX: un sensor, un software y una decisión de negocio</h2><div class="prose"><p>Piensa en el piloto automático de un auto que frena solo cuando cree ver un obstáculo. Si ve uno que no existe, frena en seco en plena carretera, y el conductor tiene que adivinar en pocos segundos qué ocurre. Ahora sube eso a 10.000 metros.</p><p>El 737 MAX es la versión con motores nuevos y más grandes del 737, un avión de pasajeros diseñado en los años sesenta. Boeing decidió modernizarlo, en lugar de diseñar uno nuevo, para competir con la versión nueva del Airbus A320 y para que los pilotos del 737 pudieran pasar al MAX sin un entrenamiento largo en simulador, algo que los clientes valoraban. Los motores nuevos eran más grandes y había que colocarlos más adelante y más arriba en el ala, lo que cambiaba la forma en que el avión se comportaba en ciertas maniobras: tendía a levantar el morro. Para compensarlo se añadió una pieza de software, el <b>MCAS</b> (<i>Maneuvering Characteristics Augmentation System</i>, sistema de aumento de las características de maniobra), que empujaba la nariz hacia abajo cuando creía que el avión estaba demasiado inclinado hacia arriba.</p><p>La decisión de diseño que importa es esta: el MCAS decidía según <b>un solo sensor</b> del ángulo de ataque (<i>angle of attack</i>, el ángulo entre las alas y el aire). Si ese sensor fallaba y daba una lectura falsa de morro demasiado alto, el sistema empujaba la nariz hacia abajo una y otra vez. En su versión final tenía más autoridad sobre el avión que en las primeras pruebas, la alerta de desacuerdo entre sensores no era de serie, y las explicaciones al público y a los pilotos sobre el MCAS fueron mínimas: muchos pilotos supieron del sistema después del primer accidente.</p><p>El 29 de octubre de 2018 cayó al mar el vuelo 610 de Lion Air (189 muertos) y el 10 de marzo de 2019, el vuelo 302 de Ethiopian Airlines (157 muertos). En total, 346 personas. Los aviones se mantuvieron en tierra en todo el mundo desde marzo de 2019 hasta noviembre de 2020 en Estados Unidos. En enero de 2021, el Departamento de Justicia de Estados Unidos acordó con Boeing aplazar el proceso penal (una figura que se llama <i>acuerdo de enjuiciamiento diferido</i>) a cambio de pagos por unos 2.500 millones de dólares, tras acusar a la empresa de engañar al regulador sobre el MCAS durante la certificación. La historia judicial siguió: en mayo de 2025 el Departamento de Justicia pactó un acuerdo de no enjuiciamiento, con más de 1.100 millones de dólares entre multa, inversión en cumplimiento y seguridad y un fondo para las familias, y el 6 de noviembre de 2025 el juez Reed O'Connor desestimó el caso penal, aunque escribió que el acuerdo no asegura la rendición de cuentas que exige la seguridad de los pasajeros. Muchas familias de las víctimas se habían opuesto.</p><p>Es justo contar también lo que dicen las distintas partes. Los informes de los accidentes mencionan factores en cada vuelo además del MCAS: en el de Lion Air, un sensor reemplazado y mal calibrado en un vuelo anterior y un problema de mantenimiento; y, en algunos informes, observaciones sobre la respuesta de las tripulaciones. Boeing sostuvo que los accidentes fueron una cadena de eventos. Pero las investigaciones oficiales (la de la comisión de la Cámara de Representantes de Estados Unidos, la de las autoridades de Indonesia y Etiopía) coinciden en que el diseño del MCAS y la forma en que se certificó dejaron una barrera que nadie debió haber quitado. Cada decisión parecía razonable en su lugar: ahorrar entrenamiento, ahorrar un sensor, delegar parte de la revisión. Juntas se sumaron.</p></div><figure class="fig fig-flujo" id="01-diagrama-4"><div class="lienzo"><svg viewBox="0 0 1000 400" style="min-width:900px" role="img" aria-label="Cadena del daño del Boeing 737 MAX en seis pasos: 2011, reutilizar el avión con motores mayores sin exigir reentrenamiento; 2012 a 2016, el sistema MCAS más fuerte de lo analizado; 2012 a 2017, un solo sensor y una alerta que no era de serie; 2017, certificación con revisión delegada; octubre de 2018, el vuelo de Lion Air y un boletín; marzo de 2019, el vuelo de Ethiopian y la flota en tierra. Los cinco primeros pasos se marcan como puntos en que alguien pudo detener la cadena." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m01d4-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker><marker id="m01d4-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="m01d4-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="m01d4-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="m01d4-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="m01d4-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">BOEING 737 MAX: CÓMO SE ENCADENÓ EL DAÑO (2011 A 2020)</text>
+<rect x="16" y="150" width="148" height="130" rx="6" class="c-fis"/>
+<text x="90.0" y="172" class="t t-s t-b" text-anchor="middle">1. 2011</text>
+<text x="90.0" y="194" class="t t-s" text-anchor="middle">Para competir con un</text>
+<text x="90.0" y="208" class="t t-s" text-anchor="middle">rival se reutiliza el</text>
+<text x="90.0" y="222" class="t t-s" text-anchor="middle">737 con motores más</text>
+<text x="90.0" y="236" class="t t-s" text-anchor="middle">grandes, sin exigir</text>
+<text x="90.0" y="250" class="t t-s" text-anchor="middle">reentrenamiento</text>
+<line x1="164" y1="215" x2="177" y2="215" class="ln s-red" marker-end="url(#m01d4-red)"/>
+<rect x="18" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="90.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="90.0" y="88" class="t t-xs" text-anchor="middle">Decidir un avión nuevo</text>
+<text x="90.0" y="100" class="t t-xs" text-anchor="middle">o un entrenamiento</text>
+<line x1="90.0" y1="126" x2="90.0" y2="148" class="ln s-warm" marker-end="url(#m01d4-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="178" y="150" width="148" height="130" rx="6" class="c-enl"/>
+<text x="252.0" y="172" class="t t-s t-b" text-anchor="middle">2. 2012-2016</text>
+<text x="252.0" y="194" class="t t-s" text-anchor="middle">El morro sube más: se</text>
+<text x="252.0" y="208" class="t t-s" text-anchor="middle">añade el MCAS, que</text>
+<text x="252.0" y="222" class="t t-s" text-anchor="middle">empuja la nariz hacia</text>
+<text x="252.0" y="236" class="t t-s" text-anchor="middle">abajo, y se hace más</text>
+<text x="252.0" y="250" class="t t-s" text-anchor="middle">fuerte de lo analizado</text>
+<line x1="326" y1="215" x2="339" y2="215" class="ln s-red" marker-end="url(#m01d4-red)"/>
+<rect x="180" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="252.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="252.0" y="88" class="t t-xs" text-anchor="middle">Volver a analizar el</text>
+<text x="252.0" y="100" class="t t-xs" text-anchor="middle">riesgo del cambio</text>
+<line x1="252.0" y1="126" x2="252.0" y2="148" class="ln s-warm" marker-end="url(#m01d4-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="340" y="150" width="148" height="130" rx="6" class="c-red"/>
+<text x="414.0" y="172" class="t t-s t-b" text-anchor="middle">3. 2012-2017</text>
+<text x="414.0" y="194" class="t t-s" text-anchor="middle">El MCAS lee un solo</text>
+<text x="414.0" y="208" class="t t-s" text-anchor="middle">sensor de ángulo y la</text>
+<text x="414.0" y="222" class="t t-s" text-anchor="middle">alerta de desacuerdo</text>
+<text x="414.0" y="236" class="t t-s" text-anchor="middle">no es de serie; los</text>
+<text x="414.0" y="250" class="t t-s" text-anchor="middle">pilotos no lo estudian</text>
+<line x1="488" y1="215" x2="501" y2="215" class="ln s-red" marker-end="url(#m01d4-red)"/>
+<rect x="342" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="414.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="414.0" y="88" class="t t-xs" text-anchor="middle">Dos sensores, alerta de</text>
+<text x="414.0" y="100" class="t t-xs" text-anchor="middle">serie, entrenamiento</text>
+<line x1="414.0" y1="126" x2="414.0" y2="148" class="ln s-warm" marker-end="url(#m01d4-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="502" y="150" width="148" height="130" rx="6" class="c-tra"/>
+<text x="576.0" y="172" class="t t-s t-b" text-anchor="middle">4. 2017</text>
+<text x="576.0" y="194" class="t t-s" text-anchor="middle">La certificación</text>
+<text x="576.0" y="208" class="t t-s" text-anchor="middle">delega buena parte de</text>
+<text x="576.0" y="222" class="t t-s" text-anchor="middle">la revisión en Boeing;</text>
+<text x="576.0" y="236" class="t t-s" text-anchor="middle">el regulador sabe poco</text>
+<text x="576.0" y="250" class="t t-s" text-anchor="middle">del MCAS final</text>
+<line x1="650" y1="215" x2="663" y2="215" class="ln s-red" marker-end="url(#m01d4-red)"/>
+<rect x="504" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="576.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="576.0" y="88" class="t t-xs" text-anchor="middle">Revisión independiente</text>
+<text x="576.0" y="100" class="t t-xs" text-anchor="middle">del regulador</text>
+<line x1="576.0" y1="126" x2="576.0" y2="148" class="ln s-warm" marker-end="url(#m01d4-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="664" y="150" width="148" height="130" rx="6" class="c-apl"/>
+<text x="738.0" y="172" class="t t-s t-b" text-anchor="middle">5. Oct 2018</text>
+<text x="738.0" y="194" class="t t-s" text-anchor="middle">Cae el vuelo Lion Air</text>
+<text x="738.0" y="208" class="t t-s" text-anchor="middle">610 (189 muertos); la</text>
+<text x="738.0" y="222" class="t t-s" text-anchor="middle">respuesta es un</text>
+<text x="738.0" y="236" class="t t-s" text-anchor="middle">boletín a los pilotos</text>
+<line x1="812" y1="215" x2="825" y2="215" class="ln s-red" marker-end="url(#m01d4-red)"/>
+<rect x="666" y="52" width="144" height="74" rx="6" class="caja" style="stroke:var(--warm);stroke-width:2"/>
+<text x="738.0" y="70" class="t t-xs t-b k-warm" text-anchor="middle">PUDO DETENERSE</text>
+<text x="738.0" y="88" class="t t-xs" text-anchor="middle">Dejar los aviones en</text>
+<text x="738.0" y="100" class="t t-xs" text-anchor="middle">tierra tras el primer</text>
+<text x="738.0" y="112" class="t t-xs" text-anchor="middle">accidente</text>
+<line x1="738.0" y1="126" x2="738.0" y2="148" class="ln s-warm" marker-end="url(#m01d4-warm)" style="stroke-width:2;stroke-dasharray:6 4;"/>
+<rect x="826" y="150" width="148" height="130" rx="6" class="c-fis"/>
+<text x="900.0" y="172" class="t t-s t-b" text-anchor="middle">6. Mar 2019</text>
+<text x="900.0" y="194" class="t t-s" text-anchor="middle">Cae el vuelo Ethiopian</text>
+<text x="900.0" y="208" class="t t-s" text-anchor="middle">302 (157 muertos); la</text>
+<text x="900.0" y="222" class="t t-s" text-anchor="middle">flota se detiene hasta</text>
+<text x="900.0" y="236" class="t t-s" text-anchor="middle">noviembre de 2020</text>
+<rect x="16" y="305" width="968" height="50" rx="6" class="caja" style="stroke-dasharray:6 4"/>
+<text x="500" y="335" class="t t-s" text-anchor="middle">Un sensor, un software y una decisión de negocio: cada pieza era razonable por separado y juntas mataron a 346 personas.</text>
+</svg></div><figcaption><b>La cadena del daño del 737 MAX.</b> De 2011 a 2020. Cinco de los seis pasos llevan un punto de parada: decidir entre un avión nuevo o un entrenamiento, volver a analizar el riesgo cuando el sistema se fortaleció, usar dos sensores y una alerta de serie, tener una revisión independiente del regulador y dejar los aviones en tierra tras el primer accidente.</figcaption></figure><div class="prose"><p>Ahora te toca a ti. En el laboratorio verás los cuatro casos como cadenas de seis decisiones mezcladas. Ordénalas y marca en cuáles alguien pudo detener el daño; después compara con lo que muestran las fuentes.</p></div><div class="lab" id="01-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>La cadena del daño: ordena las decisiones de cada caso y marca dónde alguien pudo detenerlo</h3></div><p class="hint">Elige un caso (Therac-25, Horizon, Volkswagen o 737 MAX). Las seis decisiones aparecen mezcladas: pulsa las tarjetas en el orden en que ocurrieron. Después marca en cuáles crees que alguien pudo detener la cadena con medidas ordinarias y pulsa «Revisar». El laboratorio compara con los puntos de parada que muestran las investigaciones y señala quién estaba en posición de actuar. Prueba los cuatro casos y fíjate en cuántos puntos de parada aparecen antes de que muera alguien.</p><style>
+[id="01-lab-1"] .e01-casos{display:flex;flex-wrap:wrap;gap:6px}
+[id="01-lab-1"] .e01-sub{font:700 .78rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:4px 0}
+[id="01-lab-1"] .e01-lista{display:grid;gap:8px}
+[id="01-lab-1"] .e01-fila{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--card)}
+[id="01-lab-1"] .e01-fila.ok{border-color:var(--good);background:var(--good-soft)}
+[id="01-lab-1"] .e01-fila.mal{border-color:var(--warm);background:var(--warm-soft)}
+[id="01-lab-1"] .e01-tarj{all:unset;box-sizing:border-box;display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;align-items:center;cursor:pointer;font:500 .93rem var(--f-body);color:var(--ink);padding:2px;border-radius:6px}
+[id="01-lab-1"] .e01-tarj:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+[id="01-lab-1"] .e01-num{width:26px;height:26px;border-radius:50%;border:2px dashed var(--line);display:grid;place-items:center;font:700 .8rem var(--f-display);color:var(--muted)}
+[id="01-lab-1"] .e01-num.on{border:2px solid var(--accent);background:var(--accent-soft);color:var(--accent)}
+[id="01-lab-1"] .e01-par{font:600 .8rem var(--f-display)}
+[id="01-lab-1"] .e01-fb{grid-column:1/-1;font:400 .86rem var(--f-body);color:var(--ink);display:grid;gap:2px}
+[id="01-lab-1"] .e01-fb b{font-family:var(--f-display)}
+[id="01-lab-1"] .e01-linea{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin-top:4px}
+[id="01-lab-1"] .e01-pt{display:grid;gap:3px;justify-items:center;font:600 .72rem var(--f-display);color:var(--muted);text-align:center}
+[id="01-lab-1"] .e01-pt i{display:block;width:100%;height:14px;border-radius:4px;background:var(--grid);border:1px solid var(--line)}
+[id="01-lab-1"] .e01-pt.ref i{background:var(--warm);border-color:var(--warm)}
+[id="01-lab-1"] .e01-pt.tu i{box-shadow:0 0 0 2px var(--accent)}
+@media (max-width:520px){[id="01-lab-1"] .e01-fila{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="e01-sub">1. Elige un caso</div>
+<div class="e01-casos" id="e01-casos" role="group" aria-label="Caso"></div>
+<div class="e01-sub">2. Pulsa las decisiones en el orden en que ocurrieron y marca dónde se pudo parar</div>
+<div class="e01-lista" id="e01-lista"></div>
+<div class="btns">
+  <button type="button" class="primary" id="e01-rev">Revisar</button>
+  <button type="button" id="e01-rei">Reiniciar</button>
+</div>
+<div class="e01-sub">Línea de tiempo: puntos de parada (rojo) y los que marcaste (contorno azul)</div>
+<div class="e01-linea" id="e01-linea" role="img" aria-label="Línea de tiempo con seis decisiones"></div>
+<div class="readout texto" id="e01-out" aria-live="polite"></div>
+<p class="hint">Un «punto de parada» es una decisión en la que, con medidas ordinarias (una revisión, un aviso, una pregunta), alguien pudo evitar el daño. Es un juicio de las investigaciones públicas y no una acusación a personas concretas: míralo como un ejercicio de diseño de procesos.</p></div></section>
+<section><h2>La tecnología no es neutral: los valores que quedan en el diseño</h2><div class="prose"><p>Una frase que se oye mucho en las empresas de tecnología es «la tecnología es neutral: depende de cómo se use». Tiene algo de verdad: un cuchillo sirve para cortar pan o para herir, y el cuchillo no decide. Pero el software se parece menos a un cuchillo y más a un reglamento: define qué se puede hacer, qué es fácil, qué es difícil y qué es invisible, antes de que nadie lo use.</p><p>El historiador Melvin Kranzberg lo resumió en 1986 en la primera de sus leyes de la tecnología: «la tecnología no es buena ni mala, ni tampoco neutral». El teórico político Langdon Winner argumentó en 1980, en «¿Tienen política los artefactos?» (<i>Do Artifacts Have Politics?</i>), que ciertos diseños encarnan formas de poder, y dio un ejemplo famoso: los pasos elevados bajos de ciertas vías de Long Island, supuestamente construidos bajo para impedir el paso de autobuses y, con ellos, de personas sin auto. Esa historia concreta (atribuida al urbanista Robert Moses) ha sido discutida por otros historiadores, que dudan de la intención. Pero el argumento de fondo no depende de ella: un diseño deja valores en lo construido, intencionales o no, y esos valores siguen actuando después de que los autores se van.</p><p>En software esto se ve en lo pequeño. Algunos ejemplos que no son casos famosos, solo decisiones cotidianas:</p><ul><li><b>Los valores por omisión</b> (<i>defaults</i>). Si el rastreo de ubicación viene activado de fábrica, la mayoría de las personas lo dejará activado: no por convicción, sino porque cambiarlo cuesta. Quien elige el valor por omisión decide por millones.</li><li><b>Los campos de un formulario.</b> Un formulario que exige «apellido paterno y materno» o dos nombres deja fuera a quien no encaja. El esquema de base de datos es una opinión sobre cómo son las personas.</li><li><b>Lo que se mide.</b> Un tablero que muestra solo «pedidos por hora» le dice al equipo que importa la rapidez, no el cansancio.</li><li><b>Lo que es fácil de cancelar.</b> Un flujo de cancelación con cuatro pantallas dice que retener al cliente vale más que respetar su decisión de irse.</li></ul><p>Lawrence Lessig, jurista de Harvard, lo condensó en 1999 en una frase: <i>code is law</i>, «el código es ley». Un reglamento escrito en un manual se discute; uno escrito en el código se aplica solo, a todos y a la vez, sin que nadie lo lea. Por eso quien lo escribe tiene una responsabilidad que no tiene el que usa la herramienta.</p></div><figure class="fig fig-esquema" id="01-diagrama-5"><div class="lienzo"><svg viewBox="0 0 960 400" style="min-width:800px" role="img" aria-label="Tres decisiones de diseño y el valor que dejan incrustado. Un puente bajo, pensado según una versión discutida de la historia de Robert Moses, deja pasar solo autos y no autobuses. Un rastreo activado por defecto deja el valor de que lo normal es ceder los datos. Una cancelación escondida deja el valor de que retener al cliente pesa más que su libertad de irse. Cada una llega a las personas como un hecho y no como una decisión." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m01d5-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker><marker id="m01d5-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="m01d5-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="m01d5-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="m01d5-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="m01d5-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">NADIE LA ESCRIBIÓ COMO DECISIÓN, PERO LO ES</text>
+<text x="160" y="56" class="t t-b" text-anchor="middle">Decisión de diseño</text>
+<text x="480" y="56" class="t t-b" text-anchor="middle">Valor que queda dentro</text>
+<text x="800" y="56" class="t t-b" text-anchor="middle">Cómo lo vive la persona</text>
+<rect x="30" y="76" width="260" height="84" rx="6" class="c-red"/>
+<text x="160" y="106" class="t t-s" text-anchor="middle">Pasos elevados bajos en una vía (el</text>
+<text x="160" y="121" class="t t-s" text-anchor="middle">ejemplo de Winner, discutido)</text>
+<line x1="292" y1="118" x2="348" y2="118" class="ln s-red" marker-end="url(#m01d5-red)"/>
+<rect x="350" y="76" width="260" height="84" rx="6" class="c-tra"/>
+<text x="480" y="106" class="t t-s" text-anchor="middle">Quién puede pasar: quien va en auto</text>
+<line x1="612" y1="118" x2="668" y2="118" class="ln s-tra" marker-end="url(#m01d5-tra)"/>
+<rect x="670" y="76" width="260" height="84" rx="6" class="c-apl"/>
+<text x="800" y="106" class="t t-s" text-anchor="middle">Los autobuses no pasan: no hay camino,</text>
+<text x="800" y="121" class="t t-s" text-anchor="middle">sin que nadie lo prohíba</text>
+<rect x="30" y="184" width="260" height="84" rx="6" class="c-red"/>
+<text x="160" y="214" class="t t-s" text-anchor="middle">El rastreo viene activado por defecto</text>
+<line x1="292" y1="226" x2="348" y2="226" class="ln s-red" marker-end="url(#m01d5-red)"/>
+<rect x="350" y="184" width="260" height="84" rx="6" class="c-tra"/>
+<text x="480" y="214" class="t t-s" text-anchor="middle">Ceder los datos es lo normal</text>
+<line x1="612" y1="226" x2="668" y2="226" class="ln s-tra" marker-end="url(#m01d5-tra)"/>
+<rect x="670" y="184" width="260" height="84" rx="6" class="c-apl"/>
+<text x="800" y="214" class="t t-s" text-anchor="middle">La mayoría no lo cambia: «lo acepté»</text>
+<rect x="30" y="292" width="260" height="84" rx="6" class="c-red"/>
+<text x="160" y="322" class="t t-s" text-anchor="middle">«Cancelar» está en cuatro pantallas de</text>
+<text x="160" y="337" class="t t-s" text-anchor="middle">profundidad</text>
+<line x1="292" y1="334" x2="348" y2="334" class="ln s-red" marker-end="url(#m01d5-red)"/>
+<rect x="350" y="292" width="260" height="84" rx="6" class="c-tra"/>
+<text x="480" y="322" class="t t-s" text-anchor="middle">Retener pesa más que dejar ir</text>
+<line x1="612" y1="334" x2="668" y2="334" class="ln s-tra" marker-end="url(#m01d5-tra)"/>
+<rect x="670" y="292" width="260" height="84" rx="6" class="c-apl"/>
+<text x="800" y="322" class="t t-s" text-anchor="middle">«Es que no se puede»: se rinde antes</text>
+<text x="800" y="337" class="t t-s" text-anchor="middle">de terminar</text>
+<text x="480" y="392" class="t t-s t-m" text-anchor="middle">Las tres son decisiones: alguien las tomó, aunque no las llamó «decisiones».</text>
+</svg></div><figcaption><b>Los valores quedan en el diseño.</b> Tres filas, cada una con tres recuadros: una decisión de diseño, el valor que queda dentro y cómo lo vive la persona. Un paso elevado bajo (el ejemplo discutido de Winner), un rastreo activado por defecto y un «Cancelar» a cuatro pantallas de profundidad. En ninguna hubo una decisión escrita como «decisión»: eso es lo que las hace fáciles de pasar por alto.</figcaption></figure><div class="prose"><p>La idea no es que todo diseño sea malo, sino que <b>ningún diseño es inocente</b>. Cuando el equipo de Reparto Ejemplo decide qué casilla viene marcada, también decide algo. La pregunta útil no es «¿es neutral?», sino «¿qué valor estoy dejando aquí y quién lo paga?».</p></div></section>
+<section><h2>Escala y opacidad: lo que hace distintos los dilemas del software</h2><div class="prose"><p>Si los dilemas de la tecnología fueran los mismos de siempre, bastaría con la ética de siempre. Pero el filósofo James Moor, en un texto de 1985 («¿Qué es la ética de la computación?», <i>What Is Computer Ethics?</i>), argumentó que el computador crea <b>vacíos de política</b> (<i>policy vacuums</i>): situaciones nuevas para las que no hay reglas, porque la tecnología permite hacer cosas que antes no se podían. Y lo atribuyó a su <b>maleabilidad lógica</b> (<i>logical malleability</i>): un computador puede configurarse para hacer casi cualquier cosa, así que casi cualquier cosa se vuelve posible antes de que alguien decida si debería hacerse.</p><p>A eso hay que agregar dos rasgos que los casos de este capítulo muestran de forma clara.</p><p><b>Escala.</b> Un error humano afecta a una persona. Un error en el software afecta a todas las personas que lo usan, a la vez, con la misma decisión. Una condición de carrera que ocurre una vez entre mil sesiones es un detalle estadístico para un taller artesanal, y una certeza semanal para una empresa con millones de operaciones. El costo de copiar software es casi cero, y por eso su alcance también lo es: lo que un equipo decide un martes lo viven millones el miércoles.</p><p><b>Opacidad.</b> El software es difícil de ver desde fuera. Quien sufre una decisión automática casi nunca puede leer el código, mirar los registros ni preguntar al programa por qué. Los administradores de Horizon no podían ver qué pasaba dentro del sistema; los dueños de los Volkswagen no tenían forma de saber que su auto cambiaba de comportamiento cuando lo probaban; los pilotos del MAX no sabían del MCAS. Y a veces ni siquiera los autores entienden del todo lo que construyeron: los sistemas complejos fallan de maneras que nadie previó. Esa opacidad separa a quien decide de quien sufre las consecuencias: los afectados no conocen al equipo, y el equipo no conoce a los afectados.</p><div class="tbl"><table><thead><tr><th>Caso</th><th>Escala</th><th>Opacidad</th></tr></thead><tbody><tr><td>Therac-25</td><td>Seis pacientes en cuatro centros; la misma máquina en muchos más</td><td>Mensajes de error sin explicación; software sin revisión externa</td></tr><tr><td>Horizon</td><td>Más de 900 procesados; miles de sucursales</td><td>Los administradores no podían ver el sistema ni sus registros</td></tr><tr><td>Volkswagen</td><td>Unos 11 millones de vehículos</td><td>El engaño se activaba solo cuando alguien medía</td></tr><tr><td>737 MAX</td><td>Una flota entera; 346 muertos en dos vuelos</td><td>Los pilotos no conocían el MCAS</td></tr></tbody></table></div><p>Hay un tercer factor, que es más sutil: la <b>distancia</b>. Entre quien escribe una línea y quien resulta afectado hay capas: un producto, un contrato, un jefe, un regulador. Cada capa reparte la responsabilidad hasta que parece que no la tiene nadie. Por eso los dilemas del software necesitan una atención especial: son decisiones con alcance de política pública, tomadas por personas que no se ven a sí mismas como quienes toman decisiones públicas.</p></div></section>
+<section><h2>La empresa del curso: una app de reparto con tres fundadores</h2><div class="prose"><p>A partir de aquí el curso tiene un hilo. <b>Reparto Ejemplo</b> (<code>www.reparto.ejemplo.com</code>) es una app ficticia de reparto a domicilio: una aplicación para clientes, otra llamada «Reparto Ejemplo Socio» para repartidores y un panel web para restaurantes. Nació en <b>Ciudad Ejemplo</b>, la ciudad de barrios Centro, Puerto, Mirador, La Vega, El Prado, San Rafael, Los Cedros y Bellavista.</p><div class="tbl"><table><thead><tr><th>Año</th><th>Momento</th></tr></thead><tbody><tr><td>2019</td><td>La fundan tres personas en una oficina prestada en Centro: 25 restaurantes, 40 repartidores, todo en Ciudad Ejemplo.</td></tr><tr><td>2020-2021</td><td>La pandemia multiplica los pedidos por 10 y llega a 4 ciudades.</td></tr><tr><td>2023</td><td>Lanza <b>Reparto Plus</b>, una suscripción de 4,99 USD al mes con envío gratis en pedidos desde 15 USD.</td></tr><tr><td>2026 (hoy)</td><td>11 ciudades, 2,4 millones de usuarios registrados (900.000 activos al mes), 6.500 restaurantes, 8.000 repartidores activos al mes, 120.000 pedidos al día y 420 empleados.</td></tr></tbody></table></div></div><figure class="fig fig-esquema" id="01-diagrama-6"><div class="lienzo"><svg viewBox="0 0 980 430" style="min-width:820px" role="img" aria-label="Línea de tiempo de Reparto Ejemplo y sus tres fundadores. 2019: se funda en Ciudad Ejemplo con 25 restaurantes y 40 repartidores. 2020 y 2021: la pandemia multiplica los pedidos por diez y llega a 4 ciudades. 2023: lanza Reparto Plus, 4,99 USD al mes. 2026: 11 ciudades, 2,4 millones de usuarios registrados, 6.500 restaurantes, 8.000 repartidores activos al mes, 120.000 pedidos al día y 420 empleados. Los fundadores son Mauricio Quiroga (director ejecutivo), Adriana Castillo (directora de tecnología) y Rubén Mejía (director de operaciones)." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m01d6-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker><marker id="m01d6-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="m01d6-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="m01d6-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="m01d6-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="m01d6-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">REPARTO EJEMPLO: DE TRES PERSONAS A 120.000 PEDIDOS AL DÍA</text>
+<line x1="40" y1="110" x2="940" y2="110" class="ln s-red" style="stroke-width:3;"/>
+<circle cx="120" cy="110" r="9" class="k-red"/>
+<text x="120" y="84" class="t t-b" text-anchor="middle">2019</text>
+<rect x="15" y="132" width="210" height="96" rx="6" class="c-fis"/>
+<text x="120" y="156" class="t t-s t-b" text-anchor="middle">Tres personas, una oficina</text>
+<text x="120" y="171" class="t t-s t-b" text-anchor="middle">prestada en Centro</text>
+<text x="120" y="200" class="t t-s" text-anchor="middle">25 restaurantes, 40</text>
+<text x="120" y="215" class="t t-s" text-anchor="middle">repartidores, 1 ciudad</text>
+<circle cx="360" cy="110" r="9" class="k-red"/>
+<text x="360" y="84" class="t t-b" text-anchor="middle">2020-2021</text>
+<rect x="255" y="132" width="210" height="96" rx="6" class="c-enl"/>
+<text x="360" y="156" class="t t-s t-b" text-anchor="middle">La pandemia multiplica los</text>
+<text x="360" y="171" class="t t-s t-b" text-anchor="middle">pedidos por 10</text>
+<text x="360" y="200" class="t t-s" text-anchor="middle">4 ciudades</text>
+<circle cx="600" cy="110" r="9" class="k-red"/>
+<text x="600" y="84" class="t t-b" text-anchor="middle">2023</text>
+<rect x="495" y="132" width="210" height="96" rx="6" class="c-red"/>
+<text x="600" y="156" class="t t-s t-b" text-anchor="middle">Reparto Plus: 4,99 USD al</text>
+<text x="600" y="171" class="t t-s t-b" text-anchor="middle">mes</text>
+<text x="600" y="200" class="t t-s" text-anchor="middle">Envío gratis desde 15 USD</text>
+<circle cx="840" cy="110" r="9" class="k-red"/>
+<text x="840" y="84" class="t t-b" text-anchor="middle">2026 (hoy)</text>
+<rect x="735" y="132" width="210" height="96" rx="6" class="c-apl"/>
+<text x="840" y="156" class="t t-s t-b" text-anchor="middle">11 ciudades, 420 empleados</text>
+<text x="840" y="200" class="t t-s" text-anchor="middle">120.000 pedidos al día</text>
+<text x="490" y="262" class="t t-s t-m" text-anchor="middle">Hoy: 2,4 millones de usuarios registrados (900.000 activos al mes) · 6.500 restaurantes · 8.000 repartidores activos al mes</text>
+<rect x="30" y="290" width="296" height="112" rx="6" class="c-fis"/>
+<text x="178" y="318" class="t t-b" text-anchor="middle">Mauricio Quiroga</text>
+<text x="178" y="338" class="t t-s t-m" text-anchor="middle">Director ejecutivo</text>
+<text x="178" y="364" class="t t-s" text-anchor="middle">Negocio, inversionistas, fechas de</text>
+<text x="178" y="379" class="t t-s" text-anchor="middle">lanzamiento</text>
+<rect x="346" y="290" width="296" height="112" rx="6" class="c-red"/>
+<text x="494" y="318" class="t t-b" text-anchor="middle">Adriana Castillo</text>
+<text x="494" y="338" class="t t-s t-m" text-anchor="middle">Directora de tecnología</text>
+<text x="494" y="364" class="t t-s" text-anchor="middle">Escribió la primera versión; plataforma y</text>
+<text x="494" y="379" class="t t-s" text-anchor="middle">seguridad</text>
+<rect x="662" y="290" width="296" height="112" rx="6" class="c-enl"/>
+<text x="810" y="318" class="t t-b" text-anchor="middle">Rubén Mejía</text>
+<text x="810" y="338" class="t t-s t-m" text-anchor="middle">Director de operaciones</text>
+<text x="810" y="364" class="t t-s" text-anchor="middle">Restaurantes y repartidores; empezó</text>
+<text x="810" y="379" class="t t-s" text-anchor="middle">repartiendo en bicicleta</text>
+</svg></div><figcaption><b>Reparto Ejemplo en una línea de tiempo.</b> Cuatro momentos, de 2019 a 2026, y debajo los tres fundadores con su papel. De una ciudad a once, con cada cifra llegaron decisiones que en 2019 no existían.</figcaption></figure><div class="prose"><p>Los tres fundadores son los únicos personajes de la empresa con nombre; las demás personas van por su papel («el equipo de pagos», «la abogada de la empresa»):</p><ul><li><b>Mauricio Quiroga</b>, director ejecutivo: el negocio, los inversionistas y las fechas de lanzamiento. Empuja el crecimiento, y no es un villano: una empresa que no crece desaparece, y con ella los empleos de 420 personas y los ingresos de 8.000 repartidores.</li><li><b>Adriana Castillo</b>, directora de tecnología: escribió la primera versión de la app y responde por la plataforma y la seguridad.</li><li><b>Rubén Mejía</b>, director de operaciones: restaurantes y repartidores. Empezó repartiendo él mismo en bicicleta.</li></ul><p>También aparecen, cuando haga falta, <b>Pilar Ugarte</b> (clienta, vive en Los Cedros y trabaja en Centro) y <b>Wilson Arteaga</b> (repartidor en moto, vive en San Rafael y trabaja unas 45 horas a la semana). Y aparecerás tú: una persona que entra como desarrolladora al equipo de la app. A Reparto Ejemplo le competirá otra aplicación, Rápido Ejemplo.</p><p>Cada capítulo traerá una decisión de la empresa. En el capítulo 2, el primero con dilema, los fundadores estudian cómo pagar a los repartidores y si la propina del cliente debe contar para una garantía mínima por pedido. En el capítulo 3 tú tendrás que decidir si lanzas una función con una falla conocida. Más adelante vendrán las licencias de lo que usa la app, los datos de ubicación, la cancelación de la suscripción, la vulnerabilidad de una competidora y, al final, un informe ético sobre una propuesta de rastreo continuo.</p></div><div class="ml"><b>En la práctica</b><p><b>Dónde vive esto hoy.</b> Los equipos de software de cualquier empresa de tamaño mediano trabajan en este terreno aunque no lo llamen «ética»: las revisiones de diseño con una pregunta sobre riesgos, los registros de decisiones de arquitectura (<i>architecture decision records</i>, que anotan quién decidió qué y por qué), los análisis posteriores a un incidente sin buscar culpables (<i>blameless postmortems</i>) y los códigos de conducta profesionales, como el de la ACM (<i>Association for Computing Machinery</i>) de 2018, que desde su primer principio pide contribuir al bienestar de la sociedad y evitar el daño. Este curso usa esas herramientas como punto de partida.</p></div></section>
+<section><h2>La idea clave</h2><div class="prose"><p>El software encarna decisiones: alguien las tomó, aunque nadie las haya escrito como decisiones. El Therac-25, Horizon, Volkswagen y el 737 MAX no comparten una tecnología ni una industria, comparten una forma: decisiones razonables en apariencia, tomadas en lugares distintos, que juntas produjeron un daño a escala, sin que los afectados pudieran verlo venir. Quien escribe el código no es un espectador de lo que ese código hace.</p></div></section>
+<section><h2>Pruébate</h2><div class="quiz"><h3>Pruébate</h3><details><summary>¿Qué es una condición de carrera y por qué es difícil encontrarla con pruebas normales?</summary><p>Es un error que depende del orden o del momento exacto en que dos cosas ocurren a la vez. Aparece solo en ciertos momentos y casi nunca durante una prueba ordinaria, porque esos momentos son raros.</p></details><details><summary>¿Qué cambió entre el Therac-20 y el Therac-25 que dejó al descubierto fallas de software antiguas?</summary><p>En el Therac-25 se quitaron los seguros de hardware independientes, que antes frenaban una configuración peligrosa. Los errores del programa ya existían, pero el hardware los ocultaba.</p></details><details><summary>¿Qué tuvo de particular el caso Horizon frente a los otros tres: dónde estuvo el mayor daño?</summary><p>En cómo se trató el error: se le creyó al sistema y no a las personas, y la misma institución operaba el sistema, investigaba y acusaba. El fallo del programa fue el primer eslabón.</p></details><details><summary>¿Por qué Volkswagen es un caso distinto de un error de programación?</summary><p>Porque el código funcionaba como se pidió: reconocía la prueba y activaba el control de emisiones solo entonces. El dilema no está en el programa sino en quienes lo pidieron, lo escribieron, lo revisaron y lo callaron.</p></details><details><summary>Menciona dos decisiones del 737 MAX que, vistas por separado, parecían razonables y juntas se volvieron peligrosas.</summary><p>Ahorrar entrenamiento a los pilotos al reutilizar el avión, y apoyar el MCAS en un solo sensor, junto con delegar parte de la revisión de certificación.</p></details><details><summary>¿Qué significa que «la tecnología no es neutral» y por qué un valor por omisión es un ejemplo?</summary><p>Que el diseño deja valores en lo construido, intencionales o no. Un valor por omisión decide por la mayoría, porque casi nadie cambia lo que ya viene elegido.</p></details></div></section>
+<section><h2>Para investigar</h2><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Qué es un rad o un gray y cómo se calcula la dosis de un tratamiento de radioterapia?<small>Pista: busca «gray unit absorbed dose radiotherapy».</small></li><li>¿Qué ha propuesto la Law Commission de Inglaterra y Gales para cambiar esa presunción cuando un sistema informático es la prueba en un juicio?<small>Pista: busca «Law Commission evidence generated by computer systems».</small></li><li>¿Cómo se miden las emisiones de un auto en carretera real (con equipos portátiles, PEMS) y en qué se diferencia de una prueba de laboratorio?<small>Pista: busca «PEMS portable emissions measurement system real driving emissions».</small></li><li>¿Cómo funciona un sensor de ángulo de ataque (una pequeña veleta en el fuselaje) y por qué puede dar una lectura falsa?<small>Pista: busca «angle of attack sensor vane how it works».</small></li><li>¿Qué es la certificación delegada (<i>ODA</i>) de la autoridad de aviación de Estados Unidos (FAA, <i>Federal Aviation Administration</i>) y qué se cambió tras los accidentes del MAX?<small>Pista: busca «Organization Designation Authorization FAA reform 2020».</small></li></ol></div></section>
+<section><h2>Para saber más</h2><div class="vids"><span>Para saber más</span><a class="vid" href="https://web.mit.edu/6.033/2004/wwwdocs/papers/Therac_1.html" target="_blank" rel="noopener">Leveson y Turner, «An Investigation of the Therac-25 Accidents» (1993) <small>el artículo original, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Therac-25" target="_blank" rel="noopener">Wikipedia, «Therac-25» <small>resumen con fuentes, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/British_Post_Office_scandal" target="_blank" rel="noopener">Wikipedia, «British Post Office scandal» <small>la historia completa del caso Horizon, en inglés</small></a><a class="vid" href="https://www.judiciary.uk/wp-content/uploads/2019/12/bates-v-post-office-appendix-1.pdf" target="_blank" rel="noopener">Sentencia Bates v Post Office (2019), anexo sobre fallas del sistema <small>el texto judicial, en inglés</small></a><a class="vid" href="https://www.legislation.gov.uk/ukpga/2024/22/contents" target="_blank" rel="noopener">Ley británica de 2024 que anula las condenas de Horizon <small>el texto oficial, en inglés</small></a><a class="vid" href="https://www.epa.gov/vw/learn-about-volkswagen-violations" target="_blank" rel="noopener">EPA, «Learn About Volkswagen Violations» <small>la descripción oficial del dispositivo, en inglés</small></a><a class="vid" href="https://www.justice.gov/opa/pr/volkswagen-ag-agrees-plead-guilty-and-pay-43-billion-criminal-and-civil-penalties-six" target="_blank" rel="noopener">Departamento de Justicia de EE. UU., acuerdo con Volkswagen (2017) <small>comunicado oficial, en inglés</small></a><a class="vid" href="https://www.justice.gov/opa/pr/boeing-charged-737-max-fraud-conspiracy-and-agrees-pay-over-25-billion" target="_blank" rel="noopener">Departamento de Justicia de EE. UU., acuerdo con Boeing (2021) <small>comunicado oficial, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Boeing_737_MAX_groundings" target="_blank" rel="noopener">Wikipedia, «Boeing 737 MAX groundings» <small>cronología del caso, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Do_Artifacts_Have_Politics%3F" target="_blank" rel="noopener">Langdon Winner, «Do Artifacts Have Politics?» <small>el artículo de 1980 y su discusión, en inglés</small></a><a class="vid" href="https://ethics.acm.org/code-of-ethics/" target="_blank" rel="noopener">ACM, Código de ética y conducta profesional (2018) <small>el código que usa el curso, en inglés</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function () {
+  var raiz = document.querySelector('[id="01-lab-1"]');
+  var $ = function (id) { return raiz.querySelector('#e01-' + id); };
+  // Cada caso: pasos en orden real [año, texto, parada?, quién y cómo]; perm = orden en que se muestran (índices reales)
+  var CASOS = [
+    { n: 'Therac-25', perm: [3, 0, 5, 2, 4, 1], p: [
+      ['1982-83', 'Se reutiliza el código del Therac-20 y se quitan los seguros de hardware.', 1, 'El fabricante pudo conservar un seguro independiente del software.'],
+      ['1983', 'El análisis de seguridad casi no cuenta la falla del software y nadie ajeno revisa el código.', 1, 'Quien aprobó el diseño pudo exigir una revisión externa.'],
+      ['Jun 1985', 'Primer paciente herido; el fabricante dice que una sobredosis es imposible.', 1, 'El fabricante pudo investigar el reporte con el hospital en lugar de descartarlo.'],
+      ['Jul-Dic 1985', 'Más accidentes (Hamilton, Yakima) y el fabricante no encuentra la causa.', 1, 'El fabricante y el regulador pudieron avisar a todos los centros tras el segundo caso.'],
+      ['Mar-Abr 1986', 'En Tyler mueren dos pacientes; el aviso «MALFUNCTION 54» no explica nada y la física del hospital reproduce la falla.', 0, 'Aquí el daño ya estaba hecho: se corrige, ya no se previene.'],
+      ['1987', 'Un accidente más y la FDA exige un plan de corrección con seguros de hardware.', 0, 'Es la respuesta tardía a la cadena.']] },
+    { n: 'Horizon', perm: [2, 5, 0, 3, 1, 4], p: [
+      ['1999', 'El Post Office instala Horizon y sus contratos hacen responsable al administrador de los faltantes.', 1, 'La empresa pudo redactar contratos que no dieran por hecho que el sistema nunca falla.'],
+      ['2000-2005', 'Aparecen faltantes inexplicables y la mesa de ayuda dice que a nadie más le pasa.', 1, 'La mesa de ayuda y la empresa pudieron ver un patrón en las quejas repetidas.'],
+      ['2000-2014', 'El propio Post Office procesa a administradores con los datos de Horizon como prueba.', 1, 'La empresa pudo investigar el sistema antes de acusar a las personas.'],
+      ['2009-2015', 'La prensa y una auditoría forense muestran errores; la empresa los niega.', 1, 'La dirección pudo escuchar la auditoría y reabrir los casos.'],
+      ['2019', 'Una sentencia de la Alta Corte concluye que Horizon tenía errores y defectos.', 0, 'Es la corrección judicial, años después de los primeros procesos.'],
+      ['2021-2024', 'Se anulan condenas y una ley de 2024 anula en bloque las de varias regiones.', 0, 'Es la reparación tardía.']] },
+    { n: 'Volkswagen', perm: [4, 1, 3, 0, 5, 2], p: [
+      ['2006-2008', 'Se quiere vender diésel «limpio» en EE. UU. y el motor no cumple el límite a tiempo y con el presupuesto.', 1, 'La dirección pudo decir que no se llegaba: cambiar el plazo o el diseño.'],
+      ['2008', 'Se escribe una función que detecta la prueba y activa el control de emisiones solo entonces.', 1, 'Quien la programó o la revisó pudo negarse o denunciarla.'],
+      ['2008-2015', 'Se instala en unos 11 millones de autos y se certifica ante las autoridades.', 1, 'Alguien en la cadena de aprobación pudo preguntar por qué cambiaba el comportamiento.'],
+      ['2014', 'Una universidad mide en carretera y ve emisiones muy superiores; el retiro voluntario no lo resuelve.', 1, 'La empresa pudo reconocer el engaño cuando llegó la medición.'],
+      ['Sep 2015', 'La EPA emite el aviso de infracción y la empresa lo admite.', 0, 'Es el descubrimiento: el engaño ya había durado años.'],
+      ['2016-2017', 'Acuerdos con las autoridades de EE. UU. y condenas a ingenieros y directivos.', 0, 'Son las consecuencias.']] },
+    { n: '737 MAX', perm: [1, 4, 0, 5, 2, 3], p: [
+      ['2011', 'Para competir se reutiliza el 737 con motores más grandes, sin exigir reentrenamiento.', 1, 'La dirección pudo elegir un avión nuevo o un entrenamiento.'],
+      ['2012-2016', 'Se añade el MCAS para bajar el morro y se hace más fuerte de lo analizado.', 1, 'Ingeniería pudo volver a analizar el riesgo al cambiar el sistema.'],
+      ['2012-2017', 'El MCAS lee un solo sensor y la alerta de desacuerdo no es de serie; los pilotos no lo estudian.', 1, 'El diseño pudo usar dos sensores, la alerta de serie y entrenamiento.'],
+      ['2017', 'La certificación delega buena parte de la revisión en el fabricante.', 1, 'El regulador pudo revisar por su cuenta el sistema final.'],
+      ['Oct 2018', 'Cae el vuelo Lion Air 610 y la respuesta es un boletín a los pilotos.', 1, 'Fabricante y reguladores pudieron dejar los aviones en tierra tras el primer accidente.'],
+      ['Mar 2019', 'Cae el vuelo Ethiopian 302 y la flota se detiene hasta noviembre de 2020.', 0, 'Es el segundo accidente: ya no había forma de prevenir.']] }
+  ];
+  var caso = 0, orden = [], marca = {}, revisado = false;
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+  function botonesCaso() {
+    var c = $('casos'); c.innerHTML = '';
+    CASOS.forEach(function (k, i) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = k.n;
+      b.setAttribute('aria-pressed', i === caso ? 'true' : 'false');
+      b.addEventListener('click', function () { caso = i; reiniciar(); botonesCaso(); });
+      c.appendChild(b);
+    });
+  }
+  function construir() {
+    var lista = $('lista'); lista.innerHTML = '';
+    var K = CASOS[caso];
+    K.perm.forEach(function (real, pos) {
+      var paso = K.p[real];
+      var f = document.createElement('div'); f.className = 'e01-fila'; f.id = 'e01-f' + real;
+      var k = orden.indexOf(real);
+      f.innerHTML = '<button type="button" class="e01-tarj" aria-label="Decisión ' + (pos + 1) + ': ' + esc(paso[1]) + '"><span class="e01-num' + (k >= 0 ? ' on' : '') + '">' + (k >= 0 ? (k + 1) : '·') + '</span><span>' + esc(paso[1]) + '</span></button>' +
+        '<button type="button" class="e01-par" aria-pressed="' + (marca[real] ? 'true' : 'false') + '">' + (marca[real] ? 'Se pudo parar' : '¿Se pudo parar?') + '</button>' +
+        '<div class="e01-fb" hidden></div>';
+      f.querySelector('.e01-tarj').addEventListener('click', function () {
+        var j = orden.indexOf(real);
+        if (j >= 0) orden.splice(j, 1); else orden.push(real);
+        revisado = false; construir(); pintar();
+      });
+      f.querySelector('.e01-par').addEventListener('click', function () {
+        marca[real] = !marca[real]; revisado = false; construir(); pintar();
+      });
+      lista.appendChild(f);
+    });
+    if (revisado) mostrar();
+  }
+  function linea() {
+    var K = CASOS[caso], l = $('linea'); l.innerHTML = '';
+    K.p.forEach(function (p, i) {
+      var d = document.createElement('div');
+      d.className = 'e01-pt' + (revisado && p[2] ? ' ref' : '') + (marca[i] ? ' tu' : '');
+      d.innerHTML = '<i></i><span>' + esc(p[0]) + '</span>';
+      l.appendChild(d);
+    });
+  }
+  function mostrar() {
+    var K = CASOS[caso];
+    K.perm.forEach(function (real) {
+      var f = $('f' + real), fb = f.querySelector('.e01-fb'), p = K.p[real];
+      var bien = orden.indexOf(real) === real;
+      f.className = 'e01-fila ' + (orden.length === 6 ? (bien ? 'ok' : 'mal') : '');
+      fb.hidden = false;
+      fb.innerHTML = '<span><b>Paso ' + (real + 1) + ' (' + esc(p[0]) + ').</b> ' + (p[2] ? 'Punto de parada: ' : 'No era punto de parada: ') + esc(p[3]) + '</span>';
+    });
+  }
+  function revisar() {
+    revisado = true;
+    var K = CASOS[caso], bien = 0, ok = 0, falsos = 0, perdidos = 0, nref = 0;
+    for (var i = 0; i < 6; i++) {
+      if (orden.indexOf(i) === i) bien++;
+      var r = !!K.p[i][2]; nref += r ? 1 : 0;
+      if (r && marca[i]) ok++; else if (!r && marca[i]) falsos++; else if (r && !marca[i]) perdidos++;
+    }
+    construir(); pintar();
+    var txt = K.n + ': ordenaste bien ' + bien + ' de 6' + (orden.length < 6 ? ' (te faltan ' + (6 - orden.length) + ' por ordenar)' : '') + '. De los ' + nref + ' puntos de parada que señalan las investigaciones acertaste ' + ok + '' +
+      (perdidos ? ', te faltaron ' + perdidos : '') + (falsos ? ' y marcaste ' + falsos + ' que ya eran consecuencia, no prevención' : '') + '. ' +
+      'Lo que muestra el caso: ' + (nref >= 4 ? 'había ' + nref + ' oportunidades de parar la cadena antes del daño, y ninguna pedía una tecnología nueva: pedía una pregunta, una revisión o un aviso.' : 'el daño se encadenó sin una sola decisión que, por sí sola, pareciera grave.');
+    $('out').innerHTML = '<span>' + esc(txt) + '</span>';
+  }
+  function pintar() { linea(); if (!revisado) $('out').innerHTML = '<span>Elige un caso, ordena las decisiones y marca dónde se pudo parar; después pulsa «Revisar».</span>'; }
+  function reiniciar() {
+    orden = []; marca = {}; revisado = false; $('out').innerHTML = '<span>Elige un caso, ordena las decisiones y marca dónde se pudo parar; después pulsa «Revisar».</span>';
+    construir(); linea();
+  }
+  $('rev').addEventListener('click', revisar);
+  $('rei').addEventListener('click', reiniciar);
+  botonesCaso(); reiniciar();
+})();
+</script>
+</body>
+</html>

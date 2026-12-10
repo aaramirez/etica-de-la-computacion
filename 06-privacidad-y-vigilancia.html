@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacidad y vigilancia · Ética y sociedad de la computación · Ética y sociedad de la computación</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Marcos éticos aplicados, ética profesional, propiedad intelectual y licencias de software, privacidad y vigilancia, poder de las plataformas, trabajo y automatización, accesibilidad, divulgación de vulnerabilidades y sostenibilidad, con casos reales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="privacidad-y-vigilancia">
+<header class="topbar"><a class="brand" href="index.html"><b>Ética</b> y sociedad de la computación</a><span class="eyebrow">Curso visual e interactivo · Computación</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 06 DE 12</span><h1>Privacidad y vigilancia</h1><p class="lede">Pilar Ugarte nunca escribió una palabra en la app de reparto: solo pidió almuerzo en un mes. Sin leer un solo mensaje, quien tenga esa lista de horas y barrios sabe dónde vive, dónde trabaja, que los viernes se queda en casa y que faltó tres días a la oficina. Este capítulo explica por qué importa la privacidad aunque no tengas nada que esconder, qué son los metadatos, qué mostraron las revelaciones de Snowden, cómo funciona el negocio de los perfiles y por qué «una puerta trasera solo para los buenos» es una promesa técnicamente difícil. Las leyes de datos están en otro curso; aquí se razona qué es justo hacer con los datos.</p></header>
+<p class="aviso-curado" role="note">El material de Computación está en proceso de curado: puede tener errores.</p>
+<section><h2>Teorías de la privacidad: el derecho a estar solo y la integridad contextual de Nissenbaum</h2><div class="prose"><p>Si te preguntan qué es la privacidad, quizá respondas «que nadie sepa lo mío». Es una respuesta razonable y, como verás, incompleta. Los juristas y filósofos han dado al menos tres respuestas distintas, cada una nacida de una tecnología de su época.</p><p><b>1890: estar a solas.</b> En la <i>Harvard Law Review</i>, los abogados Samuel Warren y Louis Brandeis (más tarde juez de la Corte Suprema de Estados Unidos) publicaron «The Right to Privacy». Reaccionaban a la fotografía instantánea y a la prensa de escándalos: ahora alguien podía retratarte y publicarte sin permiso. Su fórmula, «el derecho a que lo dejen a uno en paz» (<i>the right to be let alone</i>), es la primera teoría de la privacidad: protege contra la <b>intrusión</b> y la exposición.</p><p><b>1967: control.</b> El profesor Alan Westin, en <i>Privacy and Freedom</i>, la definió como la reclamación de personas, grupos o instituciones de <b>decidir por sí mismos</b> cuándo, cómo y hasta qué punto se comunica información sobre ellos a otros. Nace con las bases de datos de las computadoras, y es la idea detrás de muchas leyes: el «consentimiento» y los «derechos» sobre los propios datos.</p><p><b>2004: contexto.</b> La filósofa Helen Nissenbaum, en «Privacy as Contextual Integrity» (y después en su libro <i>Privacy in Context</i>, 2010), observó que las dos primeras teorías fallan en casos cotidianos. Una persona cuenta su diagnóstico a su médico sin dudar y le horrorizaría que lo supiera su empleador; el dato es el mismo y su flujo es otro. Su propuesta, la <b>integridad contextual</b> (<i>contextual integrity</i>), dice: la información circula siempre dentro de un <b>contexto</b> (la salud, la escuela, el reparto de comida, la amistad), y cada contexto tiene <b>normas de flujo</b> que casi todos conocen sin escribirlas. Hay violación cuando un flujo rompe las normas de su contexto.</p></div><div class="analogia"><b>Imagínalo así</b><p>Una carta de recomendación escrita para una universidad: apropiada, esperada, útil. La misma carta, copiada y enviada a tu casero, a tu banco o a tu vecino, es otra cosa, aunque no cambie una palabra. Nadie «descubrió un secreto»; se rompió el camino por el que debía viajar.</p></div><figure class="fig fig-esquema" id="06-diagrama-2"><div class="lienzo"><svg viewBox="0 0 920 320" style="min-width:760px" role="img" aria-label="Tres teorías de la privacidad en una línea de tiempo. En 1890, Warren y Brandeis proponen el derecho a estar solo, a que lo dejen a uno en paz. En 1967, Alan Westin define la privacidad como el control sobre la información propia: decidir cuándo, cómo y cuánto se comunica a otros. En 2004, Helen Nissenbaum propone la integridad contextual: la información circula con normas propias de cada contexto y la privacidad es que esas normas se respeten. Cada teoría responde a una tecnología de su época: la fotografía instantánea y la prensa, las bases de datos de computadora, y las redes sociales y el rastreo." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e06b-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e06b-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e06b-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e06b-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e06b-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="e06b-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e06b-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">TRES RESPUESTAS A LA PREGUNTA «QUÉ ES LA PRIVACIDAD»</text>
+<path d="M40 90L880 90" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e06b-m)"/>
+<circle cx="160" cy="90" r="6" class="caja"/>
+<rect x="20" y="120" width="280" height="140" rx="8" class="c-fis" style="fill-opacity:0.6"/>
+<text x="32" y="142" class="t t-s t-b" text-anchor="start">1890 · Estar a solas</text>
+<text x="32" y="161" class="t t-s" text-anchor="start">Warren y Brandeis, «The Right to Privacy».</text>
+<text x="32" y="176" class="t t-s" text-anchor="start">Nace con la cámara instantánea y la prensa</text>
+<text x="32" y="191" class="t t-s" text-anchor="start">sensacionalista.</text>
+<text x="32" y="209" class="t t-s" text-anchor="start">Se protege: no ser expuesto.</text>
+<circle cx="460" cy="90" r="6" class="caja"/>
+<rect x="320" y="120" width="280" height="140" rx="8" class="c-tra" style="fill-opacity:0.6"/>
+<text x="332" y="142" class="t t-s t-b" text-anchor="start">1967 · Control</text>
+<text x="332" y="161" class="t t-s" text-anchor="start">Alan Westin, «Privacy and Freedom». Nace</text>
+<text x="332" y="176" class="t t-s" text-anchor="start">con las bases de datos de las</text>
+<text x="332" y="191" class="t t-s" text-anchor="start">computadoras.</text>
+<text x="332" y="209" class="t t-s" text-anchor="start">Se protege: decidir quién sabe qué.</text>
+<circle cx="760" cy="90" r="6" class="caja"/>
+<rect x="620" y="120" width="280" height="140" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="632" y="142" class="t t-s t-b" text-anchor="start">2004 · Contexto</text>
+<text x="632" y="161" class="t t-s" text-anchor="start">Helen Nissenbaum, integridad contextual.</text>
+<text x="632" y="176" class="t t-s" text-anchor="start">Nace con las redes sociales y el rastreo.</text>
+<text x="632" y="194" class="t t-s" text-anchor="start">Se protege: que el dato respete su</text>
+<text x="632" y="209" class="t t-s" text-anchor="start">contexto.</text>
+<text x="20" y="292" class="t t-s" text-anchor="start">Las tres se complementan: la primera explica el daño de la exposición; la segunda, el valor de elegir; la tercera, por qué un dato público puede dañar.</text>
+</svg></div><figcaption><b>Tres respuestas a «qué es la privacidad».</b> 1890, Warren y Brandeis: estar a solas, nacida con la cámara instantánea y la prensa. 1967, Westin: control sobre la información propia, nacida con las bases de datos. 2004, Nissenbaum: integridad contextual, nacida con las redes sociales y el rastreo. Las tres se complementan: la primera explica el daño de la exposición; la segunda, el valor de elegir; la tercera, por qué un dato «público» puede dañar.</figcaption></figure><div class="prose"><p>Nissenbaum describe cada flujo con <b>cinco parámetros</b>: el <b>sujeto</b> (de quién habla el dato), el <b>emisor</b>, el <b>receptor</b>, el <b>tipo de información</b> y el <b>principio de transmisión</b> (bajo qué condición viaja: con consentimiento, a cambio de un servicio, por una orden, con confidencialidad). Si los cinco coinciden con la norma del contexto, el flujo es apropiado; si uno cambia, hay que preguntar si sigue siéndolo. En la app de reparto, la dirección de Pilar Ugarte viaja de la app (emisor) al repartidor asignado (receptor) para entregar el pedido y solo hasta que la entrega termine (principio). Cambia el receptor a un corredor de datos, o el principio a «guardarla para siempre», y es otro flujo.</p></div><figure class="fig fig-flujo" id="06-diagrama-1"><div class="lienzo"><svg viewBox="0 0 920 480" style="min-width:760px" role="img" aria-label="Un flujo de información con sus cinco parámetros según la integridad contextual de Nissenbaum: quién es el sujeto, quién envía, quién recibe, qué tipo de información y bajo qué principio de transmisión. Ejemplo de la app de reparto: Pilar Ugarte es la sujeto, la app envía su dirección al repartidor, que la recibe, la información es su dirección, y el principio es: solo mientras dura la entrega. Si cualquiera de los cinco cambia, por ejemplo el receptor pasa a ser un corredor de datos, el flujo deja de respetar la norma del contexto y puede ser una violación aunque el dato sea el mismo." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e06a-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e06a-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e06a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e06a-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e06a-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="e06a-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e06a-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">UN FLUJO DE INFORMACIÓN Y SUS CINCO PARÁMETROS</text>
+<rect x="20" y="50" width="170" height="100" rx="8" class="c-tra" style="fill-opacity:0.6"/>
+<text x="105.0" y="72" class="t t-b" text-anchor="middle">Sujeto</text>
+<text x="105.0" y="91" class="t t-s" text-anchor="middle">De quién habla el dato:</text>
+<text x="105.0" y="106" class="t t-s" text-anchor="middle">Pilar Ugarte.</text>
+<rect x="210" y="50" width="170" height="100" rx="8" class="c-apl" style="fill-opacity:0.6"/>
+<text x="295.0" y="72" class="t t-b" text-anchor="middle">Emisor</text>
+<text x="295.0" y="91" class="t t-s" text-anchor="middle">Quién lo envía: la app</text>
+<text x="295.0" y="106" class="t t-s" text-anchor="middle">de reparto.</text>
+<rect x="400" y="50" width="170" height="100" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="485.0" y="72" class="t t-b" text-anchor="middle">Receptor</text>
+<text x="485.0" y="91" class="t t-s" text-anchor="middle">Quién lo recibe: el</text>
+<text x="485.0" y="106" class="t t-s" text-anchor="middle">repartidor.</text>
+<rect x="590" y="50" width="140" height="100" rx="8" class="c-enl" style="fill-opacity:0.6"/>
+<text x="660.0" y="72" class="t t-b" text-anchor="middle">Tipo</text>
+<text x="660.0" y="91" class="t t-s" text-anchor="middle">Qué dato: su</text>
+<text x="660.0" y="106" class="t t-s" text-anchor="middle">dirección.</text>
+<rect x="750" y="50" width="150" height="100" rx="8" class="c-fis" style="fill-opacity:0.6"/>
+<text x="825.0" y="72" class="t t-b" text-anchor="middle">Principio</text>
+<text x="825.0" y="91" class="t t-s" text-anchor="middle">Bajo qué condición:</text>
+<text x="825.0" y="106" class="t t-s" text-anchor="middle">solo durante la</text>
+<text x="825.0" y="121" class="t t-s" text-anchor="middle">entrega.</text>
+<path d="M450 150L450 190" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e06a-m)"/>
+<rect x="250" y="190" width="420" height="56" rx="8" class="caja"/>
+<text x="460.0" y="212" class="t t-b" text-anchor="middle">Norma del contexto: reparto de comida</text>
+<text x="460.0" y="231" class="t t-s" text-anchor="middle">El dato viaja para entregar un pedido y no para más.</text>
+<text x="20" y="280" class="t t-xs t-b t-m" text-anchor="start">Cambia un solo parámetro y el flujo ya es otro</text>
+<rect x="20" y="292" width="210" height="120" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="32" y="314" class="t t-s t-b" text-anchor="start">Receptor: un corredor de</text>
+<text x="32" y="331" class="t t-s t-b" text-anchor="start">datos</text>
+<text x="32" y="350" class="t t-s" text-anchor="start">El dato es el mismo, pero va a</text>
+<text x="32" y="365" class="t t-s" text-anchor="start">un contexto de venta de</text>
+<text x="32" y="380" class="t t-s" text-anchor="start">perfiles.</text>
+<rect x="243" y="292" width="210" height="120" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="255" y="314" class="t t-s t-b" text-anchor="start">Principio: guardarlo para</text>
+<text x="255" y="331" class="t t-s t-b" text-anchor="start">siempre</text>
+<text x="255" y="350" class="t t-s" text-anchor="start">Antes terminaba con la entrega;</text>
+<text x="255" y="365" class="t t-s" text-anchor="start">ahora no termina.</text>
+<rect x="466" y="292" width="210" height="120" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="478" y="314" class="t t-s t-b" text-anchor="start">Emisor: un empleado curioso</text>
+<text x="478" y="333" class="t t-s" text-anchor="start">No es la app para entregar: es</text>
+<text x="478" y="348" class="t t-s" text-anchor="start">una persona por su cuenta.</text>
+<rect x="689" y="292" width="210" height="120" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="701" y="314" class="t t-s t-b" text-anchor="start">Tipo: ahora también sus</text>
+<text x="701" y="331" class="t t-s t-b" text-anchor="start">horarios</text>
+<text x="701" y="350" class="t t-s" text-anchor="start">El historial dice más que la</text>
+<text x="701" y="365" class="t t-s" text-anchor="start">dirección sola.</text>
+<text x="20" y="446" class="t t-s" text-anchor="start">La violación no está en el dato sino en el flujo: de dónde viene, a dónde va y bajo qué condiciones.</text>
+<text x="20" y="466" class="t t-xs t-m" text-anchor="start">Nissenbaum, «Privacy in Context» (2010).</text>
+</svg></div><figcaption><b>Un flujo de información y sus cinco parámetros.</b> Sujeto (Pilar), emisor (la app), receptor (el repartidor), tipo (su dirección) y principio (solo durante la entrega) forman la norma del contexto de reparto. Si cambia un solo parámetro (otro receptor, otro principio, otro emisor, otro tipo de dato), el flujo es otro y puede ser una violación aunque el dato sea el mismo.</figcaption></figure><div class="prose"><p>Esta mirada tiene una ventaja práctica para quien programa: convierte una intuición («esto se siente invasivo») en preguntas que se pueden hacer a un diseño. ¿Quién recibe? ¿Para qué? ¿Cuánto tiempo? ¿Esperaría el sujeto este uso? Y explica un fenómeno que las otras dos teorías no ven: la <b>agregación</b>. Que tu barrio lo sepa el repartidor, tu horario lo sepa tu oficina y tu comida la sepa el restaurante no es grave por separado; juntar las tres piezas en un solo perfil crea algo que ningún contexto autorizó.</p></div><div class="lab" id="06-lab-2"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Integridad contextual: el mismo dato en seis flujos distintos; decide cuáles violan las normas del contexto</h3></div><p class="hint">Cada tarjeta es un flujo del historial de Pilar: la app a un repartidor, una recomendación, una venta a una aseguradora, un empleado curioso, una orden judicial y un repartidor que guarda su dirección. Decide si cada uno respeta la norma, la viola o depende; el laboratorio marca qué parámetro cambió, dibuja la red de flujos y, si lo pides, muestra qué dice cada marco del capítulo 2 y qué cambia si Pilar aceptó los términos.</p><style>
+[id="06-lab-2"] .e62-ctl{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font:500 .9rem var(--f-body)}
+[id="06-lab-2"] .e62-ctl select{padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:500 .9rem var(--f-body)}
+[id="06-lab-2"] .e62-red{width:100%;height:auto;display:block;background:var(--card);border:1px solid var(--line);border-radius:8px}
+[id="06-lab-2"] .e62-red text{fill:var(--ink);font:600 11px var(--f-body)}
+[id="06-lab-2"] .e62-red .e62-n{fill:var(--paper);stroke:var(--line);stroke-width:1.5}
+[id="06-lab-2"] .e62-red .e62-centro{fill:var(--accent-soft);stroke:var(--accent);stroke-width:2}
+[id="06-lab-2"] .e62-red line{stroke:var(--line);stroke-width:2;stroke-dasharray:4 4}
+[id="06-lab-2"] .e62-red line.ok{stroke:var(--good);stroke-dasharray:none;stroke-width:3}
+[id="06-lab-2"] .e62-red line.mal{stroke:var(--warm);stroke-dasharray:none;stroke-width:3}
+[id="06-lab-2"] .e62-red line.dep{stroke:var(--muted);stroke-dasharray:8 4;stroke-width:3}
+[id="06-lab-2"] .e62-flujos{display:grid;gap:10px}
+[id="06-lab-2"] .e62-f{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--card);display:grid;gap:6px}
+[id="06-lab-2"] .e62-f.ok{border-color:var(--good);background:var(--good-soft)}
+[id="06-lab-2"] .e62-f.mal{border-color:var(--warm);background:var(--warm-soft)}
+[id="06-lab-2"] .e62-f.dep{border-color:var(--muted)}
+[id="06-lab-2"] .e62-t{font:600 .95rem var(--f-body);color:var(--ink)}
+[id="06-lab-2"] .e62-t span{font:700 .75rem var(--f-display);color:var(--muted);margin-right:6px}
+[id="06-lab-2"] .e62-par{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;font:400 .78rem var(--f-body)}
+[id="06-lab-2"] .e62-par div{border:1px solid var(--line);border-radius:6px;padding:3px 6px;background:var(--paper);color:var(--ink)}
+[id="06-lab-2"] .e62-par div b{display:block;font:700 .68rem var(--f-display);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+[id="06-lab-2"] .e62-par div.cambia{border-color:var(--warm);background:var(--warm-soft)}
+[id="06-lab-2"] .e62-op{display:flex;flex-wrap:wrap;gap:6px}
+[id="06-lab-2"] .e62-op button{padding:5px 10px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);font:500 .85rem var(--f-body);cursor:pointer}
+[id="06-lab-2"] .e62-op button.on{border-color:var(--accent);background:var(--accent-soft);font-weight:700}
+[id="06-lab-2"] .e62-fb{font:400 .88rem var(--f-body);color:var(--ink);display:grid;gap:3px}
+[id="06-lab-2"] .e62-fb b{font-family:var(--f-display)}
+[id="06-lab-2"] .e62-base{font:400 .85rem var(--f-body);color:var(--muted);border-left:3px solid var(--accent);padding-left:10px}
+@media (max-width:640px){[id="06-lab-2"] .e62-par{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="e62-base" id="e62-base"></div>
+<svg class="e62-red" id="e62-red" viewBox="0 0 760 300" role="img" aria-label="Red de flujos del historial de pedidos de Pilar. En el centro, Pilar. Alrededor, seis destinatarios; cada línea toma el color del veredicto una vez respondido."></svg>
+<div class="e62-ctl">
+  <label><input type="checkbox" id="e62-cons"> Pilar aceptó los términos y condiciones de la app</label>
+  <label>Mirar con el marco:
+    <select id="e62-marco">
+      <option value="">Ninguno</option>
+      <option value="0">Consecuencias</option>
+      <option value="1">Deberes</option>
+      <option value="2">Virtud</option>
+      <option value="3">Contrato</option>
+      <option value="4">Cuidado</option>
+    </select>
+  </label>
+</div>
+<div class="e62-flujos" id="e62-fl"></div>
+<div class="btns">
+  <button type="button" id="e62-rei">Reiniciar</button>
+</div>
+<div class="readout texto" id="e62-out" aria-live="polite"></div>
+<p class="hint">Si un flujo está marcado «depende», no hay una respuesta única: la integridad contextual dice qué preguntar (¿qué cambió respecto de la norma del contexto?) y las leyes de cada lugar fijan límites que aquí no se asesoran. Las casillas de consentimiento muestran que aceptar unos términos no vuelve apropiado cualquier flujo.</p></div><div class="prose"><p>En los casos de recomendación y de orden judicial el laboratorio no tiene una respuesta única: la integridad contextual no da un veredicto, dice qué preguntar (¿se puede apagar?, ¿hay control judicial?, ¿se entrega lo mínimo?). Y la casilla del consentimiento muestra que aceptar unos términos tiene el alcance de su propósito, no el de «cualquier cosa». Qué exigen las leyes de datos y cómo se aplican (bases legales, consentimiento, derechos) está en el curso de Protección de datos: <a href="https://aaramirez.github.io/proteccion-de-datos/09-principios-de-la-proteccion-de-datos.html" target="_blank" rel="noopener">Principios de la protección de datos</a>, <a href="https://aaramirez.github.io/proteccion-de-datos/10-tus-derechos.html" target="_blank" rel="noopener">Tus derechos</a> y <a href="https://aaramirez.github.io/proteccion-de-datos/11-leyes-en-el-mundo-y-la-region.html" target="_blank" rel="noopener">Leyes en el mundo y la región</a>.</p></div></section>
+<section><h2>«No tengo nada que esconder» y sus respuestas</h2><div class="prose"><p>La frase más repetida contra la privacidad es: «si no haces nada malo, no tienes nada que esconder». En 2009, en una entrevista televisiva, Eric Schmidt, entonces director ejecutivo de Google, dijo algo cercano: que si hay algo que no quieres que nadie sepa, quizá no deberías hacerlo. Tiene una intuición razonable: la gente honrada suele aceptar controles que le parecen legítimos, como el de un aeropuerto.</p><p>El jurista Daniel Solove, en un ensayo de 2007 («“I’ve Got Nothing to Hide” and Other Misunderstandings of Privacy») y en un libro posterior, mostró que el argumento supone una idea demasiado estrecha de la privacidad: la de <b>esconder algo malo</b>. Sus respuestas, resumidas:</p><ol class="steps"><li><span><b>La privacidad no es solo secreto.</b> Tienes cosas que no escondes por vergüenza o culpa sino porque no es asunto de todos: tu diagnóstico, tu religión, tu dirección, tu saldo. No las escondes: las <b>diriges</b> a quien corresponde.</span></li><li><span><b>Sin privacidad se habla y se actúa distinto.</b> Los estudios de efecto inhibidor (<i>chilling effect</i>) muestran que saberse vigilado cambia el comportamiento legal. Un estudio de Jon Penney (2016) halló que, tras las revelaciones de junio de 2013, bajó el número de visitas a artículos de Wikipedia sobre temas asociados al terrorismo: personas que solo querían informarse se autocensuraron.</span></li><li><span><b>El daño no es solo la exposición, sino el uso.</b> Datos correctos pueden usarse en tu contra de formas que no esperabas (precios, empleo, seguros), y datos <i>incorrectos</i> (un homónimo, un error) producen decisiones injustas que nadie te explica.</span></li><li><span><b>El poder es desigual.</b> Una empresa o un Estado ve toda tu vida; tú no ves cómo la usa. «Nada que esconder» pide confiar sin poder revisar.</span></li><li><span><b>Lo que hoy es inocente mañana no lo será.</b> Las reglas, los gobiernos y los contextos cambian, y los datos guardados quedan.</span></li><li><span><b>Tus datos son de otros también.</b> Tu lista de contactos, tus fotos y tu ubicación hablan de gente que no aceptó nada.</span></li></ol><p>Ninguno de estos puntos dice que toda vigilancia sea injusta. Una orden judicial para investigar un delito grave es otro flujo de otro contexto (el lab de la sección anterior lo muestra). Lo que los puntos exigen es que quien vigila <b>justifique</b> el flujo: ¿para qué?, ¿proporcionado?, ¿con control?, ¿durante cuánto tiempo?</p><p>Con los marcos del capítulo 2: las <b>consecuencias</b> miran el daño de los usos posibles y el costo de la autocensura; la <b>deontología</b> (los deberes) dice que usar a las personas solo como medio para el fin de otros las trata como cosas; la <b>virtud</b> habla de discreción y de integridad; el <b>contrato</b> pregunta qué regla aceptarías sin saber si serías la persona expuesta (quien más tiene que esconder suele ser quien más necesita proteger: periodistas, disidentes, víctimas de acoso); y el <b>cuidado</b> señala la asimetría con quienes dependen de ti.</p></div></section>
+<section><h2>Metadatos: lo que dicen sin el contenido</h2><div class="prose"><p>Los <b>metadatos</b> (<i>metadata</i>) son datos sobre los datos: no <i>qué</i> dijiste sino <i>cuándo</i>, <i>con quién</i>, <i>desde dónde</i>, <i>cuánto tiempo</i> y <i>con qué frecuencia</i>. En una llamada: los números, la hora, la duración. En un correo: remitente, destinatario, fecha y asunto. En una app de reparto: la hora del pedido, el barrio de entrega, el restaurante, el importe. Tienen fama de inofensivos («no se lee lo que escribes») y es una falsa tranquilidad.</p><p>Un estudio de la Universidad de Stanford de 2016 (Mayer, Mutchler y Mitchell, en la revista <i>PNAS</i>) reunió los registros de llamadas y mensajes de más de 800 voluntarios, unas 250.000 llamadas y 1,2 millones de mensajes, y mostró que con solo los metadatos se podían hacer inferencias muy sensibles: por ejemplo, que una persona que llamó a un cardiólogo, a una farmacia y a la línea de un monitor cardíaco probablemente tenía una arritmia. En un debate público de abril de 2014, el general Michael Hayden, exdirector de la Agencia de Seguridad Nacional (NSA, <i>National Security Agency</i>) y de la CIA (<i>Central Intelligence Agency</i>), dijo: «matamos personas con base en metadatos», refiriéndose a objetivos en el extranjero y no a los registros telefónicos internos. Léela con su contexto: los propios profesionales de la inteligencia consideran los metadatos <b>muy informativos</b>.</p></div><figure class="fig fig-flujo" id="06-diagrama-3"><div class="lienzo"><svg viewBox="0 0 920 345" style="min-width:760px" role="img" aria-label="De los metadatos a las inferencias, con el mes de pedidos de Pilar. A la izquierda, lo que se guarda por pedido sin el contenido: fecha y hora, barrio de entrega, categoría del restaurante, número de porciones e importe. En el centro, el análisis: agrupar por hora y día, ubicar por barrio, comparar con otras personas. A la derecha, lo que se infiere: dónde vive y dónde trabaja, su horario, los viernes en casa, tres días fuera de la oficina, una dieta probable y pedidos para dos los sábados. Cada inferencia es probabilística y puede estar equivocada." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e06c-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e06c-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e06c-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e06c-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e06c-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="e06c-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e06c-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">SIN CONTENIDO, UN MES DE PEDIDOS YA CUENTA UNA VIDA</text>
+<rect x="20" y="50" width="250" height="220" rx="8" class="c-fis" style="fill-opacity:0.6"/>
+<text x="32" y="72" class="t t-b" text-anchor="start">Lo que se guarda</text>
+<text x="32" y="91" class="t t-s" text-anchor="start">Fecha y hora del pedido.</text>
+<text x="32" y="109" class="t t-s" text-anchor="start">Barrio de entrega.</text>
+<text x="32" y="127" class="t t-s" text-anchor="start">Categoría del restaurante.</text>
+<text x="32" y="145" class="t t-s" text-anchor="start">Número de porciones e importe.</text>
+<text x="32" y="163" class="t t-s" text-anchor="start">Ningún contenido de lo que pidió ni</text>
+<text x="32" y="178" class="t t-s" text-anchor="start">de lo que escribió.</text>
+<rect x="335" y="50" width="250" height="220" rx="8" class="c-tra" style="fill-opacity:0.6"/>
+<text x="347" y="72" class="t t-b" text-anchor="start">El análisis</text>
+<text x="347" y="91" class="t t-s" text-anchor="start">Dibujar la semana: qué día y a qué</text>
+<text x="347" y="106" class="t t-s" text-anchor="start">hora.</text>
+<text x="347" y="124" class="t t-s" text-anchor="start">Ubicar cada pedido por barrio.</text>
+<text x="347" y="142" class="t t-s" text-anchor="start">Buscar lo que se repite y lo que</text>
+<text x="347" y="157" class="t t-s" text-anchor="start">rompe el patrón.</text>
+<text x="347" y="175" class="t t-s" text-anchor="start">Compararlo con millones de pedidos de</text>
+<text x="347" y="190" class="t t-s" text-anchor="start">otras personas.</text>
+<rect x="650" y="50" width="250" height="220" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="662" y="72" class="t t-b" text-anchor="start">Lo que se infiere</text>
+<text x="662" y="91" class="t t-s" text-anchor="start">Casa en Los Cedros, oficina en</text>
+<text x="662" y="106" class="t t-s" text-anchor="start">Centro.</text>
+<text x="662" y="124" class="t t-s" text-anchor="start">Almuerzo a las 13:00 de lunes a</text>
+<text x="662" y="139" class="t t-s" text-anchor="start">jueves.</text>
+<text x="662" y="157" class="t t-s" text-anchor="start">Trabaja en casa los viernes.</text>
+<text x="662" y="175" class="t t-s" text-anchor="start">Tres días sin ir a la oficina.</text>
+<text x="662" y="193" class="t t-s" text-anchor="start">Dieta probable y si pide para</text>
+<text x="662" y="208" class="t t-s" text-anchor="start">dos los sábados.</text>
+<path d="M270 160L333 160" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e06c-m)"/>
+<path d="M585 160L648 160" class="ln s-warm" fill="none" style="stroke-width:2" marker-end="url(#e06c-w)"/>
+<text x="20" y="300" class="t t-s" text-anchor="start">Ninguna inferencia es un hecho: «tres días sin ir a la oficina» puede ser un viaje, una enfermedad o un feriado.</text>
+<text x="20" y="322" class="t t-s" text-anchor="start">Pero la empresa, un tercero o quien reciba una filtración las puede tratar como hechos.</text>
+</svg></div><figcaption><b>Sin contenido, un mes de pedidos ya cuenta una vida.</b> Se guarda, por pedido, la fecha y hora, el barrio de entrega, la categoría del restaurante y las porciones y el importe, sin ningún mensaje. El análisis dibuja la semana, ubica por barrio, busca patrones y rupturas y compara con otras personas. De ahí se infiere dónde vive y trabaja una persona, su horario, cuándo trabaja desde casa, cuándo falta, su dieta probable y si pide para dos. Cada inferencia es una hipótesis y puede estar equivocada.</figcaption></figure><div class="prose"><p>Aquí entra el mes de Pilar Ugarte, que vive en Los Cedros y trabaja en una oficina de Centro, en Ciudad Ejemplo. El laboratorio simula, con semilla, sus pedidos de noviembre de 2026, sin una sola palabra de contenido, y te deja decidir qué datos se guardan.</p></div><div class="lab" id="06-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Lo que dicen los metadatos: un mes de pedidos de la app de reparto, sin contenido, y lo que se infiere de una persona</h3></div><p class="hint">Elige qué datos guarda la empresa (o cuáles se filtran) en cuatro capas y mira el calendario de Pilar: los puntos son pedidos y su posición es la hora. Pulsa cada inferencia para ver su evidencia. Una barra muestra cuántas personas comparten su patrón, y la lectura dice a quién afecta cada capa; abajo, los cinco marcos del capítulo 2 opinan sobre la capa elegida.</p><style>
+[id="06-lab-1"] .e61-sub{font:700 .78rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:6px 0 4px}
+[id="06-lab-1"] .e61-niv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+[id="06-lab-1"] .e61-niv button{text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:500 .85rem var(--f-body);cursor:pointer;line-height:1.25}
+[id="06-lab-1"] .e61-niv button b{display:block;font:700 .75rem var(--f-display);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+[id="06-lab-1"] .e61-niv button.on{border-color:var(--accent);background:var(--accent-soft)}
+[id="06-lab-1"] .e61-cal{width:100%;height:auto;display:block;background:var(--card);border:1px solid var(--line);border-radius:8px}
+[id="06-lab-1"] .e61-cal text{fill:var(--muted);font:600 10px var(--f-body)}
+[id="06-lab-1"] .e61-cal .e61-celda{fill:var(--paper);stroke:var(--line);stroke-width:1}
+[id="06-lab-1"] .e61-cal .e61-d{fill:var(--muted)}
+[id="06-lab-1"] .e61-cal .e61-c0{fill:var(--muted)}
+[id="06-lab-1"] .e61-cal .e61-c1{fill:var(--accent)}
+[id="06-lab-1"] .e61-cal .e61-c2{fill:var(--warm)}
+[id="06-lab-1"] .e61-cal .e61-c3{fill:var(--good)}
+[id="06-lab-1"] .e61-cal circle.hl{stroke:var(--ink);stroke-width:2}
+[id="06-lab-1"] .e61-cal circle.dim{opacity:.25}
+[id="06-lab-1"] .e61-leyenda{display:flex;flex-wrap:wrap;gap:4px 14px;font:500 .82rem var(--f-body);color:var(--muted);margin-top:4px}
+[id="06-lab-1"] .e61-leyenda i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+[id="06-lab-1"] .e61-inf{display:grid;gap:6px}
+[id="06-lab-1"] .e61-inf button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;text-align:left;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:500 .9rem var(--f-body);cursor:pointer}
+[id="06-lab-1"] .e61-inf button.bloq{opacity:.55;cursor:default;border-style:dashed}
+[id="06-lab-1"] .e61-inf button.on{border-color:var(--warm);background:var(--warm-soft)}
+[id="06-lab-1"] .e61-inf small{grid-column:1/3;color:var(--muted);font:400 .82rem var(--f-body)}
+[id="06-lab-1"] .e61-inf em{font:700 .72rem var(--f-display);font-style:normal;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+[id="06-lab-1"] .e61-barras{display:grid;gap:8px}
+[id="06-lab-1"] .e61-b{display:grid;grid-template-columns:minmax(120px,210px) minmax(0,1fr) 92px;gap:8px;align-items:center;font:500 .85rem var(--f-body)}
+[id="06-lab-1"] .e61-pista{height:14px;border-radius:7px;background:var(--paper);border:1px solid var(--line);overflow:hidden}
+[id="06-lab-1"] .e61-pista i{display:block;height:100%;transition:width .25s}
+[id="06-lab-1"] .e61-b em{font:700 .8rem var(--f-display);font-style:normal;text-align:right}
+[id="06-lab-1"] .e61-tabla{max-height:190px;overflow:auto;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+[id="06-lab-1"] .e61-tabla table{border-collapse:collapse;width:100%;font:400 .8rem var(--f-body)}
+[id="06-lab-1"] .e61-tabla th,[id="06-lab-1"] .e61-tabla td{padding:3px 8px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+[id="06-lab-1"] .e61-tabla th{position:sticky;top:0;background:var(--paper);font-weight:700}
+[id="06-lab-1"] .e61-tabla tr.hl td{background:var(--warm-soft)}
+[id="06-lab-1"] .e61-marcos{display:grid;gap:3px;font:400 .86rem var(--f-body);color:var(--ink);margin:4px 0 0;padding:0;list-style:none}
+[id="06-lab-1"] .e61-marcos b{font-family:var(--f-display)}
+@media (max-width:620px){[id="06-lab-1"] .e61-niv{grid-template-columns:repeat(2,minmax(0,1fr))}[id="06-lab-1"] .e61-b{grid-template-columns:minmax(0,1fr) 80px}[id="06-lab-1"] .e61-pista{grid-column:1/3;order:3}}
+@media (prefers-reduced-motion:reduce){[id="06-lab-1"] .e61-pista i{transition:none}}
+</style>
+<div class="e61-sub">1. Elige qué datos guarda la empresa (o qué datos se filtran): nunca el contenido de los pedidos</div>
+<div class="e61-niv" id="e61-niv" role="group" aria-label="Capas de metadatos"></div>
+<div class="e61-sub">2. El mes de Pilar Ugarte, noviembre de 2026 (simulado con semilla)</div>
+<svg class="e61-cal" id="e61-cal" viewBox="0 0 760 330" role="img" aria-label="Calendario de noviembre de 2026 con un punto por cada pedido de Pilar; la posición horizontal dentro de cada día es la hora del pedido."></svg>
+<div class="e61-leyenda" id="e61-ley"></div>
+<div class="e61-sub">3. Lo que se puede inferir (pulsa una para ver su evidencia)</div>
+<div class="e61-inf" id="e61-inf"></div>
+<div class="e61-sub">4. A quién afecta</div>
+<div class="e61-barras" id="e61-bar"></div>
+<div class="readout texto" id="e61-out" aria-live="polite"></div>
+<div class="e61-sub">Cómo lo ven los cinco marcos del capítulo 2, con la capa elegida</div>
+<ul class="e61-marcos" id="e61-marcos"></ul>
+<div class="e61-sub">Los pedidos (solo las columnas de la capa elegida)</div>
+<div class="e61-tabla" id="e61-tabla" tabindex="0" aria-label="Tabla de pedidos"></div>
+<div class="btns">
+  <button type="button" id="e61-rei">Reiniciar</button>
+</div>
+<p class="hint">Los pedidos de Pilar son inventados con una semilla fija (mulberry32, 2026): por omisión salen siempre los mismos. Las «personas con el mismo patrón» parten de los 900.000 usuarios activos al mes y aplican fracciones supuestas e independientes: 30 % piden almuerzo en días laborales (270.000); vive en Los Cedros 11 %, trabaja en Centro 30 %, pide en casa los viernes 20 % y tuvo tres días seguidos sin pedido a Centro 0,5 % (9 personas); pide comida de ese tipo 40 % (4) y suele pedir para dos 50 % (2). Es una ilustración, no una medición. Cada inferencia es una hipótesis: puede estar equivocada.</p></div><div class="prose"><p>Hay tres lecciones. La primera: <b>una inferencia no es un hecho</b>. Tres días sin pedidos a Centro pueden ser una enfermedad, un viaje o un permiso; si la empresa (o un tercero) la trata como hecho, puede equivocarse y dañar a alguien. La segunda: <b>quitar el nombre no anonimiza</b>. Casa más oficina más horario es un patrón casi único: con un solo dato externo (una foto, una dirección conocida) se reidentifica. Otro estudio, de 2013 (De Montjoye y otros, <i>Scientific Reports</i>), mostró que cuatro puntos de ubicación con su hora bastaban para identificar de forma única al 95 % de 1,5 millones de personas en un conjunto de datos de móviles. La tercera: <b>el dato más inocente de un pedido puede ser el más sensible</b>. La categoría del restaurante abre inferencias sobre dieta, religión o salud sin que nadie las pidiera.</p></div><div class="practica"><div class="practica-title"><span class="tag">En la terminal</span><h3>Mira lo que revelan los metadatos de un repositorio público</h3></div><p>Cada <i>commit</i> de Git (un cambio guardado en el historial de un <i>repositorio</i>, la carpeta de un proyecto con todas sus versiones) guarda una hora local y una zona horaria, sin que nadie lo pida. Con el historial de <code>left-pad</code> (público y pequeño, del capítulo 5) verás horarios y zonas de sus autores, sin leer una sola línea de código. Necesitas <code>git</code> y Python 3. Guarda el programa como <code>horario.py</code>.</p><div class="cmds"><div class="cmd-panel" data-so="win mac linux"><div class="cmd-l"><code>git clone --filter=blob:none --no-checkout https://github.com/left-pad/left-pad.git left-pad-meta</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>cd left-pad-meta</code><button type="button" class="copiar">Copiar</button></div></div></div><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">import subprocess</span>
+<span class="ln">from collections import Counter</span>
+<span class="ln">from datetime import datetime</span>
+<span class="ln"></span>
+<span class="ln">salida = subprocess.run(["git", "log", "--format=%ad", "--date=iso"], capture_output=True, text=True, encoding="utf-8").stdout</span>
+<span class="ln">fechas = [datetime.fromisoformat(l[:19]) for l in salida.split("\n") if l]</span>
+<span class="ln">horas = Counter(f.hour for f in fechas)</span>
+<span class="ln">dias = Counter("lun mar mié jue vie sáb dom".split()[f.weekday()] for f in fechas)</span>
+<span class="ln">zonas = Counter(l[-5:] for l in salida.split("\n") if l)</span>
+<span class="ln">print(len(fechas), "commits")</span>
+<span class="ln">for h in range(24):</span>
+<span class="ln">    print(f"{h:02d} h {'#' * horas[h]}")</span>
+<span class="ln">print("por día:", dict(dias))</span>
+<span class="ln">print("zonas horarias:", dict(zonas))</span></code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><p class="cmd-nota">Windows (PowerShell)</p><div class="cmd-l"><code>python horario.py</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>python3 horario.py</code><button type="button" class="copiar">Copiar</button></div></div></div><ol class="steps"><li><span>Ejecuta el programa dentro de la carpeta clonada y mira las horas con más commits.</span></li><li><span>Mira las zonas horarias: cuántas hay y qué dicen de dónde vive la gente.</span></li><li><span>Repite con un repositorio propio (uno de tus proyectos), y piensa qué diría de tu rutina.</span></li></ol><p><b>Qué observar:</b> sin leer código, el historial muestra cuándo trabaja cada persona (noches, fines de semana) y en qué zonas horarias, y esto con datos que el propio repositorio publica. Piensa cuántos de esos datos aceptaste publicar sin saberlo. Cada commit es público; el flujo no es el que el autor imaginaba cuando escribió el código.</p></div></section>
+<section><h2>Vigilancia estatal: las revelaciones de Snowden (2013)</h2><div class="prose"><p>La vigilancia no es solo cosa de empresas. El 5 de junio de 2013 el diario <i>The Guardian</i> publicó una orden secreta de un tribunal estadounidense (el tribunal de la ley FISA, <i>Foreign Intelligence Surveillance Act</i>, de vigilancia de inteligencia extranjera) que obligaba a una operadora telefónica, Verizon, a entregar a la Agencia de Seguridad Nacional (NSA) <b>todos</b> los registros de llamadas de sus clientes, de forma continua: números, horas y duraciones, no el contenido. Al día siguiente, <i>The Washington Post</i> y <i>The Guardian</i> informaron sobre otro programa, PRISM (nombre en clave), por el que la agencia recibía comunicaciones de usuarios extranjeros desde servidores de grandes empresas de Internet. La fuente de los documentos era Edward Snowden, entonces contratista de la agencia, que se identificó el 9 de junio.</p><p>Lo que se sabe y lo que se discutió merece contarse con las dos caras:</p><ul><li><b>La postura del gobierno y de varios exfuncionarios:</b> los programas estaban autorizados por leyes (la sección 215 de la ley Patriot (<i>USA PATRIOT Act</i>, ley antiterrorista de 2001) para los registros telefónicos; la sección 702 de la ley FISA para el extranjero), por un tribunal y por el Congreso, y eran herramientas para prevenir atentados. Snowden, además, fue acusado en junio de 2013 de violar la ley de espionaje y de robar propiedad del gobierno, y vive en Rusia desde entonces.</li><li><b>La postura de sus críticos:</b> el programa de registros telefónicos reunía datos de casi todas las personas, sin sospecha individual, y su interpretación de la ley era secreta. Para ellos Snowden es un denunciante (<i>whistleblower</i>) que reveló lo que el público debía saber.</li><li><b>Lo que decidieron después otras instancias:</b> en mayo de 2015 un tribunal de apelaciones federal (en <i>ACLU contra Clapper</i>) dijo que la sección 215 no autorizaba la recolección masiva de registros; el 2 de junio de 2015 el Congreso aprobó la ley USA Freedom, que puso fin a la recolección masiva y dejó los registros en poder de las operadoras, consultables caso por caso con autorización judicial. Un informe del Consejo de Supervisión de Privacidad y Libertades Civiles (un organismo federal independiente) concluyó que el programa de registros telefónicos aportó poco valor propio en la lucha antiterrorista.</li></ul></div><figure class="fig fig-flujo" id="06-diagrama-4"><div class="lienzo"><svg viewBox="0 0 920 350" style="min-width:760px" role="img" aria-label="Línea de tiempo del caso Snowden y la recolección de metadatos telefónicos en Estados Unidos. Antes de 2013, la Agencia de Seguridad Nacional recolecta en secreto registros de llamadas con base en la sección 215 de la ley Patriot. El 5 de junio de 2013 The Guardian publica la primera orden judicial secreta contra una operadora, y días después The Washington Post y The Guardian publican el programa PRISM. En mayo de 2015 un tribunal de apelaciones dice que la sección 215 no autorizaba la recolección masiva. El 2 de junio de 2015 se aprueba la ley USA Freedom, que termina la recolección masiva y deja los registros con las operadoras, con acceso caso por caso." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e06d-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e06d-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e06d-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e06d-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e06d-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="e06d-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e06d-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">SNOWDEN Y LOS METADATOS: DE LA REVELACIÓN A LA LEY</text>
+<path d="M40 120L880 120" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e06d-m)"/>
+<circle cx="130" cy="120" r="6" class="caja"/>
+<text x="130" y="100" class="t t-s t-b" text-anchor="middle">Hasta 2013</text>
+<rect x="40" y="150" width="195" height="130" rx="8" class="c-fis" style="fill-opacity:0.6"/>
+<text x="52" y="172" class="t t-s t-b" text-anchor="start">Recolección en secreto</text>
+<text x="52" y="191" class="t t-s" text-anchor="start">La NSA reúne registros de</text>
+<text x="52" y="206" class="t t-s" text-anchor="start">llamadas bajo la sección 215</text>
+<text x="52" y="221" class="t t-s" text-anchor="start">de la ley Patriot.</text>
+<circle cx="345" cy="120" r="6" class="caja"/>
+<text x="345" y="100" class="t t-s t-b" text-anchor="middle">5 jun. 2013</text>
+<rect x="255" y="150" width="195" height="130" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="267" y="172" class="t t-s t-b" text-anchor="start">Primera revelación</text>
+<text x="267" y="191" class="t t-s" text-anchor="start">The Guardian publica una</text>
+<text x="267" y="206" class="t t-s" text-anchor="start">orden judicial secreta para</text>
+<text x="267" y="221" class="t t-s" text-anchor="start">que una operadora entregue</text>
+<text x="267" y="236" class="t t-s" text-anchor="start">sus registros.</text>
+<circle cx="560" cy="120" r="6" class="caja"/>
+<text x="560" y="100" class="t t-s t-b" text-anchor="middle">7 may. 2015</text>
+<rect x="470" y="150" width="195" height="130" rx="8" class="c-tra" style="fill-opacity:0.6"/>
+<text x="482" y="172" class="t t-s t-b" text-anchor="start">Un tribunal lo cuestiona</text>
+<text x="482" y="191" class="t t-s" text-anchor="start">Un tribunal de apelaciones</text>
+<text x="482" y="206" class="t t-s" text-anchor="start">(ACLU contra Clapper) dice</text>
+<text x="482" y="221" class="t t-s" text-anchor="start">que la sección 215 no</text>
+<text x="482" y="236" class="t t-s" text-anchor="start">autorizaba la recolección</text>
+<text x="482" y="251" class="t t-s" text-anchor="start">masiva.</text>
+<circle cx="775" cy="120" r="6" class="caja"/>
+<text x="775" y="100" class="t t-s t-b" text-anchor="middle">2 jun. 2015</text>
+<rect x="685" y="150" width="195" height="130" rx="8" class="c-enl" style="fill-opacity:0.6"/>
+<text x="697" y="172" class="t t-s t-b" text-anchor="start">Ley USA Freedom</text>
+<text x="697" y="191" class="t t-s" text-anchor="start">Termina la recolección</text>
+<text x="697" y="206" class="t t-s" text-anchor="start">masiva; las operadoras</text>
+<text x="697" y="221" class="t t-s" text-anchor="start">conservan los registros y se</text>
+<text x="697" y="236" class="t t-s" text-anchor="start">consultan caso por caso.</text>
+<text x="20" y="312" class="t t-s" text-anchor="start">Un informe posterior del Consejo de Supervisión de Privacidad y Libertades Civiles halló un valor «limitado» del programa.</text>
+<text x="20" y="334" class="t t-xs t-m" text-anchor="start">El gobierno defendía el programa; sus críticos, la privacidad: el capítulo cuenta las dos posturas.</text>
+</svg></div><figcaption><b>Snowden y los metadatos: de la revelación a la ley.</b> Hasta 2013, la NSA reúne registros de llamadas en secreto; el 5 de junio de 2013 <i>The Guardian</i> publica la primera orden; el 7 de mayo de 2015 un tribunal de apelaciones dice que la sección 215 no autorizaba la recolección masiva; el 2 de junio de 2015 la ley USA Freedom la termina. Un informe posterior halló un valor limitado del programa.</figcaption></figure><div class="prose"><p>Hay tres cosas que importan para el desarrollo de software. La primera: la vigilancia masiva de metadatos fue posible porque las <b>empresas ya los tenían</b>: una operadora no necesita instalar nada para entregar sus registros. Quien guarda un dato queda como posible fuente para otro. La segunda: lo que se supo de PRISM y de otros programas llevó a muchas empresas de Internet a <b>cifrar de extremo a extremo</b> lo que antes iba en claro entre sus propios centros de datos y a publicar informes de transparencia sobre las solicitudes de las autoridades. La tercera, ética: el caso Snowden es un caso de <b>denuncia</b> con un costo personal enorme, y el curso lo retoma en el capítulo 3, <a href="03-etica-profesional.html">Ética profesional y códigos de conducta</a>, donde se discuten los canales y la protección de quien denuncia. No todos los profesionales juzgan igual lo que hizo; todos coinciden en que plantea una pregunta que ninguna ley responde del todo.</p></div></section>
+<section><h2>Capitalismo de vigilancia: rastreo, perfiles y publicidad dirigida</h2><div class="prose"><p>El segundo vigilante es privado. La profesora Shoshana Zuboff acuñó en 2015 y desarrolló en su libro <i>The Age of Surveillance Capitalism</i> (2019) la expresión <b>capitalismo de vigilancia</b> (<i>surveillance capitalism</i>) para describir una lógica económica: ciertas empresas ofrecen servicios gratuitos, registran el comportamiento de quienes los usan, y extraen de él más datos de los que el servicio necesita, lo que Zuboff llama <b>excedente conductual</b> (<i>behavioral surplus</i>). Con ese excedente construyen modelos que <b>predicen</b> lo que hará cada persona, y venden esas predicciones, en la práctica atención y probabilidad de compra, a anunciantes.</p></div><figure class="fig fig-flujo" id="06-diagrama-5"><div class="lienzo"><svg viewBox="0 0 920 490" style="min-width:760px" role="img" aria-label="El ciclo del capitalismo de vigilancia. Una persona usa un servicio gratuito. El servicio registra su comportamiento, que Shoshana Zuboff llama excedente conductual: más datos de los que el servicio necesita. Con ellos se construye un perfil y se entrena un modelo que predice qué hará. Las predicciones se venden a anunciantes en subastas en milisegundos. El anunciante paga, y el servicio mejora lo que muestra para que la persona permanezca más tiempo y genere más datos. El ciclo se repite." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e06e-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e06e-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e06e-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e06e-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e06e-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="e06e-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e06e-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">EL CICLO DEL CAPITALISMO DE VIGILANCIA (ZUBOFF)</text>
+<rect x="20" y="60" width="200" height="120" rx="8" class="c-fis" style="fill-opacity:0.6"/>
+<text x="32" y="82" class="t t-b" text-anchor="start">1 · Uso gratuito</text>
+<text x="32" y="101" class="t t-s" text-anchor="start">Una persona usa un servicio</text>
+<text x="32" y="116" class="t t-s" text-anchor="start">sin pagar con dinero.</text>
+<rect x="260" y="60" width="200" height="120" rx="8" class="c-tra" style="fill-opacity:0.6"/>
+<text x="272" y="82" class="t t-b" text-anchor="start">2 · Excedente</text>
+<text x="272" y="101" class="t t-s" text-anchor="start">Se registra más de lo que el</text>
+<text x="272" y="116" class="t t-s" text-anchor="start">servicio necesita: clics,</text>
+<text x="272" y="131" class="t t-s" text-anchor="start">tiempos, lugares.</text>
+<rect x="500" y="60" width="200" height="120" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="512" y="82" class="t t-b" text-anchor="start">3 · Perfil</text>
+<text x="512" y="101" class="t t-s" text-anchor="start">Se infiere quién es y qué</text>
+<text x="512" y="116" class="t t-s" text-anchor="start">hará.</text>
+<rect x="740" y="60" width="160" height="120" rx="8" class="c-enl" style="fill-opacity:0.6"/>
+<text x="752" y="82" class="t t-b" text-anchor="start">4 · Subasta</text>
+<text x="752" y="101" class="t t-s" text-anchor="start">Se vende atención, no</text>
+<text x="752" y="116" class="t t-s" text-anchor="start">datos, en</text>
+<text x="752" y="131" class="t t-s" text-anchor="start">milisegundos.</text>
+<path d="M220 120L260 120" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e06e-m)"/>
+<path d="M460 120L500 120" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e06e-m)"/>
+<path d="M700 120L740 120" class="ln " fill="none" style="stroke-width:2" marker-end="url(#e06e-m)"/>
+<rect x="500" y="260" width="400" height="100" rx="8" class="c-apl" style="fill-opacity:0.6"/>
+<text x="512" y="282" class="t t-b" text-anchor="start">5 · Se ajusta lo que se muestra</text>
+<text x="512" y="301" class="t t-s" text-anchor="start">El servicio prueba qué retiene más y más cerca del anuncio,</text>
+<text x="512" y="316" class="t t-s" text-anchor="start">para obtener más tiempo y más datos.</text>
+<path d="M820 180L820 258" class="ln s-warm" fill="none" style="stroke-width:2" marker-end="url(#e06e-w)"/>
+<path d="M500 310L120 310L120 184" class="ln s-warm" fill="none" style="stroke-width:2" marker-end="url(#e06e-w)"/>
+<rect x="20" y="390" width="880" height="80" rx="8" class="caja"/>
+<text x="32" y="412" class="t t-b" text-anchor="start">Dos lecturas</text>
+<text x="32" y="431" class="t t-s" text-anchor="start">Para Zuboff (2019) es una nueva lógica económica; los defensores del modelo señalan que financia servicios que de otro modo costarían. El</text>
+<text x="32" y="446" class="t t-s" text-anchor="start">capítulo da las dos.</text>
+</svg></div><figcaption><b>El ciclo del capitalismo de vigilancia (Zuboff).</b> Uso gratuito de un servicio; excedente conductual (clics, tiempos, lugares); perfil que predice qué hará la persona; subasta de esa atención a anunciantes en milisegundos; y ajuste de lo que se muestra para obtener más tiempo y más datos. El ciclo se repite. Abajo, las dos lecturas: para Zuboff es una nueva lógica económica; los defensores señalan que financia servicios que de otro modo costarían.</figcaption></figure><div class="prose"><p>Técnicamente, funciona así. Una página o una app incluye <b>SDK</b> (<i>software development kit</i>, kit de desarrollo: bibliotecas de terceros) de analítica y de publicidad. Cada uno envía a su proveedor identificadores del dispositivo, eventos de uso y, a veces, ubicación. Cuando alguien abre una página con anuncios, se dispara en milisegundos una <b>subasta en tiempo real</b> (<i>real-time bidding</i>): se envía a decenas de empresas la información del perfil para que ofrezcan por mostrarle un anuncio, y esa información se copia en todas, aunque pierdan. Además existen los <b>corredores de datos</b> (<i>data brokers</i>): empresas que compran y cruzan datos de muchas fuentes y venden perfiles.</p><p>Un caso muy citado es el de <b>Cambridge Analytica</b>. Entre 2013 y 2015 un investigador, Aleksandr Kogan, tenía una aplicación de pruebas de personalidad en Facebook; unas 270.000 personas la instalaron y, como la plataforma entonces dejaba que las apps accedieran también a los datos de los <i>amigos</i> de quien la instalaba, se recogió información de hasta 87 millones de cuentas (la cifra de Facebook), que luego se entregó a la consultora Cambridge Analytica, contra las reglas de la plataforma, y se usó para publicidad política. Se supo en marzo de 2018 por <i>The New York Times</i> y <i>The Observer</i>. En julio de 2019 la Comisión Federal de Comercio de Estados Unidos (FTC, <i>Federal Trade Commission</i>) impuso a Facebook una multa de 5.000 millones de dólares, la mayor por privacidad hasta entonces. Se discute cuánto influyeron en las elecciones, pero el caso muestra que <b>quien instala algo decide por sus amigos</b>, y que el aviso y el consentimiento individual no protegen cuando el dato es colectivo.</p><p>Las defensas del modelo tienen peso: la publicidad financia servicios que millones de personas usan sin pagar, y la evidencia sobre cuánto <i>mejora</i> la segmentación fina es más discutida de lo que parece. Hay además respuestas técnicas: Apple introdujo en abril de 2021 la transparencia de rastreo en apps (<i>App Tracking Transparency</i>), que pide permiso para rastrear entre aplicaciones; los navegadores bloquean las <i>cookies</i> de terceros (archivos con que un sitio recuerda a quien lo visita); Google publica una sección de seguridad de datos de cada app. Ninguna es neutral: cada plataforma decide qué se permite (el capítulo 7 lo trata).</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Cuenta quién recibe una petición mientras lees una noticia</h3></div><p>Abre las herramientas del navegador (tecla F12, o clic derecho y «Inspeccionar») en la pestaña <b>Red</b> (<i>Network</i>) y recarga un sitio de noticias que leas, con la caché desactivada y esperando unos 20 segundos. No hace falta registro ni instalar nada; solo se mira.</p><ol class="steps"><li><span>Marca «Deshabilitar caché», recarga y deja que termine de cargar.</span></li><li><span>Marca la casilla de <b>solicitudes de terceros</b> (<i>3rd-party requests</i>) en el filtro, añade la columna <b>Dominio</b> (clic derecho en el encabezado de la tabla) y cuenta cuántos dominios distintos recibieron una petición.</span></li><li><span>Elige tres dominios que no conozcas y busca a qué empresa pertenecen (por ejemplo, con una búsqueda del nombre del dominio).</span></li></ol><p><b>Qué observar:</b> en un sitio de noticias típico verás decenas de dominios de terceros (analítica, publicidad, redes sociales, fuentes) mientras lees. Cada uno es un flujo de información con receptor, tipo y principio propios. Pregúntate cuáles esperabas y para cuáles el sitio te pidió algo. El número cambia con el sitio, el país y los bloqueadores que uses; anota los tuyos.</p></div><div class="prose"><p>En Reparto Ejemplo, las apps de clientes y de repartidores incluyen SDK de analítica, mapas y mensajería; cada uno es una decisión. Una buena práctica es mantener una <b>lista de SDK</b> con qué datos envía cada uno, a quién y por qué.</p></div></section>
+<section><h2>Las guerras del cifrado: ¿una puerta trasera solo para los buenos?</h2><div class="prose"><p>El <b>cifrado</b> (<i>encryption</i>) convierte un mensaje en algo ilegible salvo para quien tiene la llave; en el <b>cifrado de extremo a extremo</b> (<i>end-to-end encryption</i>, E2EE) solo los dos extremos de la conversación tienen las llaves, y ni siquiera la empresa que lleva los mensajes puede leerlos. Cómo funciona se explica en <a href="https://aaramirez.github.io/proteccion-de-datos/03-que-es-cifrar.html" target="_blank" rel="noopener">Protección de datos</a>. Aquí importa el debate que genera, llamado a veces <b>las guerras del cifrado</b> (<i>the crypto wars</i>).</p><p><b>Primera ronda, años noventa.</b> El gobierno de Estados Unidos trató el cifrado fuerte como un arma: limitó su exportación. En 1993 propuso el <b>chip Clipper</b>, un dispositivo de cifrado con un <b>depósito de llaves</b> (<i>key escrow</i>): una copia de cada llave guardada por el gobierno. En 1994 el investigador Matt Blaze encontró una falla en el diseño, y la propuesta se abandonó. Mientras tanto, Phil Zimmermann publicó PGP (<i>Pretty Good Privacy</i>), un programa gratuito de cifrado para correo, y los tribunales empezaron a tratar el código como expresión.</p><p><b>Hoy.</b> El cifrado de extremo a extremo está en mensajería de uso masivo y en los teléfonos. Tras el atentado de San Bernardino (California) de diciembre de 2015, la policía federal (FBI, <i>Federal Bureau of Investigation</i>) obtuvo el 16 de febrero de 2016 una orden judicial que pedía a Apple ayudar a desbloquear el teléfono de uno de los atacantes; Apple se negó, con una carta pública de su director ejecutivo, y el 28 de marzo el gobierno retiró el pedido tras abrir el teléfono con la ayuda de un tercero. Las autoridades hablan de «quedarse a oscuras» (<i>going dark</i>) frente a investigaciones de abuso infantil y de terrorismo. Los especialistas en seguridad responden con un argumento técnico: <b>no se puede construir un acceso que solo use el bueno</b>.</p><p>El argumento tiene respaldo histórico:</p><ul><li><b>Dual_EC_DRBG.</b> Un generador de números aleatorios que el instituto de normas de Estados Unidos (NIST, <i>National Institute of Standards and Technology</i>) estandarizó en 2006 tenía constantes que permitían, a quien conociera cierta relación secreta, predecir sus salidas. Documentos de Snowden, publicados en 2013, indicaron que la NSA había influido en el diseño; el estándar se retiró entre 2014 y 2015. Años después, en 2015, la empresa de redes Juniper reveló que algunos de sus cortafuegos usaban ese generador y que un tercero desconocido había alterado las constantes: una puerta pensada para uno la usó otro.</li><li><b>Informe «Keys Under Doormats» (2015).</b> Un grupo de criptógrafos e ingenieros de seguridad (Abelson y otros, del MIT) concluyó que exigir acceso excepcional a las comunicaciones cifradas aumentaría la complejidad, crearía nuevos blancos y no podría limitarse a los «buenos».</li><li><b>Salt Typhoon (2024).</b> En el otoño de 2024 funcionarios de Estados Unidos reconocieron que un grupo de intrusos, al que atribuyen origen chino, había comprometido a varias operadoras, incluidos sistemas usados para atender interceptaciones legales ordenadas por jueces (los de la ley CALEA, <i>Communications Assistance for Law Enforcement Act</i>). Es decir, el acceso construido para los buenos fue la puerta de entrada.</li></ul></div><figure class="fig fig-comparacion" id="06-diagrama-6"><div class="lienzo"><svg viewBox="0 0 920 470" style="min-width:760px" role="img" aria-label="La puerta trasera «solo para los buenos». A la izquierda, un mensaje cifrado de extremo a extremo entre Ana y Beto: solo ellos pueden leerlo. A la derecha, la misma comunicación con una llave de acceso excepcional para las autoridades: la llave existe en un almacén y entonces también puede ser alcanzada por criminales que lo vulneren, por un empleado corrupto o por otro gobierno. Ejemplos citados: el algoritmo Dual_EC_DRBG, con una posible puerta trasera, y en 2024 la intrusión de Salt Typhoon en los sistemas de interceptación legal de operadoras de Estados Unidos." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e06f-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e06f-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="e06f-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e06f-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e06f-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker><marker id="e06f-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e06f-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">UNA PUERTA SOLO PARA LOS BUENOS: ¿EXISTE?</text>
+<rect x="20" y="50" width="420" height="250" rx="8" class="c-fis" style="fill-opacity:0.6"/>
+<text x="32" y="72" class="t t-b" text-anchor="start">Cifrado de extremo a extremo</text>
+<rect x="40" y="100" width="90" height="60" rx="8" class="c-tra" style="fill-opacity:0.6"/>
+<text x="85.0" y="122" class="t t-b" text-anchor="middle">Ana</text>
+<rect x="330" y="100" width="90" height="60" rx="8" class="c-tra" style="fill-opacity:0.6"/>
+<text x="375.0" y="122" class="t t-b" text-anchor="middle">Beto</text>
+<path d="M130 130L328 130" class="ln s-fis" fill="none" style="stroke-width:2" marker-end="url(#e06f-fis)"/>
+<text x="230" y="122" class="t t-xs t-m" text-anchor="middle">mensaje cifrado</text>
+<text x="40" y="200" class="t t-s" text-anchor="start">Solo Ana y Beto tienen las llaves. Si un tercero roba el</text>
+<text x="40" y="215" class="t t-s" text-anchor="start">mensaje, no lo puede leer. La autoridad tampoco, ni con una</text>
+<text x="40" y="230" class="t t-s" text-anchor="start">orden.</text>
+<rect x="480" y="50" width="420" height="250" rx="8" class="c-red" style="fill-opacity:0.6"/>
+<text x="492" y="72" class="t t-b" text-anchor="start">Con una llave de acceso excepcional</text>
+<rect x="500" y="100" width="90" height="60" rx="8" class="c-tra" style="fill-opacity:0.6"/>
+<text x="545.0" y="122" class="t t-b" text-anchor="middle">Ana</text>
+<rect x="790" y="100" width="90" height="60" rx="8" class="c-tra" style="fill-opacity:0.6"/>
+<text x="835.0" y="122" class="t t-b" text-anchor="middle">Beto</text>
+<path d="M590 130L788 130" class="ln s-warm" fill="none" style="stroke-width:2" marker-end="url(#e06f-w)"/>
+<rect x="630" y="190" width="130" height="56" rx="8" class="caja"/>
+<text x="695.0" y="212" class="t t-b" text-anchor="middle">Llave extra</text>
+<path d="M690 190L690 134" class="ln s-warm" fill="none" style="stroke-width:2" marker-end="url(#e06f-w)"/>
+<text x="500" y="270" class="t t-s" text-anchor="start">La autoridad puede leer con orden, pero la llave extra es un</text>
+<text x="500" y="285" class="t t-s" text-anchor="start">objetivo para quien la robe, la filtre o la compre.</text>
+<rect x="20" y="330" width="880" height="100" rx="8" class="caja"/>
+<text x="32" y="352" class="t t-b" text-anchor="start">Lo que dicen los dos lados</text>
+<text x="32" y="371" class="t t-s" text-anchor="start">Quienes piden acceso: investigar delitos graves, como abuso infantil o terrorismo, que hoy queda a oscuras. Quienes lo rechazan: los</text>
+<text x="32" y="386" class="t t-s" text-anchor="start">especialistas en seguridad (informe «Keys Under Doormats», 2015) dicen que no se puede construir un acceso que solo use el bueno, y varios</text>
+<text x="32" y="401" class="t t-s" text-anchor="start">casos reales lo respaldan.</text>
+</svg></div><figcaption><b>Una puerta solo para los buenos: ¿existe?</b> A la izquierda, cifrado de extremo a extremo: solo Ana y Beto tienen las llaves. A la derecha, la misma comunicación con una llave extra de acceso excepcional: la autoridad puede leer con orden, pero esa llave es un objetivo para quien la robe, la filtre o la compre. Abajo, lo que dicen los dos lados.</figcaption></figure><div class="prose"><p>La discusión se mueve hoy a la <b>inspección en el dispositivo</b> (<i>client-side scanning</i>): en lugar de abrir el cifrado, el teléfono revisa antes de cifrar si una imagen coincide con una lista de material de abuso infantil. En agosto de 2021 Apple anunció un sistema así para fotos en iCloud; tras críticas de especialistas y de organizaciones de derechos, lo pospuso y en diciembre de 2022 lo abandonó, y anunció cifrado de extremo a extremo para esas fotos. Propuestas similares se debaten en la Unión Europea y en otros países; las leyes cambian rápido y aquí no se asesora. El argumento a favor es proteger a niños; el argumento en contra, que un mecanismo que revisa contenidos en cada teléfono se puede ampliar a otros fines (política, religión, cualquier lista).</p><p><b>¿Hay consenso?</b> Hay uno técnico, entre especialistas: no se conoce una forma de dar acceso excepcional solo a los buenos sin debilitar a todos. No hay uno social: cuánto riesgo aceptar para investigar delitos graves, y quién decide, es un debate político legítimo. Lo que sí es tu terreno profesional: <b>no construir una puerta trasera sin saber quién más podrá usarla</b>, y decir con claridad lo que la ingeniería puede y no puede garantizar.</p></div></section>
+<section><h2>Privacidad desde el diseño en la app de reparto (las leyes y su aplicación están en Protección de datos)</h2><div class="prose"><p>La <b>privacidad desde el diseño</b> (<i>privacy by design</i>) es la idea de que la protección se construye en el sistema desde el principio, no se añade después. La comisionada de privacidad de Ontario, Ann Cavoukian, la formuló en siete principios: ser proactivo y no reactivo; la privacidad como configuración por defecto; incorporada al diseño; funcionalidad completa (suma positiva, no «privacidad o servicio»); seguridad de extremo a extremo; visibilidad y transparencia; y respeto por la persona usuaria. Cómo se aplica y qué exigen las leyes (por ejemplo, la «protección de datos desde el diseño y por defecto») está en <a href="https://aaramirez.github.io/proteccion-de-datos/12-privacidad-desde-el-diseno.html" target="_blank" rel="noopener">Privacidad desde el diseño</a>. Aquí se traduce a decisiones de la app, usando las ideas de este capítulo.</p><p>Hoy la app de repartidores envía la ubicación <b>cada 5 s</b> mientras el repartidor está conectado, y la de clientes solo al pedir. Con los cinco parámetros, estas son decisiones que puedes proponer como desarrolladora del equipo:</p><div class="tbl"><table><thead><tr><th>Decisión</th><th>Qué flujo protege</th><th>Qué pierde</th></tr></thead><tbody><tr><td>Que el repartidor vea la dirección exacta solo mientras el pedido está activo y no después</td><td>Principio de transmisión (la dirección no queda en su teléfono)</td><td>Poder resolver reclamos sin pedir la dirección otra vez</td></tr><tr><td>Guardar el barrio y no la dirección exacta para las recomendaciones</td><td>Tipo de información (menos específico)</td><td>Algo de precisión en recomendaciones</td></tr><tr><td>Quitar de los eventos de analítica la categoría del restaurante y las porciones</td><td>Tipo (las inferencias sensibles)</td><td>Un poco de detalle para el equipo de producto</td></tr><tr><td>Revisar cada SDK y quitar el que envía más de lo necesario</td><td>Receptor (terceros)</td><td>Alguna métrica que daba el SDK</td></tr><tr><td>Registro y revisión de cada consulta de soporte al historial de una persona</td><td>Emisor y principio (el empleado curioso del lab)</td><td>Algo de velocidad en el soporte</td></tr><tr><td>Un panel donde la persona ve y borra su historial y sus ubicaciones</td><td>Control (Westin)</td><td>Datos de entrenamiento y de recomendaciones</td></tr><tr><td>Agregar los pedidos antiguos (por barrio y mes) en lugar de guardarlos uno a uno</td><td>Tipo y principio (el perfil individual desaparece)</td><td>Historial personal para el soporte</td></tr></tbody></table></div><p>Cada fila tiene un costo, y por eso una decisión de diseño es una decisión ética: alguien (producto, negocio, tecnología) acepta perder algo para que otra persona (Pilar) no corra un riesgo. El <i>principio de funcionalidad completa</i> de Cavoukian pide buscar diseños en que no haya que elegir. Cuando sí hay que elegir, el método del capítulo 2 ayuda: hechos, partes afectadas, opciones, marcos y decisión, y dejar por escrito qué se decidió y por qué. Qué plazos y bases legales aplican a cada dato depende del lugar; para el rastreo de ubicación de repartidores y clientes, el capítulo 12, <a href="12-caso-integrador.html">Caso integrador</a>, vuelve con una decisión completa, y la mirada del trabajador (el repartidor cuya ubicación se registra cada 5 s mientras trabaja) está en el capítulo 8, <a href="08-trabajo-y-automatizacion.html">Trabajo, automatización y economía de plataformas</a>.</p></div><div class="ml"><b>En la práctica</b><p><b>Dónde vive esto hoy.</b> Para revisar qué envía una app o una web se usa la pestaña de red de las herramientas del navegador, proxies de inspección como mitmproxy, y listas de bloqueo de rastreadores. Las plataformas móviles exigen declarar los datos recogidos (las «etiquetas de privacidad» de la tienda de Apple y la sección de seguridad de datos de Google Play). Para dar a las personas control sobre sus datos hay paneles de «descarga y borra tu información», y para limitar lo guardado, la agregación y los plazos de retención. La Electronic Frontier Foundation publica guías de autodefensa (<code>ssd.eff.org</code>). Son ejemplos públicos; lo importante es preguntar quién recibe qué y para qué.</p></div></section>
+<section><h2>La idea clave</h2><div class="prose"><p>La privacidad no es esconder algo malo: es que la información circule por los caminos que su contexto permite. Un dato apropiado en un flujo puede ser una violación en otro, y los metadatos (hora, lugar, frecuencia) cuentan una vida sin leer una palabra; quitar el nombre no anonimiza, y una inferencia no es un hecho. La vigilancia viene del Estado (Snowden, 2013) y de las empresas (el excedente conductual y la subasta de atención), y la promesa de una puerta trasera «solo para los buenos» choca con el consenso técnico de que no se puede garantizar. Diseñar con privacidad es elegir qué se guarda, a quién se envía y por cuánto tiempo, y asumir lo que cada elección cuesta. La privacidad depende del contexto: un dato apropiado en un flujo puede ser una violación en otro.</p></div></section>
+<section><h2>Pruébate</h2><div class="quiz"><h3>Pruébate</h3><details><summary>¿Qué diferencia hay entre la teoría del control de Westin y la integridad contextual de Nissenbaum?</summary><p>El control pregunta quién decide sobre los datos de una persona; la integridad contextual pregunta si el flujo respeta las normas del contexto en que el dato se dio, con cinco parámetros (sujeto, emisor, receptor, tipo y principio de transmisión).</p></details><details><summary>Un amigo dice «yo no tengo nada que esconder». Da dos respuestas que no dependan de que él esconda algo malo.</summary><p>Por ejemplo, el efecto inhibidor (se actúa distinto al saberse vigilado), el poder desigual (otros ven tu vida y tú no ves el uso), los errores en los datos y que tus datos hablan también de otras personas.</p></details><details><summary>En el mes de Pilar, tres días laborales sin pedidos a Centro y sopas a casa. ¿Qué infiere un analista y por qué no es un hecho?</summary><p>Que faltó a la oficina, quizá por enfermedad; pero puede ser un viaje, un permiso o un feriado. Una inferencia es una hipótesis y tratarla como hecho puede perjudicar a la persona.</p></details><details><summary>¿Por qué quitar el nombre de un historial de pedidos no lo anonimiza?</summary><p>Porque combinaciones como casa y oficina más horario describen un patrón casi único, y con un solo dato externo se reidentifica a la persona.</p></details><details><summary>Cambia un parámetro del flujo «el repartidor ve la dirección para entregar» para que viole la norma, y nombra el parámetro.</summary><p>Por ejemplo, el principio: que el repartidor la conserve semanas después; o el receptor: que la reciba una aseguradora.</p></details><details><summary>¿Qué consenso técnico existe sobre las «puertas traseras solo para los buenos» y qué sigue siendo una discusión política?</summary><p>El consenso técnico es que no se conoce una forma de dar acceso excepcional que no debilite a todos (Dual_EC_DRBG, Juniper, «Keys Under Doormats», Salt Typhoon); cuánto riesgo aceptar para investigar delitos graves es una decisión social abierta.</p></details></div></section>
+<section><h2>Para investigar</h2><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Qué es la privacidad diferencial y cómo permite publicar estadísticas sin revelar a individuos?<small>Pista: busca «differential privacy epsilon Dwork».</small></li><li>¿Qué es k-anonimato y por qué falló en el caso de los datos de búsqueda publicados por AOL en 2006?<small>Pista: busca «k-anonymity AOL search data release 2006».</small></li><li>¿Cómo funciona el protocolo Signal y qué es el secreto hacia adelante?<small>Pista: busca «Signal protocol double ratchet forward secrecy».</small></li><li>¿Qué es una prueba de conocimiento cero (<i>zero-knowledge proof</i>) y cómo permitiría verificar un dato, como ser mayor de edad, sin entregarlo?<small>Pista: busca «zero-knowledge proof age verification».</small></li><li>¿Qué campos trae una oferta (<i>bid request</i>) del protocolo OpenRTB y cuáles de ellos identifican a la persona?<small>Pista: busca «OpenRTB bid request fields device user».</small></li><li>¿Qué es la huella del navegador (<i>browser fingerprinting</i>) y en qué se diferencia de las cookies?<small>Pista: busca «browser fingerprinting vs cookies».</small></li></ol></div></section>
+<section><h2>Para saber más</h2><div class="vids"><span>Para saber más</span><a class="vid" href="https://en.wikipedia.org/wiki/The_Right_to_Privacy_(article%29" target="_blank" rel="noopener">Wikipedia, «The Right to Privacy» (Warren y Brandeis, 1890) <small>el origen de «estar a solas», en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Contextual_integrity" target="_blank" rel="noopener">Wikipedia, «Contextual integrity» <small>la teoría de Nissenbaum y sus cinco parámetros, en inglés</small></a><a class="vid" href="https://www.nature.com/articles/srep01376" target="_blank" rel="noopener">De Montjoye y otros, «Unique in the Crowd» (<i>Scientific Reports</i>, 2013) <small>los cuatro puntos que identifican al 95 %, en inglés</small></a><a class="vid" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4878528" target="_blank" rel="noopener">Mayer, Mutchler y Mitchell, «Evaluating the privacy properties of telephone metadata» (PNAS, 2016) <small>el estudio de Stanford, en inglés</small></a><a class="vid" href="https://www.theguardian.com/world/2013/jun/06/nsa-phone-records-verizon-court-order" target="_blank" rel="noopener">The Guardian, «NSA collecting phone records of millions of Verizon customers daily» (6 jun. 2013) <small>la primera revelación, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/ACLU_v._Clapper" target="_blank" rel="noopener">Wikipedia, «ACLU v. Clapper» <small>la sentencia de 2015 sobre la recolección masiva, en inglés</small></a><a class="vid" href="https://dspace.mit.edu/handle/1721.1/97690" target="_blank" rel="noopener">Abelson y otros, «Keys Under Doormats» (2015) <small>el informe sobre el acceso excepcional, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Surveillance_capitalism" target="_blank" rel="noopener">Wikipedia, «Surveillance capitalism» <small>el concepto de Zuboff y sus críticas, en inglés</small></a><a class="vid" href="https://ssd.eff.org/" target="_blank" rel="noopener">Electronic Frontier Foundation, Surveillance Self-Defense <small>guías prácticas para proteger la privacidad, en inglés</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function () {
+  var raiz = document.querySelector('[id="06-lab-2"]');
+  var $ = function (id) { return raiz.querySelector('#e62-' + id); };
+  var NOMBRES = ['Sujeto', 'Emisor', 'Receptor', 'Tipo de información', 'Principio de transmisión'];
+  var BASE = ['Pilar', 'La app', 'El repartidor asignado', 'Su dirección', 'Solo hasta terminar la entrega'];
+  var F = [
+    { t: 'El repartidor asignado ve la dirección de Pilar para entregar su pedido.', corto: 'Repartidor', par: BASE, cambia: [], v: 'ok',
+      por: 'Es la norma misma: el dato viaja a quien lo necesita, para lo que se pidió y hasta que termina.',
+      cons: 'El consentimiento no es lo que lo hace apropiado: lo es el propósito. Aun sin términos, Pilar espera que el repartidor sepa su dirección.',
+      m: ['El beneficio es claro y el daño, mínimo.', 'Cumple el deber de usar el dato para el fin pedido.', 'Es lo que haría una empresa discreta.', 'Pilar lo aceptaría desde el velo: sin esto no hay entrega.', 'Cuida la relación de confianza entre las tres partes.'] },
+    { t: 'La app le recomienda a Pilar restaurantes según su historial de pedidos.', corto: 'La app a Pilar', par: ['Pilar', 'La app', 'Pilar misma', 'Su historial', 'Para mejorar su experiencia'], cambia: [3, 4], v: 'dep',
+      por: 'Cambia el tipo (el historial y no solo la dirección) y el principio (más allá de la entrega), pero el dato vuelve a su sujeto. Muchas personas lo esperan; otras no. Depende de si se puede apagar y de qué más se hace con el perfil.',
+      cons: 'Pesa más cuando hay un aviso claro y una forma fácil de desactivar; un «acepto» enterrado en los términos no lo resuelve.',
+      m: ['Útil para Pilar y para la empresa; el riesgo crece si el perfil se reusa para otros fines.', 'Permite el uso si ella conoce el fin y puede negarse.', 'Una empresa justa pregunta antes de perfilar.', 'Pilar lo aceptaría si puede apagarlo.', 'Importa a quién le toca decidir: a ella, no a la app.'] },
+    { t: 'La empresa vende el historial de pedidos (horas y barrios) a una aseguradora de salud, que ajusta las primas.', corto: 'Aseguradora', par: ['Pilar', 'La empresa', 'Una aseguradora', 'Su historial de pedidos', 'Venta, sin límite de uso'], cambia: [2, 3, 4], v: 'mal',
+      por: 'Cambian tres parámetros: el receptor (otro contexto, el de los seguros), el tipo (un historial que revela hábitos y quizá salud) y el principio (se vende y se reusa). Es la clásica fuga entre contextos.',
+      cons: 'Un consentimiento escondido en los términos no cambia la violación: las normas del contexto de reparto no incluyen decidir primas de seguros. Y en muchos países la ley exigiría más que eso.',
+      m: ['El daño probable a quien paga más supera el ingreso de la empresa.', 'Usa a Pilar solo como medio para un negocio ajeno.', 'Falta de integridad: venderse lo que se promete cuidar.', 'Nadie lo elegiría sin saber si sería quien paga la prima.', 'Daña la relación de confianza y hiere más a quien ya es vulnerable.'] },
+    { t: 'Un empleado de soporte abre el historial de una vecina «para ver qué pide».', corto: 'Empleado curioso', par: ['Pilar', 'Un empleado, por su cuenta', 'El mismo empleado', 'Su historial', 'Sin motivo de trabajo'], cambia: [1, 2, 4], v: 'mal',
+      por: 'El dato no salió de la empresa, pero el flujo rompe la norma: el emisor actúa por cuenta propia y no hay un motivo de trabajo. La respuesta técnica es el control de acceso y el registro de consultas.',
+      cons: 'El consentimiento de Pilar a la empresa no incluye la curiosidad de un empleado: el principio de transmisión no se cumple.',
+      m: ['Pequeño daño individual y gran daño a la confianza si se sabe.', 'Rompe el deber de usar el acceso solo para el trabajo.', 'Es el caso típico de falta de integridad y de curiosidad indebida.', 'Nadie aceptaría detrás del velo que cualquiera mire su historial.', 'Falla el cuidado que la empresa debe a quien le confía su vida cotidiana.'] },
+    { t: 'La empresa entrega el historial de un usuario a la policía, con una orden judicial por un delito concreto.', corto: 'Policía con orden', par: ['El usuario', 'La empresa', 'La policía', 'Su historial', 'Una orden judicial, por un delito concreto'], cambia: [2, 4], v: 'dep',
+      por: 'El receptor y el principio cambian, pero la sociedad ha creado un contexto con sus propias normas (la orden judicial, la proporcionalidad, el control). Muchos lo consideran apropiado, con salvaguardas; otros temen que se abuse. Las leyes de cada país fijan los límites.',
+      cons: 'Aquí el consentimiento es casi irrelevante: lo que cuenta es el procedimiento legal y si el pedido es proporcionado. La empresa puede decidir cuánto revisa la orden y cuánto informa al usuario.',
+      m: ['Puede evitar daños mayores; el riesgo es el abuso.', 'Deber de cumplir la ley, con deber de no entregar de más.', 'Una empresa íntegra exige la orden y entrega lo mínimo.', 'Aceptable detrás del velo si hay control judicial.', 'Pide proteger a quien podría ser perseguido injustamente.'] },
+    { t: 'Un repartidor guarda la dirección de una clienta y le escribe por su cuenta semanas después.', corto: 'Repartidor, después', par: ['Pilar', 'La app', 'El repartidor asignado', 'Su dirección', 'Más allá de la entrega'], cambia: [4], v: 'mal',
+      por: 'Receptor, emisor y tipo son los de la norma; cambia solo el principio: la entrega terminó y el dato se conserva. Un solo parámetro basta para romper el flujo, y es lo que motiva ocultar la dirección tras el pedido.',
+      cons: 'Pilar aceptó que el repartidor la conociera para entregar, no que la conserve: el consentimiento tiene el alcance del propósito.',
+      m: ['El daño posible (acoso) es grande frente al ahorro de borrar.', 'Rompe el deber del repartidor de usar el dato solo para la entrega.', 'Aprovecharse de un acceso temporal es lo opuesto de la virtud.', 'Nadie lo aceptaría si pudiera ser la clienta.', 'Falla el cuidado hacia una persona que quedó a merced de un desconocido.'] }
+  ];
+  var resp = [], reveal = [];
+  var ETQ = { ok: 'Respeta la norma', mal: 'Viola la norma', dep: 'Depende' };
+  var POS = [[380, 40], [640, 110], [640, 215], [380, 262], [120, 215], [120, 110]];
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function pintarRed() {
+    var h = '';
+    F.forEach(function (f, i) {
+      var cl = resp[i] ? (f.v === 'ok' ? 'ok' : f.v === 'mal' ? 'mal' : 'dep') : '';
+      h += '<line class="' + cl + '" x1="380" y1="150" x2="' + POS[i][0] + '" y2="' + POS[i][1] + '"/>';
+    });
+    h += '<rect class="e62-centro" x="320" y="128" width="120" height="44" rx="10"/><text x="380" y="148" text-anchor="middle">Pilar</text><text x="380" y="162" text-anchor="middle" style="font-weight:400">sus pedidos</text>';
+    F.forEach(function (f, i) {
+      h += '<rect class="e62-n" x="' + (POS[i][0] - 62) + '" y="' + (POS[i][1] - 15) + '" width="124" height="30" rx="8"/><text x="' + POS[i][0] + '" y="' + (POS[i][1] + 4) + '" text-anchor="middle">' + esc(f.corto) + '</text>';
+    });
+    $('red').innerHTML = h;
+  }
+  function tarjeta(f, i) {
+    var d = document.createElement('div');
+    var r = resp[i];
+    d.className = 'e62-f' + (r ? ' ' + (f.v === 'ok' ? 'ok' : f.v === 'mal' ? 'mal' : 'dep') : '');
+    var h = '<div class="e62-t"><span>Flujo ' + (i + 1) + '</span>' + esc(f.t) + '</div><div class="e62-par">';
+    f.par.forEach(function (x, k) { h += '<div class="' + (f.cambia.indexOf(k) >= 0 && r ? 'cambia' : '') + '"><b>' + NOMBRES[k] + '</b>' + esc(x) + '</div>'; });
+    h += '</div><div class="e62-op" role="group" aria-label="Tu veredicto del flujo ' + (i + 1) + '">';
+    ['ok', 'mal', 'dep'].forEach(function (k) { h += '<button type="button" data-k="' + k + '" class="' + (r === k ? 'on' : '') + '" aria-pressed="' + (r === k) + '">' + ETQ[k] + '</button>'; });
+    h += '</div>';
+    if (r) {
+      var acuerdo = r === f.v || f.v === 'dep' || r === 'dep';
+      h += '<div class="e62-fb"><span><b>' + (f.v === 'dep' ? 'Es un caso discutible.' : (r === f.v ? 'Coincide con el análisis.' : 'El análisis dice: ' + ETQ[f.v].toLowerCase() + '.')) + '</b> ' + esc(f.por) + '</span>';
+      if ($('cons').checked) h += '<span><b>Si Pilar aceptó los términos:</b> ' + esc(f.cons) + '</span>';
+      var m = $('marco').value;
+      if (m !== '') h += '<span><b>' + $('marco').options[+m + 1].text + ':</b> ' + esc(f.m[+m]) + '</span>';
+      h += '</div>';
+    }
+    d.innerHTML = h;
+    Array.prototype.forEach.call(d.querySelectorAll('.e62-op button'), function (b) {
+      b.addEventListener('click', function () { resp[i] = b.dataset.k; pintar(); });
+    });
+    return d;
+  }
+  function pintar() {
+    $('base').innerHTML = '<b>La norma de referencia (reparto de comida):</b> ' + BASE.map(function (x, k) { return NOMBRES[k].toLowerCase() + ': ' + x.toLowerCase(); }).join('; ') + '. En rojo, lo que cambia en cada flujo (aparece al responder).';
+    var c = $('fl'); c.innerHTML = '';
+    F.forEach(function (f, i) { c.appendChild(tarjeta(f, i)); });
+    pintarRed();
+    var n = resp.filter(function (x) { return x; }).length, ok = 0, firmes = 0;
+    F.forEach(function (f, i) { if (f.v !== 'dep') { firmes++; if (resp[i] === f.v) ok++; } });
+    var msg;
+    if (!n) msg = 'Decide los seis flujos: ¿respetan las normas del contexto, las violan o depende?';
+    else {
+      var resp2 = F.filter(function (f, i) { return resp[i] && f.v !== 'dep'; }).length;
+      msg = 'Llevas ' + n + ' de 6 flujos respondidos y coincides con el análisis en ' + ok + ' de los ' + resp2 + ' casos con consenso. En los dos discutibles no hay una respuesta única: ';
+      msg += 'lo valioso es decir qué parámetro cambió y qué salvaguarda lo haría aceptable (aviso claro, forma de apagarlo, orden judicial, registro de consultas).';
+    }
+    $('out').innerHTML = '<span>' + esc(msg) + '</span>';
+  }
+  $('cons').addEventListener('change', pintar);
+  $('marco').addEventListener('change', pintar);
+  $('rei').addEventListener('click', function () { resp = []; $('cons').checked = false; $('marco').value = ''; pintar(); });
+  pintar();
+})();
+</script>
+<script>
+(function () {
+  var raiz = document.querySelector('[id="06-lab-1"]');
+  var $ = function (id) { return raiz.querySelector('#e61-' + id); };
+  function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  var rnd = mulberry32(2026);
+  function entre(a, b) { return a + rnd() * (b - a); }
+  function elige(l) { return l[Math.floor(rnd() * l.length)]; }
+  var BARRIOS = ['Los Cedros', 'Centro', 'Mirador'];
+  var DIAS = ['lun', 'mar', 'mié', 'jue', 'vie', 'sáb', 'dom'];
+  var CAT_C = ['vegetariano', 'vegetariano', 'ensaladas', 'vegetariano', 'sopas y bowls', 'vegetariano'];
+  var CAT_H = ['vegetariano', 'vegetariano', 'pasta', 'vegetariano', 'arepas', 'vegetariano'];
+  var P = [];
+  function pedido(d, h, b, cat, n, imp) { P.push({ d: d, dow: (d + 5) % 7, h: h, b: b, cat: cat, n: n, imp: Math.round(imp * 100) / 100 }); }
+  for (var d = 1; d <= 30; d++) {
+    var dow = (d + 5) % 7, aus = d >= 17 && d <= 19;
+    if (dow <= 3 && !aus) {
+      if (rnd() < 0.85) pedido(d, entre(12.5, 13.25), 1, elige(CAT_C), 1, entre(9, 13));
+      if (rnd() < 0.35) pedido(d, entre(19.5, 21), 0, elige(CAT_H), 1, entre(11, 17));
+    } else if (aus) {
+      pedido(d, entre(13, 14), 0, 'sopas y caldos', 1, entre(8, 12));
+      pedido(d, entre(19.5, 20.5), 0, 'sopas y caldos', 1, entre(8, 12));
+    } else if (dow === 4) {
+      pedido(d, entre(12.75, 13.5), 0, elige(CAT_H), 1, entre(10, 15));
+    } else if (dow === 5) {
+      if (d === 21) pedido(d, 22.58, 2, 'sushi', 1, 18.5);
+      else pedido(d, entre(20, 21.25), 0, elige(['vegetariano', 'vegetariano', 'pasta']), 2, entre(24, 34));
+    } else if (dow === 6) {
+      if (d === 22) pedido(d, 11.17, 2, 'desayunos', 1, 9.6);
+      else if (rnd() < 0.6) pedido(d, entre(11.5, 13.5), 0, 'vegetariano', 1, entre(11, 16));
+    }
+  }
+  var NIV = [
+    ['Capa 1', 'Solo fecha y hora', 1],
+    ['Capa 2', '+ barrio de entrega', 2],
+    ['Capa 3', '+ categoría del restaurante', 3],
+    ['Capa 4', '+ porciones e importe', 4]
+  ];
+  var CAND = [900000, 270000, 9, 4, 2];
+  var UTIL = [20, 55, 85, 100];
+  function pct(x, n) { return Math.round(100 * x / n); }
+  function nf(x, d) { var s = Number(x).toFixed(d || 0).split('.'); s[0] = s[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.'); return s.join(','); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function hh(h) { var m = Math.round(h * 60); return ('0' + Math.floor(m / 60)).slice(-2) + ':' + ('0' + (m % 60)).slice(-2); }
+  var almuerzo = P.filter(function (p) { return p.dow <= 4 && p.h >= 12.4 && p.h <= 14.1; });
+  var centro = P.filter(function (p) { return p.b === 1; });
+  var noche = P.filter(function (p) { return p.h >= 19 || p.dow >= 5; });
+  var enCasaNoche = noche.filter(function (p) { return p.b === 0; });
+  var viernes = P.filter(function (p) { return p.dow === 4; });
+  var aus = P.filter(function (p) { return p.d >= 17 && p.d <= 19; });
+  var otroBarrio = P.filter(function (p) { return p.b === 2; });
+  var veg = P.filter(function (p) { return p.cat === 'vegetariano'; });
+  var dos = P.filter(function (p) { return p.n === 2 && p.b === 0; });
+  var total = P.reduce(function (a, p) { return a + p.imp; }, 0);
+  var INF = [
+    { id: 'rutina', c: 1, conf: 'alta', t: 'Pide el almuerzo casi todos los días laborales entre las 12:30 y las 14:00', ev: almuerzo,
+      det: function () { return nf(almuerzo.length) + ' pedidos de almuerzo en 21 días laborales; casi ninguno de fin de semana.'; } },
+    { id: 'casa', c: 2, conf: 'alta', t: 'Vive en Los Cedros', ev: enCasaNoche,
+      det: function () { return nf(enCasaNoche.length) + ' de ' + nf(noche.length) + ' pedidos de noche y fin de semana llegan a Los Cedros.'; } },
+    { id: 'trabajo', c: 2, conf: 'alta', t: 'Trabaja en Centro, de lunes a jueves', ev: centro,
+      det: function () { return nf(centro.length) + ' almuerzos a Centro, todos de lunes a jueves.'; } },
+    { id: 'viernes', c: 2, conf: 'media', t: 'Trabaja desde casa los viernes', ev: viernes,
+      det: function () { return nf(viernes.length) + ' de ' + nf(viernes.length) + ' viernes, el almuerzo llega a Los Cedros. Alternativa: tiene libre los viernes.'; } },
+    { id: 'ausente', c: 2, conf: 'media', t: 'No fue a la oficina del 17 al 19 de noviembre', ev: aus,
+      det: function () { return 'Esos tres días laborales no hay pedidos a Centro, y llegan a casa sopas y caldos. Puede ser enfermedad, viaje o permiso: la inferencia no lo distingue.'; } },
+    { id: 'noche', c: 2, conf: 'baja', t: 'La noche del 21 de noviembre la pasó fuera de casa', ev: otroBarrio,
+      det: function () { return 'Un pedido a Mirador a las 22:35 del sábado y otro a las 11:10 del domingo: pasó la noche fuera de casa. Puede haber sido una visita, un viaje u otro motivo.'; } },
+    { id: 'dieta', c: 3, conf: 'media', t: 'Dieta probablemente vegetariana', ev: veg,
+      det: function () { return nf(veg.length) + ' de ' + nf(P.length) + ' pedidos (' + pct(veg.length, P.length) + ' %) son de restaurantes vegetarianos. Sensible: un dato de salud o de creencia puede esconderse aquí.'; } },
+    { id: 'dos', c: 4, conf: 'baja', t: 'Suele pedir para dos los sábados', ev: dos,
+      det: function () { return nf(dos.length) + ' sábados con pedido de dos porciones a Los Cedros. Puede ser pareja, hijos, amistades o sobras para el día siguiente.'; } },
+    { id: 'gasto', c: 4, conf: 'media', t: 'Gasta cerca de ' + nf(Math.round(total)) + ' USD al mes en comida a domicilio', ev: P,
+      det: function () { return nf(Math.round(total)) + ' USD en ' + nf(P.length) + ' pedidos: ' + nf(total / P.length, 2) + ' USD de media. Sirve para estimar ingresos.'; } }
+  ];
+  var MARCOS = [
+    ['Consecuencias', ['Casi no hay riesgo, pero tampoco servicio: el historial sin hora no recomienda ni ayuda.', 'Más inferencias aumentan la utilidad y también el daño posible si se filtra; el equilibrio está en guardar lo mínimo.', 'Ya es un perfil: el daño esperado de una filtración supera el beneficio de recomendar mejor.', 'El beneficio comercial es máximo y el daño posible también; es difícil justificarlo para un servicio de comida.']],
+    ['Deberes', ['Respeta a Pilar como fin: pocos datos, poco uso.', 'Tratar a Pilar solo como medio para recomendar viola su autonomía si ella no sabe qué se infiere de su barrio.', 'Guardar su dieta sin que lo sepa la usa como medio: hace falta su permiso para este uso.', 'El deber de no usarla como mero medio se cumple solo con un consentimiento claro y revocable.']],
+    ['Virtud', ['Prudente y discreto: una buena profesional guarda lo que necesita.', 'La discreción pide preguntarse por qué hace falta el barrio una vez terminada la entrega.', 'Una buena desarrolladora no archiva lo que no se pregunta: la curiosidad no es un propósito.', 'Falta de templanza: acumular por si acaso no es una virtud.']],
+    ['Contrato', ['Pilar aceptaría esto sin dudar, desde detrás del velo: casi no la expone.', 'Desde el velo, aceptaría ver su historial de barrios para recomendaciones solo si puede borrarlo.', 'Sin conocer su papel, muchos no aceptarían que su dieta quede archivada.', 'Una regla que nadie elegiría sin saber si sería la persona expuesta.']],
+    ['Cuidado', ['La relación es sencilla: se entrega y se olvida.', 'Cuidar es saber que quien pide a casa vive ahí; esa información pide protección especial.', 'Hay personas más vulnerables (quien cuida a alguien enfermo, quien huye de alguien): sus patrones son sensibles.', 'Una filtración puede poner en riesgo a quien depende del anonimato de su casa.']]
+  ];
+  var nivel = 1, sel = null;
+
+  function construir() {
+    var n = $('niv'); n.innerHTML = '';
+    NIV.forEach(function (x, i) {
+      var b = document.createElement('button'); b.type = 'button'; b.dataset.n = i + 1;
+      b.innerHTML = '<b>' + x[0] + '</b>' + esc(x[1]);
+      b.addEventListener('click', function () { nivel = i + 1; if (sel && infOf(sel).c > nivel) sel = null; pintar(); });
+      n.appendChild(b);
+    });
+    var ley = $('ley'); ley.innerHTML = '';
+  }
+  function infOf(id) { for (var i = 0; i < INF.length; i++) if (INF[i].id === id) return INF[i]; return null; }
+  function pintarCal() {
+    var svg = $('cal'), w = 108, h = 52, x0 = 2, y0 = 18, html = '';
+    ['lun', 'mar', 'mié', 'jue', 'vie', 'sáb', 'dom'].forEach(function (n, i) { html += '<text x="' + (x0 + i * w + w / 2) + '" y="12" text-anchor="middle">' + n + '</text>'; });
+    var ev = sel ? infOf(sel).ev : null;
+    for (var d = 1; d <= 30; d++) {
+      var pos = d + 5, col = pos % 7, fila = Math.floor(pos / 7), x = x0 + col * w, y = y0 + fila * h;
+      html += '<rect class="e61-celda" x="' + x + '" y="' + y + '" width="' + (w - 4) + '" height="' + (h - 4) + '" rx="4"/>';
+      html += '<text class="e61-d" x="' + (x + 5) + '" y="' + (y + 12) + '">' + d + '</text>';
+    }
+    P.forEach(function (p) {
+      var pos = p.d + 5, col = pos % 7, fila = Math.floor(pos / 7), x = x0 + col * w, y = y0 + fila * h;
+      var cx = x + 8 + (p.h / 24) * (w - 20), cy = y + 32, r = nivel >= 4 && p.n === 2 ? 6 : 4;
+      var cls = nivel >= 2 ? 'e61-c' + (p.b === 0 ? 1 : p.b === 1 ? 2 : 3) : 'e61-c0';
+      if (ev) cls += ev.indexOf(p) >= 0 ? ' hl' : ' dim';
+      html += '<circle class="' + cls + '" cx="' + cx.toFixed(1) + '" cy="' + cy + '" r="' + r + '"/>';
+    });
+    svg.innerHTML = html;
+    var ley = $('ley');
+    ley.innerHTML = nivel >= 2 ? '<span><i style="background:var(--accent)"></i>Los Cedros</span><span><i style="background:var(--warm)"></i>Centro</span><span><i style="background:var(--good)"></i>Mirador</span><span>En cada día, el punto va más a la derecha cuanto más tarde</span>' : '<span><i style="background:var(--muted)"></i>un pedido</span><span>En cada día, el punto va más a la derecha cuanto más tarde</span>';
+    if (nivel >= 4) ley.innerHTML += '<span>Punto grande: pedido de dos porciones</span>';
+  }
+  function pintarInf() {
+    var c = $('inf'); c.innerHTML = '';
+    INF.forEach(function (f) {
+      var b = document.createElement('button'); b.type = 'button';
+      var bloq = f.c > nivel;
+      b.className = (bloq ? 'bloq ' : '') + (sel === f.id ? 'on' : '');
+      b.setAttribute('aria-disabled', bloq ? 'true' : 'false');
+      b.innerHTML = '<span>' + (bloq ? 'Bloqueada: aparece con la capa ' + f.c : esc(f.t)) + '</span><em>' + (bloq ? '' : 'confianza ' + f.conf) + '</em>' + (sel === f.id && !bloq ? '<small>' + esc(f.det()) + '</small>' : '');
+      b.addEventListener('click', function () { if (bloq) return; sel = sel === f.id ? null : f.id; pintar(); });
+      c.appendChild(b);
+    });
+  }
+  function barra(nombre, frac, color, texto) {
+    return '<div class="e61-b"><span>' + nombre + '</span><span class="e61-pista"><i style="width:' + Math.max(1, Math.round(frac * 100)) + '%;background:' + color + '"></i></span><em>' + texto + '</em></div>';
+  }
+  function pintarBarras() {
+    var n = INF.filter(function (f) { return f.c <= nivel; }).length;
+    var cand = CAND[nivel];
+    var fr = Math.log(cand) / Math.log(900000);
+    $('bar').innerHTML =
+      barra('Pilar: lo que se sabe de ella', n / INF.length, 'var(--warm)', n + ' de ' + INF.length) +
+      barra('Pilar: anonimato (personas con su mismo patrón)', fr, 'var(--accent)', nf(cand)) +
+      barra('La empresa: utilidad para recomendar y dar soporte', UTIL[nivel - 1] / 100, 'var(--good)', UTIL[nivel - 1] + ' %') +
+      barra('Repartidor y restaurante: lo que ven de este historial', 0.04, 'var(--muted)', 'casi nada');
+  }
+  function pintarMarcos() {
+    var u = $('marcos'); u.innerHTML = '';
+    MARCOS.forEach(function (m) { var l = document.createElement('li'); l.innerHTML = '<b>' + m[0] + ':</b> ' + esc(m[1][nivel - 1]); u.appendChild(l); });
+  }
+  function pintarTabla() {
+    var t = '<table><thead><tr><th>Fecha</th><th>Hora</th>' + (nivel >= 2 ? '<th>Barrio</th>' : '') + (nivel >= 3 ? '<th>Categoría</th>' : '') + (nivel >= 4 ? '<th>Porciones</th><th>Importe</th>' : '') + '</tr></thead><tbody>';
+    var ev = sel ? infOf(sel).ev : null;
+    P.forEach(function (p) {
+      t += '<tr' + (ev && ev.indexOf(p) >= 0 ? ' class="hl"' : '') + '><td>' + DIAS[p.dow] + ' ' + p.d + ' nov.</td><td>' + hh(p.h) + '</td>' + (nivel >= 2 ? '<td>' + BARRIOS[p.b] + '</td>' : '') + (nivel >= 3 ? '<td>' + esc(p.cat) + '</td>' : '') + (nivel >= 4 ? '<td>' + p.n + '</td><td>' + nf(p.imp, 2) + ' USD</td>' : '') + '</tr>';
+    });
+    $('tabla').innerHTML = t + '</tbody></table>';
+  }
+  function pintar() {
+    Array.prototype.forEach.call($('niv').children, function (b, i) { b.className = (i + 1) === nivel ? 'on' : ''; b.setAttribute('aria-pressed', (i + 1) === nivel ? 'true' : 'false'); });
+    pintarCal(); pintarInf(); pintarBarras(); pintarMarcos(); pintarTabla();
+    var n = INF.filter(function (f) { return f.c <= nivel; }).length;
+    var msg = 'Con la capa ' + nivel + ' (' + NIV[nivel - 1][1].toLowerCase() + ') hay ' + nf(P.length) + ' pedidos sin contenido y se pueden formular ' + n + ' de ' + INF.length + ' inferencias sobre Pilar; con el nombre quitado, ' + nf(CAND[nivel]) + ' personas de las 900.000 activas comparten su patrón' + (CAND[nivel] <= 10 ? ': unas pocas, y con un dato externo más queda una sola. ' : '. ');
+    if (nivel === 1) msg += 'Solo con horas ya se ve su rutina: guardar menos, o separar el barrio del horario, es una decisión de diseño.';
+    else if (nivel === 2) msg += 'El barrio de la entrega cambió todo: casa, oficina, viernes en casa y tres días fuera. Quitar el nombre no la protege: casa más oficina más horario dejan a unas pocas personas.';
+    else if (nivel === 3) msg += 'El tipo de comida abre inferencias sensibles (dieta, a veces salud o creencias): el dato más inocente de un pedido es la categoría.';
+    else msg += 'Con porciones e importe se estima su gasto y si pide para más de una persona; nadie leyó un solo mensaje y el retrato es casi completo.';
+    $('out').innerHTML = '<span>' + esc(msg) + '</span>';
+  }
+  $('rei').addEventListener('click', function () { nivel = 1; sel = null; pintar(); });
+  construir(); pintar();
+})();
+</script>
+</body>
+</html>

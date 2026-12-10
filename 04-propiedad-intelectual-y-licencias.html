@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Propiedad intelectual y licencias · Ética y sociedad de la computación · Ética y sociedad de la computación</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Marcos éticos aplicados, ética profesional, propiedad intelectual y licencias de software, privacidad y vigilancia, poder de las plataformas, trabajo y automatización, accesibilidad, divulgación de vulnerabilidades y sostenibilidad, con casos reales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="propiedad-intelectual-y-licencias">
+<header class="topbar"><a class="brand" href="index.html"><b>Ética</b> y sociedad de la computación</a><span class="eyebrow">Curso visual e interactivo · Computación</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 04 DE 12</span><h1>Propiedad intelectual y licencias de software</h1><p class="lede">Antes de una ronda de inversión, Adriana Castillo, la directora de tecnología de Reparto Ejemplo, pide un inventario de lo que la app usa y de bajo qué condiciones. El inventario trae una sorpresa: el generador de recibos en PDF del servidor usa Ghostscript, que se distribuye bajo una licencia de red (la AGPL-3.0, *GNU Affero General Public License*, licencia pública general Affero de GNU), y la app de repartidores incluye una biblioteca de códigos de barras bajo GPL-3.0 (*GNU General Public License*, licencia pública general de GNU). Nadie las eligió pensando en la licencia; alguien las instaló porque funcionaban. Este capítulo explica qué protege la ley sobre el código, por qué se puede compartir y bajo qué condiciones, y cómo leer una licencia antes de depender de ella.</p></header>
+<p class="aviso-curado" role="note">El material de Computación está en proceso de curado: puede tener errores.</p>
+<section><h2>Derechos de autor sobre el código: qué protegen y qué no</h2><div class="prose"><p>El <a href="03-etica-profesional.html">capítulo 3</a> incluyó entre los principios de la ACM (<i>Association for Computing Machinery</i>, asociación de maquinaria computacional) el 1.5: respetar el trabajo necesario para producir ideas, programas y obras. Este capítulo es esa idea con un nombre jurídico, la <b>propiedad intelectual</b> (<i>intellectual property</i>), y sus consecuencias para quien escribe y usa software. Hay cuatro instrumentos, cada uno con su lógica, que el software usa a la vez.</p></div><div class="analogia"><b>Imagínalo así</b><p>Piensa en un libro de cocina. La <b>receta</b> (qué se hace y en qué orden) la puede usar cualquiera: nadie es dueño de «dorar la cebolla antes de agregar el arroz». Lo que sí tiene dueño es el <b>texto</b> con que esa autora la cuenta, y la fotografía del plato. Cocinar su receta es libre; fotocopiar su libro, no. El software funciona igual: la idea de «dividir una cuenta entre amigos» es de todos; el texto de tu programa que la implementa es tuyo.</p></div><div class="prose"><p>Los <b>derechos de autor</b> (<i>copyright</i>) protegen <b>obras originales</b>, y en casi todo el mundo el programa de computador se trata como una <b>obra literaria</b>: lo dicen dos tratados posteriores al Convenio de Berna (1886), que es la base de esos derechos pero no menciona el software: el acuerdo ADPIC (<i>TRIPS</i>, aspectos de los derechos de propiedad intelectual relacionados con el comercio) de la Organización Mundial del Comercio (artículo 10.1, 1994) y el Tratado sobre Derecho de Autor de la OMPI (<i>WIPO</i>, Organización Mundial de la Propiedad Intelectual; artículo 4, 1996) protegen los programas como obras literarias en el sentido de Berna. Tres rasgos importan:</p><ul><li><b>Nacen solos.</b> Al escribir y fijar el código ya tienes los derechos; no hace falta registro ni el símbolo ©. Registrarlos ayuda a probarlos y, en algunos países, a reclamar.</li><li><b>Protegen la expresión, no la idea.</b> La ley de Estados Unidos (17 U.S.C. §102(b)) excluye de la protección «cualquier idea, procedimiento, proceso, sistema, método de operación, concepto o principio». La Directiva europea 2009/24/CE sobre programas de computador dice lo mismo: protege la expresión de un programa en cualquier forma, no las ideas y principios que subyacen a cualquiera de sus elementos. Por eso cualquiera puede escribir otro programa que haga lo mismo, mientras no copie el texto.</li><li><b>Duran décadas.</b> El mínimo de Berna es la vida de la autora más 50 años; Estados Unidos y la Unión Europea usan 70. Para obras hechas por empresas, plazos propios.</li></ul><p>Una consecuencia directa: el pago al repartidor de Reparto Ejemplo (1,80 USD base más 0,45 USD por kilómetro) es una <b>idea</b> que nadie puede monopolizar con derechos de autor; las 40 líneas que la calculan en el servidor son <b>expresión</b>, y copiarlas sin permiso sí infringe. En medio hay zonas grises: cuando una forma de escribir algo es la única razonable (la doctrina de la <b>fusión</b>, <i>merger</i>) o es la que impone el entorno (<i>scènes à faire</i>, en francés, «escenas obligadas»), tampoco se protege.</p></div><figure class="fig fig-esquema" id="04-diagrama-1"><div class="lienzo"><svg viewBox="0 0 940 386" style="min-width:800px" role="img" aria-label="Idea y expresión. De izquierda a derecha, qué tan protegible es cada cosa por derechos de autor. A la izquierda, lo que nadie puede monopolizar: la idea de dividir una cuenta, el algoritmo o método de pago al repartidor, los formatos de archivo y los lenguajes de programación. En el centro, la zona gris: nombres y firmas de una API, la organización de paquetes, el código que solo se puede escribir de una forma. A la derecha, lo que sí protege: el texto del código fuente y objeto, la documentación y los elementos gráficos." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="g41-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="g41-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="g41-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="g41-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">QUÉ PROTEGEN LOS DERECHOS DE AUTOR EN EL SOFTWARE</text>
+<path d="M20 52L900 52" class="ln" style="stroke-width:2" marker-end="url(#g41-m)"/>
+<text x="20" y="44" class="t t-s t-m" text-anchor="start">menos protegible</text>
+<text x="900" y="44" class="t t-s t-m" text-anchor="end">más protegible</text>
+<rect x="20" y="74" width="280" height="190" rx="8" class="c-tra"/>
+<text x="160" y="100" class="t t-b" text-anchor="middle">Nadie puede monopolizarlo</text>
+<text x="36" y="128" class="t t-s" text-anchor="start">• La idea: dividir una cuenta entre</text>
+<text x="36" y="142" class="t t-s" text-anchor="start">amigos.</text>
+<text x="36" y="161" class="t t-s" text-anchor="start">• El algoritmo o método: pagar 1,80 USD</text>
+<text x="36" y="175" class="t t-s" text-anchor="start">más 0,45 USD por km.</text>
+<text x="36" y="194" class="t t-s" text-anchor="start">• Formatos de archivo y lenguajes de</text>
+<text x="36" y="208" class="t t-s" text-anchor="start">programación.</text>
+<text x="36" y="227" class="t t-s" text-anchor="start">• Hechos y datos sueltos.</text>
+<rect x="330" y="74" width="280" height="190" rx="8" class="caja"/>
+<text x="470" y="100" class="t t-b" text-anchor="middle">Zona gris</text>
+<text x="346" y="128" class="t t-s" text-anchor="start">• Nombres y firmas de una API (Google</text>
+<text x="346" y="142" class="t t-s" text-anchor="start">contra Oracle, 2021).</text>
+<text x="346" y="161" class="t t-s" text-anchor="start">• La organización de paquetes y clases.</text>
+<text x="346" y="180" class="t t-s" text-anchor="start">• Código que solo se puede escribir de</text>
+<text x="346" y="194" class="t t-s" text-anchor="start">una forma, o que impone el entorno.</text>
+<rect x="640" y="74" width="280" height="190" rx="8" class="c-red"/>
+<text x="780" y="100" class="t t-b" text-anchor="middle">Sí está protegido</text>
+<text x="656" y="128" class="t t-s" text-anchor="start">• El texto del código fuente y del</text>
+<text x="656" y="142" class="t t-s" text-anchor="start">código objeto.</text>
+<text x="656" y="161" class="t t-s" text-anchor="start">• La documentación.</text>
+<text x="656" y="180" class="t t-s" text-anchor="start">• Textos y elementos gráficos de la</text>
+<text x="656" y="194" class="t t-s" text-anchor="start">interfaz.</text>
+<rect x="20" y="286" width="880" height="80" rx="8" class="caja" style="stroke-dasharray:5 4"/>
+<text x="460" y="312" class="t t-b" text-anchor="middle">En el pago al repartidor de Reparto Ejemplo</text>
+<text x="460" y="332" class="t t-s" text-anchor="middle">El método (1,80 USD base más 0,45 USD por km) es una idea y nadie lo puede reservar con derechos de autor; el texto del código que lo</text>
+<text x="460" y="346" class="t t-s" text-anchor="middle">calcula en el servidor sí está protegido, y copiarlo sin permiso infringe.</text>
+</svg></div><figcaption><b>Idea y expresión.</b> De izquierda a derecha, qué tan protegible es cada cosa por derechos de autor. A la izquierda, lo que nadie puede monopolizar: la idea (dividir una cuenta), el algoritmo, el método de pago al repartidor, los formatos de archivo y los lenguajes de programación (la Corte de Justicia de la Unión Europea lo confirmó en el caso SAS Institute contra World Programming, 2012). Al centro, la zona gris: interfaces y nombres de funciones. A la derecha, lo que sí protege: el texto del código fuente y objeto, la documentación y los elementos gráficos.</figcaption></figure><div class="prose"><p>La licencia entra ahí. Si el código es tuyo, nadie más puede copiarlo, modificarlo ni distribuirlo sin tu permiso, y el permiso es una <b>licencia</b> (<i>license</i>): un contrato en que defines qué pueden hacer otros y bajo qué condiciones. Sin licencia, el valor por omisión es «todos los derechos reservados»: GitHub lo dice así en su documentación, sin licencia las leyes de derechos de autor aplican por defecto, es decir, que nadie puede reproducir, distribuir ni crear obras derivadas de tu código. Es el error más común de quien comparte código en internet: creer que «público» quiere decir «libre».</p></div></section>
+<section><h2>Patentes de software y el debate sobre su existencia</h2><div class="prose"><p>Una <b>patente</b> (<i>patent</i>) da a quien la obtiene el derecho exclusivo, por unos 20 años desde la solicitud, de impedir que otros fabriquen, usen o vendan una <b>invención</b>. A diferencia del derecho de autor, no nace sola: se solicita, la examina una oficina y se concede si la invención es nueva, implica una actividad inventiva (no obvia) y tiene aplicación industrial. A cambio, la solicitud se publica y la invención queda descrita para todos.</p><p>El software pone a prueba esa lógica. ¿Un método de ordenar números es una invención o una operación matemática? Los sistemas jurídicos responden de modos distintos:</p><ul><li><b>Estados Unidos</b> no excluye el software por principio, pero la Corte Suprema ha ido fijando límites: las ideas abstractas no son patentables. En <i>Alice Corp. contra CLS Bank</i> (2014), la Corte, por unanimidad, dijo que implementar una idea abstracta (la liquidación con intermediario) en un computador genérico no la vuelve patentable, y fijó una prueba de dos pasos que desde entonces anuló muchas patentes de software.</li><li><b>Europa</b> excluye por texto los «programas de ordenador <i>como tales</i>» (Convenio sobre la Patente Europea, artículo 52). En la práctica se conceden patentes de invenciones con efecto técnico que usan software. En 2005, el Parlamento Europeo rechazó una directiva que habría armonizado la patentabilidad de las «invenciones implementadas en ordenador»: 648 votos a favor de rechazarla, 14 en contra y 18 abstenciones.</li><li><b>Otros países de la región</b> tienen reglas propias, a menudo con exclusiones parecidas a las europeas.</li></ul><p>El debate es de fondo. Quienes defienden las patentes de software dicen que financian la investigación y protegen a las pequeñas empresas. Quienes se oponen dicen que el software se construye sobre ideas ajenas, que las patentes de «obviedades» sirven a las empresas que solo las usan para demandar, los llamados <b>troles de patentes</b> (<i>patent trolls</i>), y que el derecho de autor ya protege lo que merece protección. Ambas posiciones tienen argumentos serios; tu empresa debe saber en qué jurisdicción opera.</p><p>La práctica para un equipo es sobria: pregunta a la persona abogada de la empresa antes de lanzar algo cuya novedad sea técnica y valiosa, no copies un método descrito en una patente vigente y recuerda que una patente solo vale en el país donde se concedió.</p></div></section>
+<section><h2>Secretos comerciales, marcas e ingeniería inversa</h2><div class="prose"><p>Un <b>secreto comercial</b> (<i>trade secret</i>) es información valiosa precisamente porque no se conoce y que su dueño protege con medidas razonables. No hay registro ni plazo: dura mientras siga secreta. El algoritmo con que Reparto Ejemplo asigna pedidos a repartidores, que ninguna patente cubre y ningún derecho de autor impide reimplementar, vale porque no es público. Su protección es contractual y práctica: confidencialidad y control de acceso. La ley castiga el robo (Directiva 2016/943 en la Unión Europea; Ley de Secretos Comerciales de 2016 en Estados Unidos), pero no impide que otra empresa llegue sola al mismo resultado.</p><p>Aquí aparece la <b>ingeniería inversa</b> (<i>reverse engineering</i>): estudiar un producto terminado, por ejemplo desensamblar un programa, para entender cómo funciona. En general es lícita cuando se obtuvo el producto legítimamente, pero los contratos pueden restringirla y las leyes que protegen las medidas tecnológicas (ver más abajo) añaden límites. Dos reglas lo ilustran. En Estados Unidos, en <i>Sega contra Accolade</i> (1992), un tribunal de apelaciones concluyó que desensamblar código para acceder a lo necesario para hacer juegos compatibles puede ser uso justo. En la Unión Europea, la Directiva de programas de computador (artículo 6) permite la <b>descompilación</b> (<i>decompilation</i>) cuando es indispensable para lograr la <b>interoperabilidad</b> (<i>interoperability</i>, que dos programas trabajen juntos) con otro programa, y con límites: no para competir copiando.</p><p>La <b>marca</b> (<i>trademark</i>) protege otra cosa: lo que distingue a un producto en el mercado, su nombre, su logo, un eslogan. Su fin no es premiar un esfuerzo creativo sino evitar la confusión de quien compra. Importa al software libre más de lo que parece: el código de Firefox se puede copiar y modificar, pero la marca «Firefox» y su logo tienen política propia, y por eso existen versiones del navegador que cambiaron de nombre al modificarlo. «Reparto Ejemplo» es una marca de la empresa; quien copie su código libre bajo una licencia permisiva no puede por eso llamar a su app igual.</p></div><figure class="fig fig-comparacion" id="04-diagrama-2"><div class="lienzo"><svg viewBox="0 0 940 416" style="min-width:820px" role="img" aria-label="Cuatro instrumentos de propiedad intelectual y sus lógicas. Una tabla con una columna por instrumento: derechos de autor, patentes, secretos comerciales y marcas. Las filas dicen qué protege cada uno, cómo se obtiene, cuánto dura y un ejemplo de la app de Reparto Ejemplo." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="g42-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="g42-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="g42-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="g42-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">CUATRO INSTRUMENTOS, CUATRO LÓGICAS</text>
+<rect x="150" y="40" width="190" height="40" rx="8" class="c-tra"/>
+<text x="245" y="65" class="t t-b" text-anchor="middle">Derechos de autor</text>
+<rect x="346" y="40" width="190" height="40" rx="8" class="c-red"/>
+<text x="441" y="65" class="t t-b" text-anchor="middle">Patentes</text>
+<rect x="542" y="40" width="190" height="40" rx="8" class="c-apl"/>
+<text x="637" y="65" class="t t-b" text-anchor="middle">Secretos comerciales</text>
+<rect x="738" y="40" width="190" height="40" rx="8" class="c-enl"/>
+<text x="833" y="65" class="t t-b" text-anchor="middle">Marcas</text>
+<text x="20" y="134" class="t t-b" text-anchor="start">Qué protege</text>
+<rect x="150" y="90" width="190" height="80" rx="6" class="caja"/>
+<text x="245" y="110" class="t t-s" text-anchor="middle">La expresión: el texto del</text>
+<text x="245" y="124" class="t t-s" text-anchor="middle">código, la documentación, la</text>
+<text x="245" y="138" class="t t-s" text-anchor="middle">interfaz como obra.</text>
+<rect x="346" y="90" width="190" height="80" rx="6" class="caja"/>
+<text x="441" y="110" class="t t-s" text-anchor="middle">Una invención nueva, no</text>
+<text x="441" y="124" class="t t-s" text-anchor="middle">obvia y con aplicación</text>
+<text x="441" y="138" class="t t-s" text-anchor="middle">industrial. En software, muy</text>
+<text x="441" y="152" class="t t-s" text-anchor="middle">discutida.</text>
+<rect x="542" y="90" width="190" height="80" rx="6" class="caja"/>
+<text x="637" y="110" class="t t-s" text-anchor="middle">Información valiosa</text>
+<text x="637" y="124" class="t t-s" text-anchor="middle">precisamente porque no se</text>
+<text x="637" y="138" class="t t-s" text-anchor="middle">conoce.</text>
+<rect x="738" y="90" width="190" height="80" rx="6" class="caja"/>
+<text x="833" y="110" class="t t-s" text-anchor="middle">Lo que distingue un</text>
+<text x="833" y="124" class="t t-s" text-anchor="middle">producto: nombre, logo,</text>
+<text x="833" y="138" class="t t-s" text-anchor="middle">eslogan.</text>
+<text x="20" y="220" class="t t-b" text-anchor="start">Cómo se obtiene</text>
+<rect x="150" y="176" width="190" height="80" rx="6" class="caja"/>
+<text x="245" y="196" class="t t-s" text-anchor="middle">Automático al fijar la obra</text>
+<text x="245" y="210" class="t t-s" text-anchor="middle">(Convenio de Berna).</text>
+<text x="245" y="224" class="t t-s" text-anchor="middle">Registrar ayuda a probarlo.</text>
+<rect x="346" y="176" width="190" height="80" rx="6" class="caja"/>
+<text x="441" y="196" class="t t-s" text-anchor="middle">Se solicita y la examina una</text>
+<text x="441" y="210" class="t t-s" text-anchor="middle">oficina; vale solo en el</text>
+<text x="441" y="224" class="t t-s" text-anchor="middle">país donde se concede.</text>
+<rect x="542" y="176" width="190" height="80" rx="6" class="caja"/>
+<text x="637" y="196" class="t t-s" text-anchor="middle">No se registra: se protege</text>
+<text x="637" y="210" class="t t-s" text-anchor="middle">con medidas razonables de</text>
+<text x="637" y="224" class="t t-s" text-anchor="middle">secreto.</text>
+<rect x="738" y="176" width="190" height="80" rx="6" class="caja"/>
+<text x="833" y="196" class="t t-s" text-anchor="middle">Por uso y, casi siempre, con</text>
+<text x="833" y="210" class="t t-s" text-anchor="middle">registro.</text>
+<text x="20" y="299" class="t t-b" text-anchor="start">Cuánto dura</text>
+<rect x="150" y="262" width="190" height="66" rx="6" class="caja"/>
+<text x="245" y="282" class="t t-s" text-anchor="middle">Vida de la autora más 50</text>
+<text x="245" y="296" class="t t-s" text-anchor="middle">años como mínimo; 70 en EE.</text>
+<text x="245" y="310" class="t t-s" text-anchor="middle">UU. y la Unión Europea.</text>
+<rect x="346" y="262" width="190" height="66" rx="6" class="caja"/>
+<text x="441" y="282" class="t t-s" text-anchor="middle">Unos 20 años desde la</text>
+<text x="441" y="296" class="t t-s" text-anchor="middle">solicitud.</text>
+<rect x="542" y="262" width="190" height="66" rx="6" class="caja"/>
+<text x="637" y="282" class="t t-s" text-anchor="middle">Mientras siga siendo</text>
+<text x="637" y="296" class="t t-s" text-anchor="middle">secreto.</text>
+<rect x="738" y="262" width="190" height="66" rx="6" class="caja"/>
+<text x="833" y="282" class="t t-s" text-anchor="middle">Renovable sin límite</text>
+<text x="833" y="296" class="t t-s" text-anchor="middle">mientras se use.</text>
+<text x="20" y="371" class="t t-b" text-anchor="start">En la app</text>
+<rect x="150" y="334" width="190" height="66" rx="6" class="caja"/>
+<text x="245" y="354" class="t t-s" text-anchor="middle">El código fuente de la app</text>
+<text x="245" y="368" class="t t-s" text-anchor="middle">de repartidores.</text>
+<rect x="346" y="334" width="190" height="66" rx="6" class="caja"/>
+<text x="441" y="354" class="t t-s" text-anchor="middle">Un método técnico original,</text>
+<text x="441" y="368" class="t t-s" text-anchor="middle">si una oficina lo</text>
+<text x="441" y="382" class="t t-s" text-anchor="middle">concediera.</text>
+<rect x="542" y="334" width="190" height="66" rx="6" class="caja"/>
+<text x="637" y="354" class="t t-s" text-anchor="middle">El algoritmo con que se</text>
+<text x="637" y="368" class="t t-s" text-anchor="middle">asignan pedidos a</text>
+<text x="637" y="382" class="t t-s" text-anchor="middle">repartidores.</text>
+<rect x="738" y="334" width="190" height="66" rx="6" class="caja"/>
+<text x="833" y="354" class="t t-s" text-anchor="middle">El nombre «Reparto Ejemplo».</text>
+</svg></div><figcaption><b>Cuatro instrumentos, cuatro lógicas.</b> Una tabla con una columna por instrumento: derechos de autor, patentes, secretos comerciales y marcas. En las filas: qué protege, cómo se obtiene, cuánto dura y un ejemplo de la app de Reparto Ejemplo. El software suele usar los cuatro a la vez: el código está protegido por derechos de autor; un método técnico, quizá por una patente; el algoritmo de asignación, como secreto; y el nombre, como marca.</figcaption></figure></section>
+<section><h2>Oracle contra Google (2021): ¿se puede proteger una API?</h2><div class="prose"><p>Una <b>API</b> (<i>Application Programming Interface</i>, interfaz de programación de aplicaciones) es el conjunto de nombres, formas y reglas con que un programa pide cosas a otro: el nombre de una función, los datos que recibe y lo que devuelve. Cuando la app de repartidores llama a la función que calcula una ruta, usa una API. La pregunta jurídica es si esa <b>interfaz</b>, aparte de la <b>implementación</b> que hace el trabajo, tiene derechos de autor.</p><p>El caso más famoso de la historia del software lo planteó así. Cuando Google construyó Android, quiso que los millones de programadores que conocían el lenguaje Java pudieran escribir aplicaciones sin aprender otra cosa. Para ello copió unas 11.500 líneas de la <b>declaración</b> de la API de Java SE, propiedad de Oracle: nombres, firmas y organización de paquetes y clases, no el código que hace el trabajo, que escribió por su cuenta. Oracle demandó en 2010. En 2012 un juez federal consideró que la API no era protegible; en 2014 el tribunal de apelaciones especializado en patentes lo revocó (sí es protegible); en 2016 un jurado concluyó que había uso justo; en 2018 el tribunal de apelaciones lo revocó de nuevo.</p></div><figure class="fig fig-flujo" id="04-diagrama-3"><div class="lienzo"><svg viewBox="0 0 940 440" style="min-width:820px" role="img" aria-label="Once años de litigio entre Oracle y Google. Seis hitos: la demanda de Oracle en 2010; la sentencia de primera instancia en 2012, que da la razón a Google porque la API no es protegible; la revocación en 2014, a favor de Oracle; el veredicto del jurado en 2016, uso justo, a favor de Google; la segunda revocación en 2018, a favor de Oracle; y el fallo de la Corte Suprema el 5 de abril de 2021, que da la razón a Google por seis votos contra dos." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="g43-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="g43-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="g43-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="g43-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">GOOGLE CONTRA ORACLE, 2010-2021</text>
+<path d="M30 220L910 220" class="ln" style="stroke-width:2.2" marker-end="url(#g43-m)"/>
+<rect x="22" y="70" width="136" height="100" rx="8" class="caja"/>
+<text x="90" y="90" class="t t-b" text-anchor="middle">2010</text>
+<text x="90" y="110" class="t t-s" text-anchor="middle">Oracle demanda a</text>
+<text x="90" y="124" class="t t-s" text-anchor="middle">Google por las API</text>
+<text x="90" y="138" class="t t-s" text-anchor="middle">de Java en Android</text>
+<text x="90" y="162" class="t t-xs t-b" text-anchor="middle">sin ganador aún</text>
+<circle cx="90" cy="220" r="7" class="caja"/>
+<path d="M90 170L90 213" class="ln" style="stroke-width:1.2"/>
+<rect x="172" y="262" width="136" height="100" rx="8" class="c-tra"/>
+<text x="240" y="282" class="t t-b" text-anchor="middle">2012</text>
+<text x="240" y="302" class="t t-s" text-anchor="middle">Primera instancia:</text>
+<text x="240" y="316" class="t t-s" text-anchor="middle">la API no es</text>
+<text x="240" y="330" class="t t-s" text-anchor="middle">protegible</text>
+<text x="240" y="354" class="t t-xs t-b" text-anchor="middle">gana Google</text>
+<circle cx="240" cy="220" r="7" class="caja"/>
+<path d="M240 227L240 262" class="ln" style="stroke-width:1.2"/>
+<rect x="322" y="70" width="136" height="100" rx="8" class="c-red"/>
+<text x="390" y="90" class="t t-b" text-anchor="middle">2014</text>
+<text x="390" y="110" class="t t-s" text-anchor="middle">Apelación: la API sí</text>
+<text x="390" y="124" class="t t-s" text-anchor="middle">es protegible</text>
+<text x="390" y="162" class="t t-xs t-b" text-anchor="middle">gana Oracle</text>
+<circle cx="390" cy="220" r="7" class="caja"/>
+<path d="M390 170L390 213" class="ln" style="stroke-width:1.2"/>
+<rect x="472" y="262" width="136" height="100" rx="8" class="c-tra"/>
+<text x="540" y="282" class="t t-b" text-anchor="middle">2016</text>
+<text x="540" y="302" class="t t-s" text-anchor="middle">Jurado: es uso justo</text>
+<text x="540" y="354" class="t t-xs t-b" text-anchor="middle">gana Google</text>
+<circle cx="540" cy="220" r="7" class="caja"/>
+<path d="M540 227L540 262" class="ln" style="stroke-width:1.2"/>
+<rect x="622" y="70" width="136" height="100" rx="8" class="c-red"/>
+<text x="690" y="90" class="t t-b" text-anchor="middle">2018</text>
+<text x="690" y="110" class="t t-s" text-anchor="middle">Apelación: no es uso</text>
+<text x="690" y="124" class="t t-s" text-anchor="middle">justo</text>
+<text x="690" y="162" class="t t-xs t-b" text-anchor="middle">gana Oracle</text>
+<circle cx="690" cy="220" r="7" class="caja"/>
+<path d="M690 170L690 213" class="ln" style="stroke-width:1.2"/>
+<rect x="772" y="262" width="136" height="100" rx="8" class="c-tra"/>
+<text x="840" y="282" class="t t-b" text-anchor="middle">2021</text>
+<text x="840" y="302" class="t t-s" text-anchor="middle">Corte Suprema, 5 de</text>
+<text x="840" y="316" class="t t-s" text-anchor="middle">abril: uso justo, 6</text>
+<text x="840" y="330" class="t t-s" text-anchor="middle">votos a 2</text>
+<text x="840" y="354" class="t t-xs t-b" text-anchor="middle">gana Google</text>
+<circle cx="840" cy="220" r="7" class="caja"/>
+<path d="M840 227L840 262" class="ln" style="stroke-width:1.2"/>
+<rect x="20" y="390" width="900" height="34" rx="8" class="caja"/>
+<text x="470" y="412" class="t t-s" text-anchor="middle">La Corte supuso, sin decidirlo, que la API tiene derechos de autor: resolvió por el uso justo (11.500 líneas = 0,4 % de la API).</text>
+</svg></div><figcaption><b>Once años de litigio.</b> Una línea de tiempo de 2010 a 2021 con los seis hitos: la demanda de Oracle (2010), la sentencia de primera instancia, a favor de Google (2012), la revocación (2014), el veredicto del jurado, uso justo (2016), la segunda revocación (2018) y el fallo de la Corte Suprema (5 de abril de 2021), que da la razón a Google por seis votos contra dos. Cada flecha lleva quién gana ese tramo.</figcaption></figure><div class="prose"><p>El 5 de abril de 2021 la Corte Suprema de Estados Unidos resolvió, por seis votos contra dos, que lo hecho por Google fue <b>uso justo</b> (<i>fair use</i>, la doctrina que permite ciertos usos de obras protegidas sin permiso, juzgados caso por caso). Ponderó que el código copiado era unas 11.500 líneas de unos 2,86 millones de líneas de toda la API (el 0,4 %), que Google lo había reutilizado para que los programadores aplicaran lo que ya sabían, y que el propósito era crear una plataforma nueva. Lo que <b>no</b> hizo la Corte fue decidir si las API tienen derechos de autor: lo dio por supuesto «para efectos del argumento» y resolvió por el uso justo. La opinión de la mayoría fue de Breyer; los jueces Thomas y Alito disintieron, y Barrett no participó.</p><p>Para quien escribe software, el caso deja tres cosas. La interoperabilidad tiene peso: reimplementar una interfaz para que programas existentes sigan funcionando fue un propósito que la Corte consideró favorable. El resultado fue un fallo sobre <b>hechos</b> concretos (cantidad, propósito, efecto en el mercado de Oracle) y no una regla general; lo seguro es que una API pública no es un campo libre para copiar. Y la disputa duró más de diez años: lo que para un equipo pequeño sería un riesgo existencial fue, para dos empresas enormes, un costo de litigio. Nada de lo anterior es asesoría legal; sirve para saber qué preguntar.</p></div></section>
+<section><h2>Software libre y código abierto: la FSF, la OSI y sus diferencias</h2><div class="prose"><p>Las licencias que siguen nacen de una experiencia concreta. En los años setenta, el software venía con el código y se compartía entre quienes lo usaban; con la llegada del software propietario, se empezó a vender solo el ejecutable con prohibición de copiarlo. En 1983 Richard Stallman, programador del laboratorio de inteligencia artificial del MIT (<i>Massachusetts Institute of Technology</i>), anunció el proyecto <b>GNU</b> («GNU no es Unix», un juego de palabras recursivo) para escribir un sistema operativo hecho solo de software que los usuarios pudieran estudiar y compartir, y en 1985 fundó la <b>FSF</b> (<i>Free Software Foundation</i>, Fundación para el Software Libre). La FSF define el <b>software libre</b> (<i>free software</i>, libre como en «libertad», no «gratis») por <b>cuatro libertades</b>: ejecutarlo para cualquier propósito (libertad 0), estudiar cómo funciona y cambiarlo, lo que exige el código fuente (1), redistribuir copias (2) y distribuir copias de tus versiones modificadas (3).</p><p>En 1998, tras la decisión de Netscape de publicar el código de su navegador, un grupo de personas (entre ellas Bruce Perens y Eric Raymond) acuñó el término <b>código abierto</b> (<i>open source</i>) y fundó la <b>OSI</b> (<i>Open Source Initiative</i>, Iniciativa por el Código Abierto). Quisieron presentar la idea a las empresas con argumentos prácticos, calidad y colaboración, y no con la bandera ética de la libertad. La OSI mantiene la <b>Definición de Código Abierto</b> (<i>Open Source Definition</i>, OSD), una lista de diez criterios (redistribución libre, código fuente incluido, obras derivadas permitidas, sin discriminación de personas o de usos, entre otros) y aprueba las licencias que los cumplen.</p><p>Las dos definiciones coinciden en casi todas las licencias concretas, y el consenso técnico es que casi todo el software libre es código abierto y viceversa. La diferencia es de énfasis: para la FSF, la libertad del usuario es el valor central y tiene una dimensión moral; para la OSI, el desarrollo abierto es una metodología con ventajas prácticas. Una frase de uso común las junta: <b>FOSS</b> o <b>FLOSS</b> (<i>free/libre and open source software</i>, software libre y de código abierto), útil cuando no importa la diferencia. Lo que ni una ni otra significan es «gratis» ni «sin dueño»: el autor conserva sus derechos de autor y concede por licencia lo que decide conceder.</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Compara tres licencias en <code>choosealicense.com</code></h3></div><p>Entra en <code>https://choosealicense.com/appendix/</code>, que lista las licencias más usadas con sus permisos, condiciones y limitaciones, y abre MIT, Apache-2.0 y GPL-3.0. Luego abre <code>https://spdx.org/licenses/</code> y busca el <b>identificador SPDX</b> (<i>Software Package Data Exchange</i>) de cada una: es el código corto, como <code>MIT</code> o <code>Apache-2.0</code>, que los repositorios y las herramientas usan para nombrar una licencia sin ambigüedad.</p><ol class="steps"><li><span>Para cada licencia anota qué <b>permite</b> (uso comercial, modificar, distribuir, uso de patentes) y qué <b>exige</b> (aviso de licencia, divulgar el código fuente, indicar cambios).</span></li><li><span>Busca el identificador SPDX de la AGPL-3.0 y de la licencia BSD (<i>Berkeley Software Distribution</i>, distribución de software de Berkeley, la universidad donde nació) de dos cláusulas.</span></li><li><span>Abre el repositorio de una biblioteca que uses y localiza su archivo <code>LICENSE</code>: ¿coincide su texto con el identificador SPDX que declara?</span></li></ol><p><b>Qué observar:</b> MIT y Apache-2.0 exigen conservar el aviso, y la segunda añade una concesión explícita de patentes y la obligación de indicar los cambios; la GPL-3.0 añade que, si distribuyes el programa, quienes lo reciban deben poder obtener el código fuente bajo la misma licencia. Los identificadores son <code>MIT</code>, <code>Apache-2.0</code>, <code>GPL-3.0-only</code> (o <code>GPL-3.0-or-later</code>), <code>AGPL-3.0-only</code> (o <code>-or-later</code>) y <code>BSD-2-Clause</code>. En el repositorio verás el texto que da nombre a la licencia: es lo que vale, no el nombre que le pone un README.</p></div></section>
+<section><h2>Licencias permisivas (MIT, Apache, BSD) y con <i>copyleft</i> (GPL, AGPL), y su compatibilidad</h2><div class="prose"><p>Las licencias libres y abiertas se ordenan por lo que <b>exigen a cambio</b> de conceder los permisos. Las <b>permisivas</b> (<i>permissive</i>) piden poco: conservar el aviso de derechos de autor y el texto de la licencia. Las de <b><i>copyleft</b></i> («izquierdo de autor», un juego con <i>copyright</i>) usan los derechos de autor para exigir que <b>las obras derivadas</b> se compartan con las mismas libertades. El copyleft es un candado puesto al revés: en lugar de impedir que otros usen la obra, impide que otros la vuelvan cerrada.</p><p>Esto sucede en la mezcla de código de Reparto Ejemplo. Estas son las dependencias del inventario de Adriana, con su licencia verificada en el repositorio de cada proyecto:</p><div class="tbl"><table><thead><tr><th>Dependencia</th><th>Para qué se usa</th><th>Licencia</th><th>Tipo</th></tr></thead><tbody><tr><td><code>react</code></td><td>La interfaz web (panel de restaurantes y app de clientes)</td><td>MIT</td><td>Permisiva</td></tr><tr><td><code>leaflet</code></td><td>Los mapas del seguimiento del pedido</td><td>BSD-2-Clause</td><td>Permisiva</td></tr><tr><td><code>express</code></td><td>El servidor de la API en Node.js</td><td>MIT</td><td>Permisiva</td></tr><tr><td>Apache Kafka</td><td>La mensajería entre servicios</td><td>Apache-2.0</td><td>Permisiva, con patentes</td></tr><tr><td>PostgreSQL</td><td>La base de datos de pedidos y pagos</td><td>Licencia PostgreSQL</td><td>Permisiva</td></tr><tr><td><code>osrm-backend</code></td><td>El cálculo de rutas</td><td>BSD-2-Clause</td><td>Permisiva</td></tr><tr><td>Ghostscript</td><td>Genera en el servidor los recibos en PDF</td><td>AGPL-3.0 (o licencia comercial de Artifex)</td><td>Copyleft de red</td></tr><tr><td>Una biblioteca de lectura de códigos de barras</td><td>Dentro de la app móvil de repartidores</td><td>GPL-3.0</td><td>Copyleft fuerte</td></tr></tbody></table></div><p>Las seis primeras piden conservar avisos, y Kafka, una de las seis, añade tres cosas bajo Apache-2.0. Debes incluir el aviso de licencia y el archivo <code>NOTICE</code> (los avisos de atribución que el proyecto pide conservar) e indicar los cambios que hagas. La licencia no te da permiso de usar las marcas del autor. Y recibes una concesión expresa de las <b>patentes</b> que el autor tenga sobre lo licenciado. Las dos últimas filas son otra cosa.</p></div><figure class="fig fig-esquema" id="04-diagrama-4"><div class="lienzo"><svg viewBox="0 0 940 510" style="min-width:820px" role="img" aria-label="El espectro de las licencias libres y abiertas, de izquierda a derecha según lo que exigen. Permisivas (MIT, BSD, Apache-2.0, licencia PostgreSQL): conservar avisos; en la app son react, leaflet, express, Apache Kafka, PostgreSQL y osrm-backend. Copyleft débil (LGPL, MPL-2.0): compartir los cambios hechos a la biblioteca; ninguna en el inventario. Copyleft fuerte (GPL-3.0): si distribuyes, ofrecer el código de todo el programa derivado; la biblioteca de códigos de barras de la app de repartidores. Copyleft de red (AGPL-3.0): también cuando se ofrece como servicio y se modificó; Ghostscript, en los recibos en PDF." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="g44-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="g44-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="g44-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="g44-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">DE LO QUE MENOS EXIGE A LO QUE MÁS EXIGE</text>
+<rect x="20" y="54" width="212" height="40" rx="8" class="c-tra"/>
+<text x="126" y="79" class="t t-b" text-anchor="middle">Permisivas</text>
+<rect x="20" y="100" width="212" height="100" rx="6" class="caja"/>
+<text x="30" y="118" class="t t-xs t-b t-m" text-anchor="start">EXIGE</text>
+<text x="30" y="135" class="t t-s" text-anchor="start">Conservar los avisos de autoría</text>
+<text x="30" y="149" class="t t-s" text-anchor="start">y el texto de la licencia.</text>
+<rect x="20" y="206" width="212" height="60" rx="6" class="caja"/>
+<text x="30" y="224" class="t t-xs t-b t-m" text-anchor="start">LICENCIAS</text>
+<text x="30" y="241" class="t t-s" text-anchor="start">MIT · BSD · Apache-2.0 ·</text>
+<text x="30" y="255" class="t t-s" text-anchor="start">PostgreSQL</text>
+<rect x="20" y="272" width="212" height="96" rx="6" class="c-tra" style="fill-opacity:.55"/>
+<text x="30" y="290" class="t t-xs t-b" text-anchor="start">EN REPARTO EJEMPLO</text>
+<text x="30" y="307" class="t t-s" text-anchor="start">react, leaflet, express, Kafka,</text>
+<text x="30" y="321" class="t t-s" text-anchor="start">PostgreSQL, osrm-backend</text>
+<rect x="244" y="54" width="212" height="40" rx="8" class="c-enl"/>
+<text x="350" y="79" class="t t-b" text-anchor="middle">Copyleft débil</text>
+<rect x="244" y="100" width="212" height="100" rx="6" class="caja"/>
+<text x="254" y="118" class="t t-xs t-b t-m" text-anchor="start">EXIGE</text>
+<text x="254" y="135" class="t t-s" text-anchor="start">Compartir los cambios hechos a</text>
+<text x="254" y="149" class="t t-s" text-anchor="start">la biblioteca o al archivo; tu</text>
+<text x="254" y="163" class="t t-s" text-anchor="start">programa no se contagia.</text>
+<rect x="244" y="206" width="212" height="60" rx="6" class="caja"/>
+<text x="254" y="224" class="t t-xs t-b t-m" text-anchor="start">LICENCIAS</text>
+<text x="254" y="241" class="t t-s" text-anchor="start">LGPL · MPL-2.0</text>
+<rect x="244" y="272" width="212" height="96" rx="6" class="c-enl" style="fill-opacity:.55"/>
+<text x="254" y="290" class="t t-xs t-b" text-anchor="start">EN REPARTO EJEMPLO</text>
+<text x="254" y="307" class="t t-s" text-anchor="start">Ninguna en el inventario</text>
+<rect x="468" y="54" width="212" height="40" rx="8" class="c-red"/>
+<text x="574" y="79" class="t t-b" text-anchor="middle">Copyleft fuerte</text>
+<rect x="468" y="100" width="212" height="100" rx="6" class="caja"/>
+<text x="478" y="118" class="t t-xs t-b t-m" text-anchor="start">EXIGE</text>
+<text x="478" y="135" class="t t-s" text-anchor="start">Si distribuyes, ofrecer el</text>
+<text x="478" y="149" class="t t-s" text-anchor="start">código de todo el programa</text>
+<text x="478" y="163" class="t t-s" text-anchor="start">derivado bajo la misma</text>
+<text x="478" y="177" class="t t-s" text-anchor="start">licencia.</text>
+<rect x="468" y="206" width="212" height="60" rx="6" class="caja"/>
+<text x="478" y="224" class="t t-xs t-b t-m" text-anchor="start">LICENCIAS</text>
+<text x="478" y="241" class="t t-s" text-anchor="start">GPL-3.0</text>
+<rect x="468" y="272" width="212" height="96" rx="6" class="c-red" style="fill-opacity:.55"/>
+<text x="478" y="290" class="t t-xs t-b" text-anchor="start">EN REPARTO EJEMPLO</text>
+<text x="478" y="307" class="t t-s" text-anchor="start">La biblioteca de códigos de</text>
+<text x="478" y="321" class="t t-s" text-anchor="start">barras de la app de</text>
+<text x="478" y="335" class="t t-s" text-anchor="start">repartidores</text>
+<rect x="692" y="54" width="212" height="40" rx="8" class="c-apl"/>
+<text x="798" y="79" class="t t-b" text-anchor="middle">Copyleft de red</text>
+<rect x="692" y="100" width="212" height="100" rx="6" class="caja"/>
+<text x="702" y="118" class="t t-xs t-b t-m" text-anchor="start">EXIGE</text>
+<text x="702" y="135" class="t t-s" text-anchor="start">Lo mismo, y también cuando</text>
+<text x="702" y="149" class="t t-s" text-anchor="start">ofreces el programa modificado</text>
+<text x="702" y="163" class="t t-s" text-anchor="start">como servicio en la red.</text>
+<rect x="692" y="206" width="212" height="60" rx="6" class="caja"/>
+<text x="702" y="224" class="t t-xs t-b t-m" text-anchor="start">LICENCIAS</text>
+<text x="702" y="241" class="t t-s" text-anchor="start">AGPL-3.0</text>
+<rect x="692" y="272" width="212" height="96" rx="6" class="c-apl" style="fill-opacity:.55"/>
+<text x="702" y="290" class="t t-xs t-b" text-anchor="start">EN REPARTO EJEMPLO</text>
+<text x="702" y="307" class="t t-s" text-anchor="start">Ghostscript, en los recibos en</text>
+<text x="702" y="321" class="t t-s" text-anchor="start">PDF</text>
+<path d="M20 396L900 396" class="ln" style="stroke-width:2.2" marker-end="url(#g44-m)"/>
+<text x="20" y="420" class="t t-s t-m" text-anchor="start">Antes de las permisivas: el dominio público y CC0 (sin condiciones).</text>
+<text x="900" y="420" class="t t-s t-m" text-anchor="end">más obligaciones al reutilizar</text>
+<rect x="20" y="444" width="900" height="50" rx="8" class="caja" style="stroke-dasharray:5 4"/>
+<text x="470" y="466" class="t t-s" text-anchor="middle">Los nombres de las familias son de uso común, no oficiales: lo que vale es el texto de cada licencia.</text>
+</svg></div><figcaption><b>El espectro de las licencias.</b> Cuatro familias de izquierda a derecha según lo que exigen: dominio público y permisivas (avisar), de copyleft débil como la LGPL (<i>Lesser GPL</i>, GPL menor) y la MPL (<i>Mozilla Public License</i>, licencia pública de Mozilla) (compartir los cambios hechos a la biblioteca o al archivo), de copyleft fuerte como la GPL (compartir todo el programa derivado cuando se distribuye) y de copyleft de red como la AGPL (también cuando se ofrece como servicio). Debajo de cada familia, las dependencias de Reparto Ejemplo que le corresponden.</figcaption></figure><div class="prose"><p><b>GPL.</b> Si distribuyes un programa que la contiene o se une a él formando una obra derivada, debes ofrecer el código fuente de <b>todo</b> el programa a quienes lo reciban, bajo la misma licencia, con sus cuatro libertades. «Distribuir» es entregar copias: una app en una tienda lo es, y el choque es conocido: en 2011 el reproductor VLC, bajo GPL, salió de la App Store de Apple tras la queja de uno de sus desarrolladores por el conflicto entre la licencia y las condiciones de la tienda. Por eso la biblioteca de códigos de barras GPL-3.0 dentro de la app de repartidores obliga: o se publica la app bajo GPL-3.0, o se saca esa biblioteca, o se la reemplaza por otra de licencia permisiva, o se pide una licencia comercial al titular, si la ofrece. Ejecutar un programa GPL en tu propio servidor, sin entregarlo a nadie, no obliga a publicar nada: la GPL se activa al distribuir. La GPL-3.0 (2007) añadió, entre otras cosas, una cláusula contra la «tivoización»: quien venda un aparato de consumo con software GPL debe dar los medios para instalar versiones modificadas.</p><p><b>AGPL (2007).</b> Es la GPL con una cláusula para el mundo del servicio en red. Su sección 13 dice que, si modificas el programa, tu versión debe ofrecer a <b>todos los usuarios que interactúan con ella por la red</b> la oportunidad de obtener el código fuente correspondiente. Un servicio web puede ser usado por millones sin que nadie reciba una copia, y la GPL no se activaría; la AGPL cierra ese hueco para el software que se modifica. Ghostscript, en la ruta de generación de recibos del backend de Reparto Ejemplo, es el caso: ofrecido por Artifex bajo AGPL-3.0 o con una licencia comercial. Si se invoca sin modificar como programa aparte desde el servidor, el resto del código no queda cubierto por la AGPL; si se enlaza como biblioteca dentro del mismo programa, o si se modifica y se ofrece por la red, las obligaciones crecen. La frontera entre «programa aparte» y «parte del mismo programa» la define el uso: es lo que la FSF discute con ejemplos, los tribunales no la han resuelto de manera uniforme, y es el tipo de duda que tu equipo jurídico debería responder y no tu intuición.</p><p>La <b>compatibilidad</b> es la pregunta de si dos códigos con licencias distintas pueden unirse en un mismo programa y qué licencia lleva el resultado. Las reglas básicas, con la salvedad de que cada caso concreto exige leer las licencias y, si el riesgo es alto, consultar:</p><ul><li>Lo <b>permisivo</b> (MIT, BSD, PostgreSQL) cabe dentro de casi todo, y el resultado puede ser propietario, con los avisos.</li><li><b>Apache-2.0</b> cabe dentro de la GPL-3.0 y la AGPL-3.0; la FSF y la Fundación Apache lo dicen así. No cabe en la GPL-2.0-only (una versión anterior): la FSF la considera incompatible por las cláusulas de patentes y de indemnización de Apache.</li><li><b>GPL-3.0</b> y <b>AGPL-3.0</b> pueden combinarse entre sí (la sección 13 de cada una lo permite), y el resultado lleva los términos de ambas en la parte que le corresponde.</li><li>Una obra con <b>GPL o AGPL enlazada</b> no puede publicarse como propietaria. Tu propio código puede seguir bajo MIT o Apache (son compatibles), pero el conjunto que distribuyes debe ir bajo GPL-3.0 (o AGPL-3.0): así lo exige el copyleft.</li></ul></div><figure class="fig fig-flujo" id="04-diagrama-5"><div class="lienzo"><svg viewBox="0 0 940 480" style="min-width:820px" role="img" aria-label="Quién cabe dentro de quién. Flechas «puede incluirse en» de las licencias permisivas (MIT, BSD, PostgreSQL) hacia Apache-2.0, de Apache-2.0 a GPL-3.0 y de GPL-3.0 a AGPL-3.0. La licencia propietaria recibe flechas solo de las permisivas. GPL-2.0-only queda aparte: la FSF no la considera compatible con Apache-2.0." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="g45-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="g45-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="g45-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="g45-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">PUEDE INCLUIRSE EN →</text>
+<rect x="30" y="130" width="160" height="80" rx="8" class="c-tra"/>
+<text x="110" y="164" class="t t-b" text-anchor="middle">MIT · BSD-2</text>
+<text x="110" y="186" class="t t-s" text-anchor="middle">PostgreSQL</text>
+<rect x="270" y="130" width="160" height="80" rx="8" class="c-tra"/>
+<text x="350" y="164" class="t t-b" text-anchor="middle">Apache-2.0</text>
+<text x="350" y="186" class="t t-s" text-anchor="middle">Kafka</text>
+<rect x="510" y="130" width="160" height="80" rx="8" class="c-red"/>
+<text x="590" y="164" class="t t-b" text-anchor="middle">GPL-3.0</text>
+<text x="590" y="186" class="t t-s" text-anchor="middle">barras (app)</text>
+<rect x="750" y="130" width="160" height="80" rx="8" class="c-apl"/>
+<text x="830" y="164" class="t t-b" text-anchor="middle">AGPL-3.0</text>
+<text x="830" y="186" class="t t-s" text-anchor="middle">Ghostscript</text>
+<path d="M190 170L268 170" class="ln" style="stroke-width:2.2" marker-end="url(#g45-m)"/>
+<text x="230" y="156" class="t t-s t-m" text-anchor="middle">cabe en</text>
+<path d="M430 170L508 170" class="ln" style="stroke-width:2.2" marker-end="url(#g45-m)"/>
+<text x="470" y="156" class="t t-s t-m" text-anchor="middle">cabe en</text>
+<path d="M670 170L748 170" class="ln" style="stroke-width:2.2" marker-end="url(#g45-m)"/>
+<text x="710" y="156" class="t t-s t-m" text-anchor="middle">cabe en</text>
+<rect x="150" y="330" width="220" height="70" rx="8" class="caja"/>
+<text x="260" y="358" class="t t-b" text-anchor="middle">Código propietario</text>
+<text x="260" y="378" class="t t-s t-m" text-anchor="middle">solo con avisos</text>
+<path d="M110 210L200 328" class="ln" style="stroke-width:1.8" marker-end="url(#g45-m)"/>
+<path d="M350 210L290 328" class="ln" style="stroke-width:1.8" marker-end="url(#g45-m)"/>
+<text x="60" y="290" class="t t-s t-m" text-anchor="start">permisivas y Apache</text>
+<text x="60" y="304" class="t t-s t-m" text-anchor="start">sí caben</text>
+<rect x="510" y="330" width="220" height="70" rx="8" class="caja s-warm" style="stroke-dasharray:5 4"/>
+<text x="620" y="358" class="t t-b k-warm" text-anchor="middle">GPL-2.0-only</text>
+<text x="620" y="378" class="t t-s k-warm" text-anchor="middle">no recibe a Apache-2.0</text>
+<path d="M350 210L520 328" class="ln s-warm ln-d" style="stroke-width:1.8" marker-end="url(#g45-w)"/>
+<text x="448" y="280" class="t t-b k-warm" text-anchor="middle">✗</text>
+<text x="750" y="360" class="t t-s t-m" text-anchor="start">GPL-3.0 y AGPL-3.0 se pueden</text>
+<text x="750" y="376" class="t t-s t-m" text-anchor="start">combinar entre sí (sección 13</text>
+<text x="750" y="392" class="t t-s t-m" text-anchor="start">de cada una).</text>
+<rect x="20" y="426" width="900" height="40" rx="8" class="caja"/>
+<text x="470" y="451" class="t t-s" text-anchor="middle">Regla práctica: con una dependencia de copyleft enlazada, el conjunto debe publicarse bajo esa licencia.</text>
+</svg></div><figcaption><b>Quién cabe dentro de quién.</b> Flechas dirigidas «puede incluirse en» entre las licencias: de MIT y BSD hacia Apache-2.0, de Apache-2.0 a GPL-3.0 y de GPL-3.0 a AGPL-3.0. Un nodo aparte, «Propietaria», recibe flechas solo de las permisivas. GPL-2.0-only queda separada: no recibe a Apache-2.0. La figura se lee de las licencias que menos exigen a las que más.</figcaption></figure><div class="prose"><p>Una forma práctica de ordenarlo es una secuencia de preguntas: ¿tiene licencia? Si no, no se puede usar. Si la tiene, ¿es permisiva o de copyleft? ¿Lo distribuyes o lo ofreces por la red? ¿Va dentro de tu programa o aparte? Cada respuesta cierra un camino o agrega una obligación.</p></div><figure class="fig fig-flujo" id="04-diagrama-6"><div class="lienzo"><svg viewBox="0 0 940 530" style="min-width:820px" role="img" aria-label="¿Puedo usar este código? Un árbol de decisión. Primera pregunta: ¿tiene licencia? Si no, todos los derechos están reservados: se pide permiso o se elige otro. Si la tiene, ¿es permisiva o de copyleft? Si es permisiva, se usa conservando los avisos. Si es de copyleft, ¿la distribuyes o la ofreces por la red? Si no, solo uso interno: no obliga a publicar, salvo que modifiques una AGPL. Si sí, ¿va dentro de tu programa o es un programa aparte? Dentro: el conjunto se publica bajo esa licencia, o se reemplaza el componente o se compra licencia comercial. Aparte: tu código queda libre y solo cumples lo del componente." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="g46-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="g46-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-warm"/></marker><marker id="g46-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="g46-t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="24" class="t t-xs t-b t-m" text-anchor="start">CUATRO PREGUNTAS, UN CAMINO</text>
+<rect x="20" y="190" width="200" height="76" rx="8" class="c-tra"/>
+<text x="120" y="220" class="t t-b" text-anchor="middle">1 ¿Tiene licencia?</text>
+<rect x="250" y="190" width="200" height="76" rx="8" class="c-tra"/>
+<text x="350" y="220" class="t t-b" text-anchor="middle">2 ¿Permisiva o</text>
+<text x="350" y="237" class="t t-b" text-anchor="middle">copyleft?</text>
+<rect x="480" y="190" width="200" height="76" rx="8" class="c-tra"/>
+<text x="580" y="220" class="t t-b" text-anchor="middle">3 ¿La distribuyes o la</text>
+<text x="580" y="237" class="t t-b" text-anchor="middle">ofreces por la red?</text>
+<rect x="710" y="190" width="200" height="76" rx="8" class="c-tra"/>
+<text x="810" y="220" class="t t-b" text-anchor="middle">4 ¿Va dentro de tu</text>
+<text x="810" y="237" class="t t-b" text-anchor="middle">programa o es aparte?</text>
+<rect x="250" y="44" width="200" height="84" rx="8" class="caja s-warm"/>
+<text x="350" y="66" class="t t-b k-warm" text-anchor="middle">No</text>
+<text x="350" y="86" class="t t-s" text-anchor="middle">Todos los derechos</text>
+<text x="350" y="100" class="t t-s" text-anchor="middle">reservados: pide permiso o</text>
+<text x="350" y="114" class="t t-s" text-anchor="middle">elige otra.</text>
+<rect x="250" y="350" width="200" height="84" rx="8" class="caja"/>
+<text x="350" y="372" class="t t-b" text-anchor="middle">Permisiva</text>
+<text x="350" y="392" class="t t-s" text-anchor="middle">Úsala y conserva los avisos</text>
+<text x="350" y="406" class="t t-s" text-anchor="middle">(y el NOTICE, si es Apache).</text>
+<rect x="480" y="350" width="200" height="84" rx="8" class="caja"/>
+<text x="580" y="372" class="t t-b" text-anchor="middle">Solo uso interno</text>
+<text x="580" y="392" class="t t-s" text-anchor="middle">No obliga a publicar (GPL);</text>
+<text x="580" y="406" class="t t-s" text-anchor="middle">con AGPL, solo si la</text>
+<text x="580" y="420" class="t t-s" text-anchor="middle">modificas.</text>
+<rect x="710" y="44" width="200" height="96" rx="8" class="c-red"/>
+<text x="810" y="66" class="t t-b" text-anchor="middle">Dentro del programa</text>
+<text x="810" y="86" class="t t-s" text-anchor="middle">El conjunto se publica bajo</text>
+<text x="810" y="100" class="t t-s" text-anchor="middle">esa licencia; o reemplazas el</text>
+<text x="810" y="114" class="t t-s" text-anchor="middle">componente o compras licencia</text>
+<text x="810" y="128" class="t t-s" text-anchor="middle">comercial.</text>
+<rect x="710" y="350" width="200" height="96" rx="8" class="c-enl"/>
+<text x="810" y="372" class="t t-b" text-anchor="middle">Programa aparte</text>
+<text x="810" y="392" class="t t-s" text-anchor="middle">Tu código queda libre;</text>
+<text x="810" y="406" class="t t-s" text-anchor="middle">cumples lo del componente</text>
+<text x="810" y="420" class="t t-s" text-anchor="middle">(ofrecer su código y sus</text>
+<text x="810" y="434" class="t t-s" text-anchor="middle">cambios).</text>
+<path d="M220 228L250 228" class="ln" style="stroke-width:2" marker-end="url(#g46-m)"/>
+<text x="235" y="216" class="t t-s t-m" text-anchor="middle">sí</text>
+<path d="M120 190L120 82" class="ln" style="stroke-width:2"/>
+<path d="M120 82L248 82" class="ln" style="stroke-width:2" marker-end="url(#g46-m)"/>
+<text x="76" y="140" class="t t-s t-m" text-anchor="middle">no</text>
+<path d="M450 228L480 228" class="ln" style="stroke-width:2" marker-end="url(#g46-m)"/>
+<text x="465" y="250" class="t t-s t-m" text-anchor="middle">copyleft</text>
+<path d="M350 266L350 348" class="ln" style="stroke-width:2" marker-end="url(#g46-m)"/>
+<text x="380" y="312" class="t t-s t-m" text-anchor="start">permisiva</text>
+<path d="M680 228L710 228" class="ln" style="stroke-width:2" marker-end="url(#g46-m)"/>
+<text x="695" y="216" class="t t-s t-m" text-anchor="middle">sí</text>
+<path d="M580 266L580 348" class="ln" style="stroke-width:2" marker-end="url(#g46-m)"/>
+<text x="610" y="312" class="t t-s t-m" text-anchor="start">no, solo la uso</text>
+<path d="M810 190L810 142" class="ln" style="stroke-width:2" marker-end="url(#g46-m)"/>
+<text x="824" y="168" class="t t-s t-m" text-anchor="start">dentro</text>
+<path d="M810 266L810 348" class="ln" style="stroke-width:2" marker-end="url(#g46-m)"/>
+<text x="824" y="312" class="t t-s t-m" text-anchor="start">aparte</text>
+<rect x="20" y="470" width="900" height="44" rx="8" class="caja" style="stroke-dasharray:5 4"/>
+<text x="470" y="496" class="t t-s" text-anchor="middle">Una guía para razonar, no asesoría legal: en la duda, se pregunta a la persona abogada de la empresa.</text>
+</svg></div><figcaption><b>¿Puedo usar este código?</b> Un árbol de decisión de cuatro preguntas. Sin licencia: no, se pide permiso o se elige otro. Con licencia permisiva: sí, conservando avisos. Con copyleft: depende de si lo distribuyes o lo ofreces como servicio y de si va dentro de tu programa o aparte. Cada hoja termina en una acción: avisar, publicar el conjunto bajo la misma licencia, ofrecer el código modificado, o no obligar a nada.</figcaption></figure><div class="lab" id="04-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Compatibilidad de licencias: combina las dependencias de Reparto Ejemplo</h3></div><p class="hint">Marca qué dependencias incluyes, cómo se integran (dentro de tu programa o como programa aparte) y bajo qué licencia quieres publicar el resultado. El laboratorio calcula la licencia mínima que arrastra tu mezcla, te dice si puedes publicar bajo la que elegiste o por qué no, y lista las obligaciones de cada dependencia. Prueba con Ghostscript enlazada, con Ghostscript aparte y con la biblioteca de barras GPL-3.0 en la app y en tu servidor.</p><style>
+[id="04-lab-1"] .e04a-tabla{display:grid;gap:6px}
+[id="04-lab-1"] .e04a-f{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1.6fr);gap:6px 10px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--card)}
+[id="04-lab-1"] .e04a-f.off{opacity:.5}
+[id="04-lab-1"] .e04a-f label{display:flex;gap:8px;align-items:center;font:600 .9rem var(--f-display);color:var(--ink)}
+[id="04-lab-1"] .e04a-lic{font:600 .8rem var(--f-mono);color:var(--muted)}
+[id="04-lab-1"] .e04a-lic.cl{color:var(--warm)}
+[id="04-lab-1"] .e04a-ctl{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font:400 .82rem var(--f-body);color:var(--muted)}
+[id="04-lab-1"] .e04a-esp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+[id="04-lab-1"] .e04a-c{border:1.5px solid var(--line);border-radius:8px;padding:8px 6px;text-align:center;font:600 .8rem var(--f-display);color:var(--muted);background:var(--paper);display:grid;gap:4px;align-content:start;min-height:78px}
+[id="04-lab-1"] .e04a-c.ok{color:var(--ink);background:var(--good-soft);border-color:var(--good)}
+[id="04-lab-1"] .e04a-c.elige{box-shadow:inset 0 -4px 0 var(--accent)}
+[id="04-lab-1"] .e04a-c small{font:400 .72rem var(--f-body);color:var(--muted)}
+[id="04-lab-1"] .e04a-m{font:700 .7rem var(--f-display);letter-spacing:.04em;text-transform:uppercase;color:var(--accent)}
+[id="04-lab-1"] .e04a-m.min{color:var(--warm)}
+[id="04-lab-1"] .e04a-det{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+[id="04-lab-1"] .e04a-det li{border-left:3px solid var(--line);padding:4px 10px;font:400 .88rem var(--f-body);color:var(--ink)}
+[id="04-lab-1"] .e04a-det li.warn{border-left-color:var(--warm);background:var(--warm-soft)}
+[id="04-lab-1"] .e04a-det li.good{border-left-color:var(--good)}
+[id="04-lab-1"] .e04a-det b{font-family:var(--f-display)}
+[id="04-lab-1"] .e04a-sub{font:700 .78rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+@media (max-width:620px){[id="04-lab-1"] .e04a-f{grid-template-columns:minmax(0,1fr)}[id="04-lab-1"] .e04a-esp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="opciones">
+  <label>Licencia con la que quieres publicar tu código de la app
+    <select id="e04a-dest">
+      <option value="0">Propietaria (código cerrado)</option>
+      <option value="1m">MIT</option>
+      <option value="1a">Apache-2.0</option>
+      <option value="2">GPL-3.0</option>
+      <option value="3">AGPL-3.0</option>
+    </select>
+  </label>
+</div>
+<div class="e04a-sub">Las dependencias que incluyes</div>
+<div class="e04a-tabla" id="e04a-tabla"></div>
+<div class="btns">
+  <button type="button" id="e04a-rei">Reiniciar</button>
+  <button type="button" id="e04a-gs">Probar: Ghostscript enlazada y modificada</button>
+  <button type="button" id="e04a-bar">Probar: la biblioteca de barras en tu servidor</button>
+</div>
+<div class="e04a-sub">La licencia que arrastra tu mezcla</div>
+<div class="e04a-esp" id="e04a-esp"></div>
+<div class="readout texto" id="e04a-out" aria-live="polite"></div>
+<ul class="e04a-det" id="e04a-det"></ul>
+<p class="hint">Es un modelo simplificado de las reglas generales (distribución, enlace y servicio en red) para razonar, no asesoría legal. Qué cuenta como «programa aparte» depende de cómo se comuniquen los componentes y es discutido; ante la duda, se consulta a una persona abogada o se elige una dependencia permisiva.</p></div><div class="practica"><div class="practica-title"><span class="tag">En la terminal</span><h3>Lista las licencias de las dependencias de un proyecto</h3></div><p>Necesitas Node.js y <code>npm</code> (para <code>license-checker</code>) o Python 3 (para <code>pip-licenses</code>). Hazlo en una carpeta de prueba, no en un proyecto con datos sensibles: es solo lectura. Si tienes un proyecto propio, úsalo; si no, crea uno con dos paquetes populares.</p><div class="cmds"><div class="cmd-panel" data-so="win mac linux"><div class="cmd-l"><code>mkdir prueba-licencias</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>cd prueba-licencias</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>npm init -y</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>npm install express leaflet</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>npx license-checker --summary</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>npx license-checker --csv</code><button type="button" class="copiar">Copiar</button></div></div></div><p>Si trabajas en Python, hazlo dentro de un entorno virtual:</p><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><p class="cmd-nota">Windows (PowerShell)</p><div class="cmd-l"><code>python -m venv venv</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>venv\Scripts\pip install pip-licenses requests</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>venv\Scripts\pip-licenses --order=license --format=markdown</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>python3 -m venv venv</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>venv/bin/pip install pip-licenses requests</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>venv/bin/pip-licenses --order=license --format=markdown</code><button type="button" class="copiar">Copiar</button></div></div></div><ol class="steps"><li><span>Mira el resumen: ¿cuántas licencias distintas hay y cuál domina?</span></li><li><span>Busca en la lista cualquier licencia que no sea MIT, BSD, ISC (<i>Internet Systems Consortium</i>, una licencia permisiva muy corta) o Apache.</span></li><li><span>Para cualquier paquete con una licencia que no reconozcas, busca su identificador en <code>https://spdx.org/licenses/</code> y lee qué exige.</span></li></ol><p><b>Qué observar:</b> con <code>express</code> y <code>leaflet</code>, el resumen muestra entre 60 y 70 entradas, casi todas MIT, con unas pocas ISC, BSD-2-Clause y BSD-3-Clause (el número exacto cambia con las versiones). En el entorno de Python con <code>requests</code> aparece una de <b>copyleft débil</b>: <code>certifi</code> bajo <b>MPL-2.0</b>, que exige compartir los cambios hechos a <i>sus</i> archivos pero no obliga a publicar tu programa. Ninguna lectura rápida del nombre lo revela: por eso se mira la lista antes de depender.</p></div></section>
+<section><h2>DRM y el derecho a modificar lo que compraste</h2><div class="prose"><p>Hasta aquí, quien tiene el código está del lado del autor. Pero hay un lado B: cuando compras un producto con software dentro (un teléfono, un tractor, un lector de libros), ¿puedes repararlo, modificarlo o abrirlo? Las <b>medidas tecnológicas de protección</b> o <b>DRM</b> (<i>Digital Rights Management</i>, gestión de derechos digitales) son candados técnicos (cifrado, firmas, bloqueos de región) que limitan lo que puedes hacer con una obra o un dispositivo. En Estados Unidos, la sección 1201 de la ley <b>DMCA</b> (<i>Digital Millennium Copyright Act</i>, 1998) prohíbe <b>eludirlos</b> aunque el fin sea legítimo, y cada tres años la Oficina de Derechos de Autor concede <b>exenciones</b> limitadas (por ejemplo, para reparar ciertos aparatos). La Unión Europea tiene una prohibición parecida en su directiva de 2001 sobre derecho de autor en la sociedad de la información, con excepciones propias.</p><p>Lo que está en juego es la idea de <b>propiedad</b>. Cuando «compras» un libro electrónico, a menudo compras una licencia revocable. En julio de 2009, Amazon borró de los lectores Kindle de sus clientes, de forma remota, copias de <i>1984</i> y <i>Rebelión en la granja</i> de George Orwell, porque la empresa que las había subido a su tienda no tenía los derechos, y reembolsó el precio. Su fundador y director ejecutivo, Jeff Bezos, pidió disculpas por una solución «estúpida, irreflexiva y dolorosamente alejada de nuestros principios». Una demanda terminó en un acuerdo en el que Amazon prometió no retirar libros de los aparatos de manera unilateral en el futuro. Lo que vale como enseñanza no es la anécdota: es que un candado que el proveedor controla permite que el producto cambie después de comprarlo.</p><p>Hay respuestas. El <b>derecho a reparar</b> (<i>right to repair</i>) es el conjunto de leyes que obligan a los fabricantes a ofrecer piezas, manuales y herramientas, y a no impedir con candados de software que otros reparen. La Directiva (UE) 2024/1799 sobre la reparación de bienes, adoptada en junio de 2024, obliga a los Estados a aplicarla a partir del 31 de julio de 2026 e impone a los fabricantes reparar productos de varias categorías. Las licencias libres son la otra respuesta: la GPL-3.0 incluye la cláusula de instalación que se mencionó, y quien compra un aparato con software GPL puede exigir lo necesario para instalar su propia versión. Para quien construye, la pregunta práctica es una decisión de diseño: ¿el producto se puede reparar, actualizar o dejar funcionando si la empresa desaparece? El <a href="11-sostenibilidad.html">capítulo 11</a> retoma el derecho a reparar desde el costo ambiental, y el <a href="05-comunes-digitales.html">capítulo 5</a> trata de lo que ocurre cuando las licencias cambian.</p></div></section>
+<section><h2>Los derechos de autor del entrenamiento de modelos están en IA responsable</h2><div class="prose"><p>La pregunta de si entrenar un modelo con obras protegidas es uso permitido, y quién es autor de lo que genera un modelo, es de otro curso y no se desarrolla aquí. Está en el capítulo <a href="https://aaramirez.github.io/ia-responsable/04-derechos-de-autor.html" target="_blank" rel="noopener">Derechos de autor</a> de IA responsable.</p></div><div class="lab" id="04-lab-2"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Permitido o no: ocho usos de un código ajeno</h3></div><p class="hint">Para cada uno de ocho usos de un código con licencia, decide si respeta la licencia. Al revisar, el laboratorio muestra qué dice la licencia y por qué. Aquí hay consenso: las licencias son contratos con condiciones claras, y un uso o las cumple o no las cumple.</p><style>
+[id="04-lab-2"] .e04b-lista{display:grid;gap:8px}
+[id="04-lab-2"] .e04b-f{display:grid;gap:6px;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--card)}
+[id="04-lab-2"] .e04b-f.ok{border-color:var(--good);background:var(--good-soft)}
+[id="04-lab-2"] .e04b-f.mal{border-color:var(--warm);background:var(--warm-soft)}
+[id="04-lab-2"] .e04b-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;align-items:center}
+[id="04-lab-2"] .e04b-q{font:500 .95rem var(--f-body);color:var(--ink)}
+[id="04-lab-2"] .e04b-n{font:700 .75rem var(--f-display);color:var(--muted);margin-right:6px}
+[id="04-lab-2"] .e04b-bt{display:flex;gap:6px}
+[id="04-lab-2"] .e04b-bt button{font:600 .82rem var(--f-display);padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);cursor:pointer}
+[id="04-lab-2"] .e04b-bt button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+[id="04-lab-2"] .e04b-fb{font:400 .88rem var(--f-body);color:var(--ink);display:grid;gap:2px}
+[id="04-lab-2"] .e04b-fb b{font-family:var(--f-display)}
+[id="04-lab-2"] .e04b-barra{display:flex;height:14px;border-radius:7px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+[id="04-lab-2"] .e04b-barra i{display:block;height:100%;background:var(--good);transition:width .25s}
+@media (max-width:520px){[id="04-lab-2"] .e04b-top{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){[id="04-lab-2"] .e04b-barra i{transition:none}}
+</style>
+<div class="e04b-lista" id="e04b-lista"></div>
+<div class="btns">
+  <button type="button" class="primary" id="e04b-rev">Revisar mis respuestas</button>
+  <button type="button" id="e04b-rei">Reiniciar</button>
+</div>
+<div class="e04b-barra" role="img" aria-label="Aciertos"><i id="e04b-bar" style="width:0%"></i></div>
+<div class="readout texto" id="e04b-out" aria-live="polite"></div>
+<p class="hint">Cada caso supone que el código viene de un proyecto real con la licencia indicada, en su versión estándar, y que no tienes un acuerdo aparte con el titular. Las licencias son contratos con condiciones claras, y por eso aquí hay respuesta; qué cuenta como «programa aparte» o «obra derivada» en casos de frontera es discutible y no se pregunta.</p></div><div class="caso"><b>Un caso real</b><p><b>Artifex contra Hancom (2016-2017).</b> Artifex Software, la empresa que desarrolla Ghostscript, ofrece el programa bajo AGPL o con una licencia comercial de pago. En 2016 demandó en California a Hancom, una empresa surcoreana, por incorporar Ghostscript en su procesador de textos sin comprar la licencia comercial y sin cumplir la AGPL: según la demanda, no avisó a los usuarios ni distribuyó el código fuente. Hancom pidió que se desestimara el caso; en 2017, la magistrada Jacqueline Scott Corley lo rechazó y consideró suficientemente alegado que existía un contrato: quien usa el programa sin obtener una licencia comercial acepta los términos de la AGPL. Las partes llegaron después a un acuerdo confidencial, de modo que no hay una sentencia de fondo; pero el auto se cita desde entonces como señal de que las licencias libres se hacen cumplir ante un tribunal, también como contratos. Lección: la licencia es un compromiso que alguien en la empresa debe conocer antes de enviar el producto.</p></div><div class="ml"><b>En la práctica</b><p><b>Dónde vive esto hoy.</b> Los equipos llevan un inventario de licencias dentro del proceso de desarrollo. Las herramientas comunes son <code>license-checker</code> y <code>pip-licenses</code>, escáneres de composición de software (como FOSSA, Black Duck o Snyk, ejemplos del mercado) y la lista de materiales de software o <b>SBOM</b> (<i>Software Bill of Materials</i>), que usa formatos como SPDX y CycloneDX (de OWASP, <i>Open Worldwide Application Security Project</i>). En los repositorios, los archivos llevan la cabecera <code>SPDX-License-Identifier: MIT</code>, y la especificación <b>REUSE</b> (<i>reutilizar</i>) de la Free Software Foundation Europe ayuda a que cada archivo declare su licencia y su autor. Los proyectos que reciben contribuciones piden un <b>DCO</b> (<i>Developer Certificate of Origin</i>, certificado de origen) o un <b>CLA</b> (<i>Contributor License Agreement</i>, acuerdo de licencia de contribuyente) para saber de quién es cada línea. Y las empresas que dependen del código abierto tienen una oficina de programas de código abierto (<i>Open Source Program Office</i>, OSPO) que fija la política: qué licencias se aceptan, quién aprueba una excepción.</p></div></section>
+<section><h2>La idea clave</h2><div class="prose"><p>El derecho de autor protege la expresión del código y no la idea, las patentes son discutidas, el secreto protege lo que no se publica, y la marca protege el nombre. Casi todo el software que se comparte lo hace por licencia: las permisivas piden avisos, el copyleft pide compartir lo derivado, la AGPL lo extiende al servicio en red, y mezclarlas tiene reglas de compatibilidad que se deben verificar, porque el código ajeno no es una piedra sino un contrato. Lo que compras con software dentro depende de tu licencia y de los candados que te pongan. Usar código ajeno es aceptar su licencia: se lee antes de depender de él.</p></div></section>
+<section><h2>Pruébate</h2><div class="quiz"><h3>Pruébate</h3><details><summary>¿Por qué el método de pago al repartidor (1,80 USD más 0,45 USD por km) no se protege con derechos de autor pero su código sí?</summary><p>Los derechos de autor protegen la expresión (el texto del código), no las ideas, métodos o procesos; cualquiera puede implementar el mismo método con su propio código.</p></details><details><summary>Un repositorio público no tiene archivo de licencia. ¿Puedes copiar su código en tu producto?</summary><p>No: sin licencia aplican los derechos de autor por omisión y nadie puede reproducir, distribuir ni crear obras derivadas sin permiso. Se pide permiso o se elige otra biblioteca.</p></details><details><summary>¿Qué decidió la Corte Suprema de Estados Unidos en Google contra Oracle (2021)?</summary><p>Que copiar unas 11.500 líneas de declaración de la API de Java fue uso justo, por seis votos contra dos. No decidió si las API tienen derechos de autor: lo dio por supuesto para efectos del argumento.</p></details><details><summary>¿Qué obliga la sección 13 de la AGPL-3.0 y en qué se diferencia de la GPL?</summary><p>Si modificas el programa, debes ofrecer el código fuente de tu versión a todos los usuarios que interactúan con ella por la red; la GPL solo se activa al distribuir copias.</p></details><details><summary>La app de repartidores incluye una biblioteca GPL-3.0 y se publica en una tienda de aplicaciones. ¿Qué opciones tiene el equipo?</summary><p>Publicar toda la app bajo GPL-3.0 con su código fuente, reemplazar la biblioteca por una de licencia permisiva, sacarla de la app (por ejemplo, mover esa función al servidor), o conseguir una licencia comercial.</p></details><details><summary>¿Qué diferencia hay entre software libre y código abierto?</summary><p>Casi ninguna en las licencias que aprueban; es de énfasis: la FSF habla de libertad del usuario (cuatro libertades) y la OSI de una metodología de desarrollo, con la Definición de Código Abierto.</p></details><details><summary>¿Por qué se dice que Apache-2.0 es compatible con GPL-3.0 pero no con GPL-2.0-only?</summary><p>La FSF considera que las cláusulas de patentes y de indemnización de Apache son restricciones adicionales que la GPL-2.0 no permite; la GPL-3.0 las acepta.</p></details></div></section>
+<section><h2>Para investigar</h2><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>La Corte ponderó la cantidad copiada, el propósito y el efecto en el mercado de Oracle. ¿Cuál es el cuarto factor del uso justo y cómo se ponderan entre sí?<small>Pista: busca «fair use four factors 17 U.S.C. 107».</small></li><li>¿Qué es la «excepción de classpath» (<i>classpath exception</i>) y por qué se añade a la GPL en proyectos como OpenJDK?<small>Pista: busca «GPL classpath exception».</small></li><li>¿En qué se diferencian las licencias Creative Commons CC BY y CC BY-SA, y por qué se usan para documentación y datos más que para código?<small>Pista: busca «Creative Commons BY vs BY-SA software».</small></li><li>En la práctica, ¿qué debe hacer una persona que contribuye a un proyecto con DCO y qué en uno con CLA?<small>Pista: busca «DCO Signed-off-by git commit -s» y «CLA assistant».</small></li><li>¿Qué son los «derechos morales» del autor y por qué no se pueden ceder en muchos países de la región?<small>Pista: busca «moral rights droit moral Berne artículo 6bis».</small></li></ol></div></section>
+<section><h2>Para saber más</h2><div class="vids"><span>Para saber más</span><a class="vid" href="https://www.law.cornell.edu/supremecourt/text/18-956" target="_blank" rel="noopener">Google LLC v. Oracle America, Inc., 593 U.S. ___ (2021) <small>el texto del fallo de la Corte Suprema, en inglés</small></a><a class="vid" href="https://www.law.cornell.edu/supremecourt/text/13-298" target="_blank" rel="noopener">Alice Corp. v. CLS Bank International (2014) <small>el fallo que fijó la prueba de dos pasos para patentes de software, en inglés</small></a><a class="vid" href="https://www.apache.org/licenses/GPL-compatibility.html" target="_blank" rel="noopener">Fundación Apache, «Apache License v2.0 and GPL Compatibility» <small>por qué Apache-2.0 cabe en GPL-3.0 y no al revés, en inglés</small></a><a class="vid" href="https://choosealicense.com/" target="_blank" rel="noopener">choosealicense.com <small>guía de GitHub para entender y elegir licencias, en inglés</small></a><a class="vid" href="https://spdx.org/licenses/" target="_blank" rel="noopener">SPDX, lista de licencias <small>los identificadores de licencias que usan las herramientas, en inglés</small></a><a class="vid" href="https://opensource.org/osd" target="_blank" rel="noopener">Open Source Initiative, la Definición de Código Abierto <small>los diez criterios, en inglés</small></a><a class="vid" href="https://ghostscript.com/licensing/" target="_blank" rel="noopener">Ghostscript, licencias <small>las opciones AGPL y comercial que ofrece Artifex, en inglés</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function () {
+  var raiz = document.querySelector('[id="04-lab-1"]');
+  var $ = function (id) { return raiz.querySelector('#e04a-' + id); };
+  var D = [
+    { id: 'react', n: 'react', lic: 'MIT', t: 'perm', uso: 'interfaz web' },
+    { id: 'leaflet', n: 'leaflet', lic: 'BSD-2-Clause', t: 'perm', uso: 'mapas' },
+    { id: 'express', n: 'express', lic: 'MIT', t: 'perm', uso: 'API en Node.js' },
+    { id: 'kafka', n: 'Apache Kafka', lic: 'Apache-2.0', t: 'apache', uso: 'mensajería' },
+    { id: 'pg', n: 'PostgreSQL', lic: 'Licencia PostgreSQL', t: 'perm', uso: 'base de datos' },
+    { id: 'osrm', n: 'osrm-backend', lic: 'BSD-2-Clause', t: 'perm', uso: 'cálculo de rutas' },
+    { id: 'gs', n: 'Ghostscript', lic: 'AGPL-3.0', t: 'agpl', uso: 'recibos en PDF (servidor)' },
+    { id: 'barras', n: 'Lectura de códigos de barras', lic: 'GPL-3.0', t: 'gpl', uso: 'app móvil de repartidores' }
+  ];
+  var DEST = { '0': ['propietaria', 0], '1m': ['MIT', 1], '1a': ['Apache-2.0', 1], '2': ['GPL-3.0', 2], '3': ['AGPL-3.0', 3] };
+  var ESP = [['Cualquiera', 'incluida propietaria'], ['MIT o Apache-2.0', 'permisivas'], ['GPL-3.0', 'copyleft fuerte'], ['AGPL-3.0', 'copyleft de red']];
+  var est = {};
+  function reset() {
+    est = {};
+    D.forEach(function (d) { est[d.id] = { on: true, modo: d.id === 'gs' ? 'aparte' : 'dentro', mod: false }; });
+    $('dest').value = '0';
+  }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function construir() {
+    var t = $('tabla'); t.innerHTML = '';
+    D.forEach(function (d) {
+      var f = document.createElement('div'); f.className = 'e04a-f'; f.id = 'e04a-f-' + d.id;
+      var ctl = '';
+      if (d.t === 'gpl') ctl = '<select aria-label="Cómo se integra ' + esc(d.n) + '" data-id="' + d.id + '" data-k="modo"><option value="dentro">Dentro de la app que se distribuye</option><option value="aparte">Aparte: en tu servidor, sin entregarla</option></select>';
+      if (d.t === 'agpl') ctl = '<select aria-label="Cómo se integra ' + esc(d.n) + '" data-id="' + d.id + '" data-k="modo"><option value="dentro">Enlazada dentro de tu programa</option><option value="aparte">Programa aparte (proceso o servicio)</option></select>' +
+        '<label><input type="checkbox" data-id="' + d.id + '" data-k="mod"> la modificas</label>';
+      f.innerHTML = '<label><input type="checkbox" data-id="' + d.id + '" data-k="on" checked> ' + esc(d.n) + '</label><span class="e04a-lic' + ((d.t === 'gpl' || d.t === 'agpl') ? ' cl' : '') + '">' + esc(d.lic) + '</span><span class="e04a-ctl">' + (ctl || esc(d.uso)) + '</span>';
+      t.appendChild(f);
+    });
+    Array.prototype.forEach.call(t.querySelectorAll('input,select'), function (el) {
+      el.addEventListener('change', function () {
+        var e = est[el.dataset.id];
+        if (el.dataset.k === 'on') e.on = el.checked;
+        else if (el.dataset.k === 'mod') e.mod = el.checked;
+        else e.modo = el.value;
+        pintar();
+      });
+    });
+  }
+  function sincronizar() {
+    D.forEach(function (d) {
+      var f = $('f-' + d.id), e = est[d.id];
+      f.className = 'e04a-f' + (e.on ? '' : ' off');
+      Array.prototype.forEach.call(f.querySelectorAll('input,select'), function (el) {
+        if (el.dataset.k === 'on') el.checked = e.on;
+        else if (el.dataset.k === 'mod') { el.checked = e.mod; el.disabled = !e.on; }
+        else { el.value = e.modo; el.disabled = !e.on; }
+      });
+    });
+  }
+  function calcular() {
+    var req = 0, items = [], arrastra = [], pub = false;
+    D.forEach(function (d) {
+      var e = est[d.id]; if (!e.on) return;
+      if (d.t === 'perm') items.push(['good', d.n + ' (' + d.lic + ')', 'conserva el aviso de derechos de autor y el texto de la licencia' + (d.lic === 'BSD-2-Clause' ? ' (en binarios, también en la documentación)' : '') + '. No limita tu licencia.']);
+      else if (d.t === 'apache') items.push(['good', d.n + ' (Apache-2.0)', 'conserva el aviso y el archivo NOTICE (los avisos de atribución que el proyecto pide mantener), incluye el texto de la licencia e indica los cambios que hagas. Te da una licencia de las patentes del autor sobre lo licenciado. Cabe en GPL-3.0 y AGPL-3.0.']);
+      else if (d.t === 'gpl') {
+        if (e.modo === 'dentro') { req = Math.max(req, 2); arrastra.push(d.n); items.push(['warn', d.n + ' (GPL-3.0) dentro de la app', 'la app se distribuye a los repartidores: el conjunto debe publicarse bajo GPL-3.0 (o AGPL-3.0) con su código fuente. Salidas: publicar bajo GPL-3.0, reemplazar la biblioteca por una permisiva, mover esa función al servidor o pedir una licencia comercial.']); }
+        else items.push(['good', d.n + ' (GPL-3.0) en tu servidor', 'la GPL se activa al distribuir: ejecutarla en tu servidor, sin entregarla, no obliga a publicar nada. Si algún día entregas ese programa a otros, tendrás que ofrecer su código fuente.']);
+      } else if (d.t === 'agpl') {
+        if (e.modo === 'dentro') { req = Math.max(req, 3); arrastra.push(d.n); items.push(['warn', d.n + ' (AGPL-3.0) enlazada', 'tu programa pasa a ser una obra derivada que además se ofrece por la red: el conjunto debe ser AGPL-3.0 y ofrecer el código a quienes interactúan con él por la red. Salidas: AGPL-3.0, otra herramienta de PDF, o la licencia comercial de Artifex.']); }
+        else if (e.mod) { pub = true; items.push(['warn', d.n + ' (AGPL-3.0), aparte y modificada', 'tu código no queda cubierto, pero la sección 13 te obliga a ofrecer el código fuente de tu versión modificada a quienes interactúan con ella por la red. Qué cuenta como «interactuar» cuando trabaja detrás de tu servicio es discutible: lo prudente es no modificarla o comprar la licencia comercial.']); }
+        else items.push(['good', d.n + ' (AGPL-3.0), aparte y sin modificar', 'tu código no queda cubierto y, sin modificarla, no hay nada que publicar por usarla en un servicio. Lo que queda por revisar es que de verdad sea un programa aparte.']);
+      }
+    });
+    return { req: req, items: items, arrastra: arrastra, pub: pub };
+  }
+  function pintar() {
+    sincronizar();
+    var c = calcular(), v = $('dest').value, dd = DEST[v], lvl = dd[1];
+    var esp = $('esp'); esp.innerHTML = '';
+    ESP.forEach(function (e, i) {
+      var d = document.createElement('div');
+      d.className = 'e04a-c' + (i >= c.req ? ' ok' : '') + (i === lvl ? ' elige' : '');
+      d.innerHTML = '<span>' + esc(e[0]) + '</span><small>' + esc(e[1]) + '</small>' + (i === c.req ? '<span class="e04a-m min">mínimo de tu mezcla</span>' : '') + (i === lvl ? '<span class="e04a-m">tu elección</span>' : '');
+      esp.appendChild(d);
+    });
+    var ok = lvl >= c.req, msg;
+    var algunaDep = D.some(function (d) { return est[d.id].on; });
+    if (!algunaDep) msg = 'No incluiste ninguna dependencia: no hay nada que combinar. Marca algunas para ver qué licencia arrastran.';
+    else if (ok) msg = 'Sí puedes mantener tu código como ' + dd[0] + ': ' + (c.req === 0 ? 'ninguna dependencia obliga a abrir tu código y las que incluyes solo piden avisos' + (c.pub ? ', con una excepción: tu código no queda cubierto, pero debes publicar tus cambios a Ghostscript (sección 13 de la AGPL) para quienes lo usan por la red.' : '.') : 'tu elección alcanza el mínimo que arrastra tu mezcla (' + ESP[c.req][0] + ').' + (c.pub ? ' Además, debes publicar tus cambios a Ghostscript para quienes lo usan por la red.' : ''));
+    else if (lvl === 0) msg = 'No puedes dejar tu código como propietario: ' + c.arrastra.join(' y ') + ' arrastra' + (c.arrastra.length > 1 ? 'n' : '') + ' el conjunto que distribuyes a ' + ESP[c.req][0] + '. Opciones: publicar bajo esa licencia, reemplazar la dependencia, pasarla a un programa aparte o conseguir una licencia comercial.' + (c.pub ? ' Y debes publicar tus cambios a Ghostscript.' : '');
+    else msg = 'Tu código puede seguir bajo ' + dd[0] + ' (es compatible), pero el conjunto que distribuyes debe ir bajo ' + ESP[c.req][0] + ', porque ' + c.arrastra.join(' y ') + ' lo arrastra' + (c.arrastra.length > 1 ? 'n' : '') + '. Si no lo quieres, puedes reemplazar la dependencia, pasarla a un programa aparte o conseguir una licencia comercial.' + (c.pub ? ' Y debes publicar tus cambios a Ghostscript.' : '');
+    $('out').innerHTML = '<span>' + esc(msg) + '</span>';
+    var ul = $('det'); ul.innerHTML = '';
+    c.items.forEach(function (it) {
+      var li = document.createElement('li'); li.className = it[0];
+      li.innerHTML = '<b>' + esc(it[1]) + ':</b> ' + esc(it[2]);
+      ul.appendChild(li);
+    });
+  }
+  $('dest').addEventListener('change', pintar);
+  $('rei').addEventListener('click', function () { reset(); pintar(); });
+  $('gs').addEventListener('click', function () { est.gs.on = true; est.gs.modo = 'dentro'; est.gs.mod = true; pintar(); });
+  $('bar').addEventListener('click', function () { est.barras.on = true; est.barras.modo = 'aparte'; pintar(); });
+  reset(); construir(); pintar();
+})();
+</script>
+<script>
+(function () {
+  var raiz = document.querySelector('[id="04-lab-2"]');
+  var $ = function (id) { return raiz.querySelector('#e04b-' + id); };
+  var Q = [
+    ['Copias en tu app propietaria una función de una biblioteca MIT y conservas el aviso de copyright y el texto de la licencia.', true,
+     'La MIT permite usar, copiar, modificar y distribuir, incluso en software propietario, con una sola condición: conservar el aviso de derechos de autor y el texto de la licencia. Aquí se cumple.'],
+    ['Copias esa misma función MIT y borras el aviso de copyright y el texto de la licencia para que el archivo se vea «limpio».', false,
+     'Conservar el aviso y el texto es la única condición de la MIT. Quitarlos incumple la licencia, y sin licencia vigente no tienes permiso de copiar.'],
+    ['Modificas una biblioteca Apache-2.0, la incluyes en tu producto propietario, conservas el aviso y el NOTICE e indicas que la cambiaste.', true,
+     'Apache-2.0 permite productos propietarios. Pide conservar avisos y NOTICE, incluir el texto de la licencia e indicar los cambios, y no exige publicar tu código.'],
+    ['Incrustas en la app móvil propietaria una biblioteca GPL-3.0 y la publicas en una tienda de aplicaciones sin publicar tu código.', false,
+     'Publicar en una tienda es distribuir. La GPL-3.0 exige que el programa derivado completo se ofrezca bajo GPL-3.0 con su código fuente a quienes lo reciben. Salidas: publicar bajo GPL-3.0, reemplazar la biblioteca, moverla al servidor o pedir licencia comercial.'],
+    ['Modificas un programa GPL-3.0 para uso interno de tu empresa, lo ejecutas en tus servidores y no lo entregas a nadie fuera de ella.', true,
+     'La GPL se activa al distribuir copias. Usar una versión modificada dentro de la empresa, sin entregarla a terceros, no obliga a publicar el código.'],
+    ['Modificas un programa AGPL-3.0, lo ofreces como servicio web a tus clientes y no publicas tus cambios.', false,
+     'La sección 13 de la AGPL-3.0 obliga a quien modifica el programa a ofrecer el código fuente de su versión a todos los usuarios que interactúan con ella por la red. Es justo el caso que la AGPL añadió a la GPL.'],
+    ['Copias en tu producto una función de un repositorio público de GitHub que no tiene ningún archivo de licencia.', false,
+     'Sin licencia, aplican los derechos de autor por omisión: nadie puede reproducir, distribuir ni crear obras derivadas sin permiso. Que el repositorio sea público no es una licencia. Se pide permiso al autor o se elige otra biblioteca.'],
+    ['Distribuyes en tu producto un binario LGPL-2.1 enlazado dinámicamente, incluyes el texto de la licencia y permites que el usuario reemplace la biblioteca por otra versión.', true,
+     'La LGPL está pensada para esto: puedes enlazar la biblioteca desde un programa propietario si cumples sus condiciones (aviso, texto, ofrecer el código de la biblioteca y permitir sustituirla). Lo que sí debe seguir libre son los cambios que hagas a la biblioteca misma.']
+  ];
+  var resp = [], revisado = false;
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function nf(x) { return Number(x).toLocaleString('es-ES'); }
+  function construir() {
+    var lista = $('lista'); lista.innerHTML = ''; resp = [];
+    Q.forEach(function (q, i) {
+      resp.push(null);
+      var f = document.createElement('div'); f.className = 'e04b-f'; f.id = 'e04b-f' + i;
+      f.innerHTML = '<div class="e04b-top"><div class="e04b-q"><span class="e04b-n">' + (i + 1) + '</span>' + esc(q[0]) + '</div>' +
+        '<div class="e04b-bt"><button type="button" data-i="' + i + '" data-v="1" aria-pressed="false">Permitido</button><button type="button" data-i="' + i + '" data-v="0" aria-pressed="false">No permitido</button></div></div>' +
+        '<div class="e04b-fb" id="e04b-b' + i + '" hidden></div>';
+      lista.appendChild(f);
+    });
+    Array.prototype.forEach.call(lista.querySelectorAll('button'), function (b) {
+      b.addEventListener('click', function () {
+        var i = +b.dataset.i; resp[i] = b.dataset.v === '1';
+        Array.prototype.forEach.call(b.parentNode.querySelectorAll('button'), function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        if (revisado) limpiar();
+      });
+    });
+  }
+  function limpiar() {
+    revisado = false;
+    Q.forEach(function (q, i) { $('f' + i).className = 'e04b-f'; $('b' + i).hidden = true; });
+    $('bar').style.width = '0%';
+    $('out').innerHTML = '<span>Cambiaste una respuesta: revisa de nuevo para ver el resultado.</span>';
+  }
+  function revisar() {
+    var ok = 0, resp_n = 0;
+    Q.forEach(function (q, i) {
+      var f = $('f' + i), b = $('b' + i); b.hidden = false;
+      var r = resp[i];
+      if (r === null) { f.className = 'e04b-f'; b.innerHTML = '<span>Sin responder. Era: <b>' + (q[1] ? 'Permitido' : 'No permitido') + '</b>.</span><span>' + esc(q[2]) + '</span>'; return; }
+      resp_n++;
+      var bien = r === q[1]; if (bien) ok++;
+      f.className = 'e04b-f ' + (bien ? 'ok' : 'mal');
+      b.innerHTML = '<span><b>' + (bien ? 'Correcto: ' : 'Era ') + (q[1] ? 'permitido' : 'no permitido') + '.</b></span><span>' + esc(q[2]) + '</span>';
+    });
+    revisado = true;
+    $('bar').style.width = Math.round(ok / Q.length * 100) + '%';
+    var faltan = Q.length - resp_n;
+    $('out').innerHTML = '<span>' + (resp_n === 0 ? 'Responde al menos un caso y revisa.' :
+      'Aciertos: ' + nf(ok) + ' de ' + nf(Q.length) + (faltan ? ' (te faltan ' + nf(faltan) + ' por responder)' : '') + '. ' +
+      (ok === Q.length ? 'Lees las licencias como lo que son: contratos con condiciones.' :
+        'Los errores más comunes: creer que «copyleft» solo se activa al publicar el código en abierto (se activa al distribuir, o al ofrecer por la red en la AGPL) y creer que un repositorio público sin licencia es libre.')) + '</span>';
+  }
+  $('rev').addEventListener('click', revisar);
+  $('rei').addEventListener('click', function () { construir(); revisado = false; $('bar').style.width = '0%'; $('out').innerHTML = '<span>Marca «Permitido» o «No permitido» en cada caso y pulsa «Revisar».</span>'; });
+  construir();
+  $('out').innerHTML = '<span>Marca «Permitido» o «No permitido» en cada caso y pulsa «Revisar».</span>';
+})();
+</script>
+</body>
+</html>

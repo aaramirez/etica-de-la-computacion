@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Accesibilidad e inclusión · Ética y sociedad de la computación · Ética y sociedad de la computación</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Marcos éticos aplicados, ética profesional, propiedad intelectual y licencias de software, privacidad y vigilancia, poder de las plataformas, trabajo y automatización, accesibilidad, divulgación de vulnerabilidades y sostenibilidad, con casos reales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="accesibilidad-e-inclusion">
+<header class="topbar"><a class="brand" href="index.html"><b>Ética</b> y sociedad de la computación</a><span class="eyebrow">Curso visual e interactivo · Computación</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 09 DE 12</span><h1>Accesibilidad, inclusión y brecha digital</h1><p class="lede">Una persona ciega quiere pedir una pizza para la cena. Su lector de pantalla (*screen reader*, el programa que lee en voz alta lo que hay en pantalla) llega a la página, lee «imagen, imagen, botón» y no puede avanzar. Nadie en la empresa quiso excluirla: simplemente nadie pensó en ella. Este capítulo mira el software desde el borde, desde quien queda fuera, y pregunta cuándo dejar fuera a alguien es una falla de calidad y cuándo es una injusticia. Recorre la brecha digital, el modelo social de la discapacidad, la curva de la acera, la ley y los casos judiciales, y el momento en que una app deja de ser una comodidad y se vuelve la única puerta. El laboratorio recorre la app de reparto con cuatro pares de ojos y te da un presupuesto que no alcanza para todo.</p></header>
+<p class="aviso-curado" role="note">El material de Computación está en proceso de curado: puede tener errores.</p>
+<section><h2>La brecha digital: acceso, habilidades y uso</h2><div class="prose"><p>Imagina un edificio con una sola puerta, en el piso 2, a la que se llega por una escalera de caracol. Para la mayoría, entrar es trivial. Para otra parte de la gente es imposible, pero el edificio no se ve «cerrado»: tiene puerta, tiene letrero, está abierto de 8 a 5. Quien nunca ha necesitado una rampa no tiene por qué notar que no hay una.</p></div><div class="analogia"><b>Imagínalo así</b><p>El software que no pensó en todos es ese edificio. Está «abierto al público» y a la vez cerrado para una parte del público. La <b>brecha digital</b> (<i>digital divide</i>) es la distancia entre quienes pueden aprovechar lo digital y quienes no, y casi nunca es una sola distancia: es una escalera de varios peldaños.</p></div><div class="prose"><p>Los estudios del tema, desde el sociólogo Jan van Dijk, distinguen tres peldaños que conviene no confundir:</p><ul><li><b>Acceso</b> (<i>access</i>): ¿hay dispositivo, conexión y electricidad? Es el peldaño más visible. Según la Unión Internacional de Telecomunicaciones (UIT, <i>International Telecommunication Union</i>), en 2024 unos 5.500 millones de personas usaban Internet (68 % de la población mundial) y unos 2.600 millones no lo hacían; en las zonas urbanas lo usaba el 83 % y en las rurales, el 48 %.</li><li><b>Habilidades</b> (<i>skills</i>): tener un teléfono no es saber hacer una transferencia, distinguir un correo de fraude o llenar un formulario con listas desplegables. Incluye leer con fluidez, el idioma y la confianza para equivocarse sin miedo.</li><li><b>Uso y resultados</b> (<i>usage and outcomes</i>): quien llega con acceso y habilidades puede <i>usar</i> lo digital para estudiar, cobrar o conseguir un trabajo, y quien no, lo usa sobre todo para entretenerse. Dos personas «conectadas» sacan beneficios muy distintos.</li></ul></div><figure class="fig fig-esquema" id="09-diagrama-1"><div class="lienzo"><svg viewBox="0 0 920 430" style="min-width:760px" role="img" aria-label="Tres peldaños de la brecha digital, de abajo hacia arriba: acceso (dispositivo, conexión y energía), habilidades (leer, el idioma y la confianza) y uso con resultados (qué se logra con lo digital). Sobre la escalera está el diseño del producto, la cuarta causa y la que cambia quien escribe software. Cada peldaño trae su pregunta y un ejemplo de la app de reparto." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e091-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e091-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e091-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e091-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e091-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker><marker id="e091-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b t-m" text-anchor="start">LA BRECHA DIGITAL ES UNA ESCALERA, NO UNA SOLA DISTANCIA</text>
+<rect x="30" y="300" width="270" height="100" rx="6" class="c-fis"/>
+<text x="165.0" y="328" class="t t-b" text-anchor="middle">1  Acceso</text>
+<text x="165.0" y="350" class="t t-s" text-anchor="middle">¿Hay dispositivo, conexión y energía?</text>
+<text x="165.0" y="376" class="t t-xs t-m" text-anchor="middle">Ejemplo: un plan prepago de</text>
+<text x="165.0" y="392" class="t t-xs t-m" text-anchor="middle">pocos megas, un teléfono viejo</text>
+<rect x="310" y="220" width="270" height="180" rx="6" class="c-tra"/>
+<text x="445.0" y="248" class="t t-b" text-anchor="middle">2  Habilidades</text>
+<text x="445.0" y="270" class="t t-s" text-anchor="middle">¿Sabe usarlo y confía en hacerlo?</text>
+<text x="445.0" y="296" class="t t-xs t-m" text-anchor="middle">Ejemplo: no entiende «slot»</text>
+<text x="445.0" y="312" class="t t-xs t-m" text-anchor="middle">ni la pantalla de pago</text>
+<rect x="590" y="140" width="300" height="260" rx="6" class="c-red"/>
+<text x="740.0" y="168" class="t t-b" text-anchor="middle">3  Uso y resultados</text>
+<text x="740.0" y="190" class="t t-s" text-anchor="middle">¿Qué logra con lo digital?</text>
+<text x="740.0" y="216" class="t t-xs t-m" text-anchor="middle">Ejemplo: pedir comida para</text>
+<text x="740.0" y="232" class="t t-xs t-m" text-anchor="middle">ahorrar tiempo, o solo mirar</text>
+<text x="740.0" y="248" class="t t-xs t-m" text-anchor="middle">ofertas sin poder aprovecharlas</text>
+<path d="M750 78 L750 136" class="ln s-apl" fill="none" marker-end="url(#e091-apl)" style="stroke-width:2;stroke-dasharray:6 4"/>
+<rect x="610" y="46" width="280" height="30" rx="6" class="c-apl"/>
+<text x="750.0" y="65.0" class="t t-s t-b" text-anchor="middle">Y sobre la escalera: el diseño del producto</text>
+<text x="30" y="70" class="t t-s t-m" text-anchor="start">Con acceso y habilidades se puede quedar fuera igual</text>
+<text x="30" y="88" class="t t-s t-m" text-anchor="start">si la app no se adapta a cómo ve, oye o se mueve.</text>
+</svg></div><figcaption><b>Tres peldaños de la brecha digital.</b> De abajo hacia arriba: acceso (dispositivo, conexión, energía), habilidades (leer, el idioma, la confianza) y uso con resultados (qué se logra con lo digital). A la derecha, cada peldaño con la pregunta que lo mide y un ejemplo de la app de reparto. Una persona puede estar arriba en uno y abajo en otro.</figcaption></figure><div class="prose"><p>Y hay una cuarta causa que no es de la persona sino del producto: el diseño. Una persona con acceso y habilidades puede quedar fuera igual porque la app no se adapta a cómo ve, oye, se mueve o entiende. De esa cuarta causa trata el resto del capítulo, porque es la que quien escribe software puede cambiar.</p><p><b>Reparto Ejemplo</b> es la app de reparto que recorre el curso: 2,4 millones de usuarios registrados y 900.000 activos al mes. Si en esa base se repitiera la proporción de la población mundial con una discapacidad significativa, que la Organización Mundial de la Salud (OMS, <i>World Health Organization</i>) estima en unos 1.300 millones de personas, el 16 %, serían del orden de 144.000 personas al mes. Es una cuenta ilustrativa, no una medición de la app, y sirve solo para fijar un orden de magnitud: no son «casos raros». Y además hay quienes no se cuentan en esa cifra: la persona con el brazo enyesado, quien usa el teléfono al sol, quien no lee bien el idioma, quien tiene un teléfono de hace seis años.</p></div></section>
+<section><h2>El modelo social de la discapacidad</h2><div class="prose"><p>Hay dos maneras de responder a «¿de quién es el problema?». El <b>modelo médico</b> (<i>medical model</i>) ve la discapacidad como una característica de la persona: «tiene baja visión», así que se le adapta, se le cura o se le pide que se las arregle. El <b>modelo social</b> (<i>social model of disability</i>) la ve como un desajuste entre la persona y un entorno diseñado para un solo tipo de cuerpo. La organización británica UPIAS (<i>Union of the Physically Impaired Against Segregation</i>, Unión de Impedidos Físicos contra la Segregación) formuló la idea en 1976, y el investigador Mike Oliver le dio el nombre de «modelo social» en 1983. En la Convención sobre los Derechos de las Personas con Discapacidad de la Organización de las Naciones Unidas (ONU), aprobada en 2006, la accesibilidad es un principio y el artículo 9 la hace una obligación de los Estados: acceso al entorno físico, el transporte, la información y las comunicaciones, incluidas las tecnologías.</p><p>Una escalera no discapacita a nadie; discapacita la escalera sin rampa. En el software: el botón «Pagar» de 14 px (píxeles, los puntitos de la pantalla; una letra pequeña), blanco sobre naranja claro, no es un problema de la persona con baja visión; es una decisión de color tomada por alguien que tenía buena vista y una pantalla nueva.</p></div><figure class="fig fig-comparacion" id="09-diagrama-2"><div class="lienzo"><svg viewBox="0 0 920 470" style="min-width:760px" role="img" aria-label="Dos maneras de mirar el mismo problema: una persona con baja visión que no puede leer el botón Pagar. El modelo médico pone el problema en la persona y la respuesta es que se adapte con lupas o pida ayuda. El modelo social pone el problema en el diseño, el botón blanco sobre naranja claro con contraste de 2,45 a 1, y la respuesta es cambiar el diseño a un contraste de 5,18 a 1. Se comparan dónde está el problema, qué cambia, quién carga el costo y a quién beneficia." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e092-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e092-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e092-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e092-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e092-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker><marker id="e092-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b t-m" text-anchor="start">EL MISMO BOTÓN, DOS PREGUNTAS DISTINTAS</text>
+<rect x="150" y="44" width="370" height="46" rx="6" class="c-fis"/>
+<text x="335.0" y="62.5" class="t t-b" text-anchor="middle">Modelo médico</text>
+<text x="335.0" y="79.5" class="t t-s" text-anchor="middle">«¿Cómo ayudamos a esta persona?»</text>
+<rect x="540" y="44" width="370" height="46" rx="6" class="c-enl"/>
+<text x="725.0" y="62.5" class="t t-b" text-anchor="middle">Modelo social</text>
+<text x="725.0" y="79.5" class="t t-s" text-anchor="middle">«¿Qué hicimos que la dejó fuera?»</text>
+<rect x="10" y="106" width="132" height="62" rx="6" class="caja"/>
+<text x="76.0" y="141.0" class="t t-s t-b" text-anchor="middle">Dónde está el problema</text>
+<rect x="150" y="106" width="370" height="62" rx="6" class="caja"/>
+<text x="335.0" y="141.0" class="t t-s" text-anchor="middle">En la persona: «tiene baja visión»</text>
+<rect x="540" y="106" width="370" height="62" rx="6" class="caja"/>
+<text x="725.0" y="141.0" class="t t-s" text-anchor="middle">En el diseño: botón de 2,45 a 1</text>
+<rect x="10" y="178" width="132" height="62" rx="6" class="caja"/>
+<text x="76.0" y="213.0" class="t t-s t-b" text-anchor="middle">Qué cambia</text>
+<rect x="150" y="178" width="370" height="62" rx="6" class="caja"/>
+<text x="335.0" y="213.0" class="t t-s" text-anchor="middle">La persona se adapta: lupa, ayuda</text>
+<rect x="540" y="178" width="370" height="62" rx="6" class="caja"/>
+<text x="725.0" y="213.0" class="t t-s" text-anchor="middle">El producto: contraste de 5,18 a 1</text>
+<rect x="10" y="250" width="132" height="62" rx="6" class="caja"/>
+<text x="76.0" y="285.0" class="t t-s t-b" text-anchor="middle">Quién carga el costo</text>
+<rect x="150" y="250" width="370" height="62" rx="6" class="caja"/>
+<text x="335.0" y="285.0" class="t t-s" text-anchor="middle">Quien ya carga con la barrera</text>
+<rect x="540" y="250" width="370" height="62" rx="6" class="caja"/>
+<text x="725.0" y="285.0" class="t t-s" text-anchor="middle">Quien decide el diseño</text>
+<rect x="10" y="322" width="132" height="62" rx="6" class="caja"/>
+<text x="76.0" y="357.0" class="t t-s t-b" text-anchor="middle">A quién beneficia</text>
+<rect x="150" y="322" width="370" height="62" rx="6" class="caja"/>
+<text x="335.0" y="357.0" class="t t-s" text-anchor="middle">A esa persona, si tiene ayuda</text>
+<rect x="540" y="322" width="370" height="62" rx="6" class="caja"/>
+<text x="725.0" y="357.0" class="t t-s" text-anchor="middle">A todas: al sol, con prisa, con 70 años</text>
+<rect x="10" y="394" width="132" height="62" rx="6" class="caja"/>
+<text x="76.0" y="429.0" class="t t-s t-b" text-anchor="middle">Cuándo se arregla</text>
+<rect x="150" y="394" width="370" height="62" rx="6" class="caja"/>
+<text x="335.0" y="429.0" class="t t-s" text-anchor="middle">Cada vez que alguien lo necesita</text>
+<rect x="540" y="394" width="370" height="62" rx="6" class="caja"/>
+<text x="725.0" y="429.0" class="t t-s" text-anchor="middle">Una vez, antes del lanzamiento</text>
+<text x="460" y="466" class="t t-xs t-m" text-anchor="middle">Límite: el modelo social no niega que haya dolor o fatiga reales ni que toda barrera se pueda quitar.</text>
+</svg></div><figcaption><b>Dos maneras de mirar el mismo problema.</b> A la izquierda, el modelo médico: la persona con baja visión es «el problema» y la respuesta es ayudarla a adaptarse (lupas, pedir ayuda a otra persona). A la derecha, el modelo social: la pantalla con el botón de 2,45 a 1 de contraste es el problema y la respuesta es cambiar el diseño (contraste de 5,18 a 1, texto escalable). Cada lado muestra quién cambia, quién paga y cuántas personas se benefician.</figcaption></figure><div class="prose"><p>El modelo social tiene límites. No dice que el cuerpo no importe (hay dolor, fatiga y enfermedad reales) ni que todo se arregle con diseño: algunas barreras no desaparecen. Pero cambia la pregunta que se hace el equipo, de «¿cómo ayudamos a estas personas?» a «¿qué hicimos nosotros que las dejó fuera?». La primera pregunta pone la carga en quien ya la lleva; la segunda, en quien decide el diseño.</p></div><div class="ml"><b>En la práctica</b><p><b>Dónde vive esto hoy.</b> Los equipos de producto recogen esta pregunta en su lista de revisión del diseño, en las pruebas automáticas de accesibilidad dentro de la integración continua (<i>continuous integration</i>, el proceso que prueba el código de forma automática cada vez que alguien lo cambia) y en sus normas internas de color y tipografía. Las pautas que usan como medida son las <b>WCAG</b> (<i>Web Content Accessibility Guidelines</i>, pautas de accesibilidad para el contenido web) del consorcio W3C (<i>World Wide Web Consortium</i>), hoy en su versión 2.2, con tres niveles de conformidad (A, AA y AAA); el nivel <b>AA</b> es el que suelen pedir las leyes. Cómo se diseñan e implementan está en Interacción humano-computador y en Frontend (al final del capítulo).</p></div></section>
+<section><h2>Diseño universal y la curva de la acera</h2><div class="prose"><p>En los años setenta, en Berkeley (California), activistas con discapacidad motriz, entre ellos Ed Roberts, empezaron a exigir rampas en las esquinas de las calles. Las aceras se cortaron en pendiente suave por una razón: que pasaran las sillas de ruedas. Pero esa <b>curva de la acera</b> (<i>curb cut</i>) la usan hoy también quien empuja un carrito de bebé, quien lleva una maleta con ruedas, el repartidor con su carretilla y la ciclista. A ese fenómeno, la abogada Angela Glover Blackwell le puso nombre en 2017: el <b>efecto de la curva de la acera</b> (<i>curb-cut effect</i>): una medida pensada para un grupo que termina beneficiando a todos.</p><p>El <b>diseño universal</b> (<i>universal design</i>), expresión que el arquitecto Ron Mace impulsó desde los años ochenta, lleva la idea más lejos: diseñar desde el principio para la mayor variedad posible de personas, sin adaptaciones especiales. Sus siete principios están en el <a href="https://aaramirez.github.io/interaccion-humano-computador/12-accesibilidad-como-diseno.html" target="_blank" rel="noopener">capítulo 12 de Interacción humano-computador</a> y aquí no se repiten. Lo que sí importa en este curso es la lección ética de la curva: <b>diseñar para los extremos mejora el producto para todos</b>.</p><p>Lo digital tiene muchos ejemplos de curva de la acera:</p><ul><li>Los <b>subtítulos</b> (<i>captions</i>) nacieron para personas sordas; hoy los usa quien ve un video en el bus sin audífonos o en un idioma que no domina.</li><li>El <b>modo oscuro</b> y el texto ajustable ayudan a quien tiene baja visión, a quien tiene migraña y a quien lee de noche.</li><li>Un buen <b>contraste</b> es lo que permite leer la pantalla al sol, y una persona con baja visión y otra con el teléfono al mediodía necesitan lo mismo.</li><li>Los <b>controles por voz</b> y los botones grandes ayudan a quien tiene el brazo enyesado, a quien lleva un bebé y a quien tiene Parkinson.</li><li>Las <b>imágenes ligeras</b> ayudan a quien tiene una conexión lenta, y esa conexión puede ser el plan de datos que se acabó a mitad de mes.</li></ul></div><figure class="fig fig-esquema" id="09-diagrama-3"><div class="lienzo"><svg viewBox="0 0 920 496" style="min-width:760px" role="img" aria-label="El efecto de la curva de la acera en lo digital: círculos concéntricos. En el centro, el grupo para el que se pensó la medida (por ejemplo, personas sordas, ciegas o con discapacidad motriz). En el segundo círculo, quienes están en la misma situación de forma temporal o situacional, como un brazo enyesado, un bus ruidoso o el sol en la pantalla. En el tercero, todas las demás personas. A la derecha, cinco medidas y quién se beneficia de cada una." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e093-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e093-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e093-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e093-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e093-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker><marker id="e093-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b t-m" text-anchor="start">UNA MEDIDA PENSADA PARA UN GRUPO LA USA TODO EL MUNDO</text>
+<circle cx="215" cy="255" r="195" class="c-red"/>
+<circle cx="215" cy="255" r="132" class="c-tra"/>
+<circle cx="215" cy="255" r="70" class="c-enl"/>
+<text x="215" y="245" class="t t-s t-b" text-anchor="middle">Grupo para el</text>
+<text x="215" y="263" class="t t-s t-b" text-anchor="middle">que se pensó</text>
+<text x="215" y="281" class="t t-xs" text-anchor="middle">(sordera, ceguera…)</text>
+<text x="215" y="163" class="t t-s t-b" text-anchor="middle">Misma situación, temporal</text>
+<text x="215" y="179" class="t t-s t-b" text-anchor="middle">o situacional</text>
+<text x="215" y="107" class="t t-s t-b" text-anchor="middle">Todas las demás personas</text>
+<text x="215" y="343" class="t t-xs" text-anchor="middle">brazo enyesado, bus, sol</text>
+<text x="215" y="359" class="t t-xs" text-anchor="middle">bebé en brazos</text>
+<text x="215" y="415" class="t t-xs" text-anchor="middle">cualquiera, algún día</text>
+<text x="215" y="431" class="t t-xs" text-anchor="middle">(por la edad o un accidente)</text>
+<text x="460" y="70" class="t t-s t-b" text-anchor="start">Medida</text>
+<text x="670" y="70" class="t t-s t-b" text-anchor="start">Se pensó para</text>
+<text x="790" y="70" class="t t-s t-b" text-anchor="start">También ayuda a</text>
+<rect x="440" y="80" width="480" height="66" rx="6" class="caja"/>
+<text x="450" y="108" class="t t-s t-b" text-anchor="start">Subtítulos</text>
+<text x="670" y="108" class="t t-xs" text-anchor="start">personas sordas</text>
+<text x="790" y="108" class="t t-xs" text-anchor="start">bus sin audífonos</text>
+<text x="790" y="126" class="t t-xs" text-anchor="start">otro idioma</text>
+<rect x="440" y="156" width="480" height="66" rx="6" class="caja"/>
+<text x="450" y="184" class="t t-s t-b" text-anchor="start">Contraste alto</text>
+<text x="670" y="184" class="t t-xs" text-anchor="start">baja visión</text>
+<text x="790" y="184" class="t t-xs" text-anchor="start">pantalla al sol</text>
+<text x="790" y="202" class="t t-xs" text-anchor="start">brillo bajo</text>
+<rect x="440" y="232" width="480" height="66" rx="6" class="caja"/>
+<text x="450" y="260" class="t t-s t-b" text-anchor="start">Botones grandes</text>
+<text x="670" y="260" class="t t-xs" text-anchor="start">temblor</text>
+<text x="670" y="278" class="t t-xs" text-anchor="start">motricidad</text>
+<text x="790" y="260" class="t t-xs" text-anchor="start">una mano</text>
+<text x="790" y="278" class="t t-xs" text-anchor="start">guantes, moto en marcha</text>
+<rect x="440" y="308" width="480" height="66" rx="6" class="caja"/>
+<text x="450" y="336" class="t t-s t-b" text-anchor="start">Modo oscuro y texto ajustable</text>
+<text x="670" y="336" class="t t-xs" text-anchor="start">fotosensibilidad</text>
+<text x="670" y="354" class="t t-xs" text-anchor="start">baja visión</text>
+<text x="790" y="336" class="t t-xs" text-anchor="start">lectura nocturna</text>
+<text x="790" y="354" class="t t-xs" text-anchor="start">migraña</text>
+<rect x="440" y="384" width="480" height="66" rx="6" class="caja"/>
+<text x="450" y="412" class="t t-s t-b" text-anchor="start">Imágenes ligeras</text>
+<text x="670" y="412" class="t t-xs" text-anchor="start">conexión lenta</text>
+<text x="790" y="412" class="t t-xs" text-anchor="start">datos limitados</text>
+<text x="790" y="430" class="t t-xs" text-anchor="start">sótano, plan agotado</text>
+<text x="440" y="472" class="t t-xs t-m" text-anchor="start">«Nos sirve a todos» convence, pero la razón de fondo es que</text>
+<text x="440" y="486" class="t t-xs t-m" text-anchor="start">nadie quede excluido por diseño.</text>
+</svg></div><figcaption><b>El efecto de la curva de la acera en lo digital.</b> En el centro, tres medidas pensadas para un grupo (subtítulos, contraste alto y controles grandes). Alrededor, círculos concéntricos con quién se beneficia: primero el grupo para el que se pensó, luego quienes están en la misma situación de forma temporal (un brazo enyesado) o situacional (un bus, el sol, un bebé en brazos) y, por último, todas las demás personas.</figcaption></figure><div class="prose"><p>Esto contesta una objeción frecuente: «es mucho esfuerzo para muy poca gente». La objeción falla por dos lados. Por un lado, la cuenta de «poca gente» olvida las discapacidades temporales y situacionales y el envejecimiento: casi todas las personas, en algún momento, necesitamos lo que hoy necesitan unas pocas. Por otro, el costo de pensarlo desde el principio es mucho menor que el de repararlo después (como con la rampa: poner una al construir cuesta poco, ponerla después obliga a romper la acera). Pero cuidado: el argumento de los beneficios para todos es <i>útil</i> para convencer a una empresa, pero no es <i>la razón</i>. Si solo se hiciera accesible lo que beneficia a muchos, quedarían fuera justo las personas con necesidades poco frecuentes. La razón es la del modelo social: nadie debería quedar excluido por una decisión de diseño.</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Escucha lo que dice un lector de pantalla y recorre una página solo con el teclado</h3></div><p>Los lectores de pantalla ya vienen en el sistema, no hace falta instalar nada. Solo vas a <i>escuchar</i>, sin cambiar nada del sitio. Abre un sitio público que visites (por ejemplo, la página de inicio de tu banco o de una tienda).</p><ol class="steps"><li><span>Activa el lector: en Windows, Narrador con Ctrl+Windows+Intro; en macOS, VoiceOver con Cmd+F5; en Android, TalkBack, y en iPhone, VoiceOver en Ajustes. (Se apaga con el mismo atajo.)</span></li><li><span>Cierra los ojos o baja el brillo, y recorre la página con Tab y con las flechas durante dos minutos. Anota cuántos botones o imágenes oyes como «botón» o «imagen» a secas, sin nombre.</span></li><li><span>Apaga el lector, abre las herramientas de desarrollo (F12), la pestaña «Lighthouse», marca solo «Accessibility» y pulsa «Analyze page load». Es una auditoría de solo lectura: apunta la puntuación y dos problemas que señala.</span></li></ol><p><b>Qué observar:</b> si puedes completar con el lector la tarea principal del sitio (buscar, elegir, pagar) y qué te impide hacerlo. Lighthouse detecta solo una parte de los problemas (los automáticos: contraste, nombres que faltan); lo demás se descubre escuchando y con personas reales.</p></div></section>
+<section><h2>Idioma, alfabetización, conectividad y dispositivos viejos</h2><div class="prose"><p>La accesibilidad no es solo cuestión de discapacidad. El mismo desajuste entre producto y persona aparece cuando alguien:</p><ul><li><b>No lee con soltura</b> (<i>low literacy</i>): por la escuela que tuvo, por una dislexia o porque la app usa palabras como «autenticación» y «slot».</li><li><b>No domina el idioma</b> de la app, o lo domina en la calle pero no en un formulario legal. Una traducción automática de los términos de pago no es lo mismo que entenderlos.</li><li><b>Tiene una conexión lenta o con datos limitados</b> (<i>low bandwidth</i>): en barrios con mala cobertura, en el sótano de un edificio o con un plan prepago de pocos megas.</li><li><b>Usa un teléfono viejo</b> con poca memoria y una versión antigua del sistema.</li></ul><p>Esto tiene consecuencias de ingeniería, no solo de diseño. Una página que pesa 5,2 MB (megabytes) tarda 41,6 segundos en bajar a 1 Mbit/s (megabits por segundo), mientras que una de 0,9 MB tarda 7,2 segundos; son los números de Reparto Ejemplo en el laboratorio, con 24 fotos sin comprimir frente a imágenes optimizadas y de carga diferida (<i>lazy loading</i>, que baja una imagen solo cuando se va a ver). Quien tiene fibra no nota la diferencia; quien tiene una conexión pobre no puede pedir de comer. Muchas decisiones de rendimiento son, en realidad, decisiones de inclusión: no cargar fuentes y <i>scripts</i> que nadie necesita, ofrecer una versión ligera, no obligar a actualizar el sistema operativo para usar la app.</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Ponte en los zapatos de una conexión lenta y de una vista distinta</h3></div><p>Vas a usar las herramientas de desarrollo del navegador (Chrome o Edge) sobre un sitio público, sin cambiar nada de él y sin registrarte. Abre cualquier sitio de noticias o de una tienda que visites, pulsa F12 para abrir las herramientas.</p><ol class="steps"><li><span>En la pestaña «Network» (Red), elige en «No throttling» la opción «Slow 4G» (o «Fast 3G») y recarga la página con Ctrl+Mayús+R. Anota cuántos segundos tarda en cargar y cuántos megabytes transfiere (aparece abajo en la barra de estado).</span></li><li><span>Abre el menú de los tres puntos de las herramientas, «More tools», «Rendering» (Renderizado) y, en «Emulate vision deficiencies», elige «Blurred vision» y después «Achromatopsia». Intenta leer un precio y encontrar un botón.</span></li><li><span>Sin tocar el ratón, intenta llegar hasta el botón principal solo con la tecla Tab.</span></li></ol><p><b>Qué observar:</b> qué parte de la página queda inservible con la conexión lenta (¿las imágenes, la publicidad, el menú?) y si lo importante, el precio o el botón de comprar, se ve y se alcanza con una vista borrosa o sin ratón. Compara con la pregunta del modelo social: ¿el problema es tuyo o de cómo se hizo la página?</p></div><div class="practica"><div class="practica-title"><span class="tag">En la terminal</span><h3>Calcula cuánto tarda en cargar una pantalla según la conexión</h3></div><p>Con Python (se descarga gratis de python.org) vas a calcular el tiempo de descarga de las pantallas de la app. Guarda el programa en un archivo <code>descarga.py</code>; no instala nada.</p><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln"># peso de cada pantalla en MB y velocidades en Mbit/s</span>
+<span class="ln">pantallas = {"Lista de restaurantes": (5.2, 0.9), "Menú del restaurante": (2.1, 0.5), "Pago": (0.3, 0.3), "Seguimiento con mapa": (1.3, 0.6)}</span>
+<span class="ln">for velocidad in (1, 5, 20):</span>
+<span class="ln">    print(f"--- {velocidad} Mbit/s ---")</span>
+<span class="ln">    for nombre, (antes, despues) in pantallas.items():</span>
+<span class="ln">        print(f"{nombre}: {antes * 8 / velocidad:.1f} s antes, {despues * 8 / velocidad:.1f} s después")</span></code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><p class="cmd-nota">Windows (PowerShell)</p><div class="cmd-l"><code>python --version</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>python descarga.py</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>python3 --version</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>python3 descarga.py</code><button type="button" class="copiar">Copiar</button></div></div></div><ol class="steps"><li><span>Mira la línea de la lista de restaurantes a 1 Mbit/s: debe dar 41,6 s antes y 7,2 s después.</span></li><li><span>Cambia la velocidad a 0.25 y mira qué pasa con el pago, que ya pesaba poco.</span></li><li><span>Define tu propio umbral («más de 8 s frustra, más de 30 s bloquea») y marca qué pantallas lo superan en cada velocidad.</span></li></ol><p><b>Qué observar:</b> a 20 Mbit/s casi nada importa y a 1 Mbit/s la diferencia entre 5,2 y 0,9 MB decide si la persona pide o se rinde. Esa es una decisión de ingeniería que equivale a una decisión de inclusión. Los pesos son los de Reparto Ejemplo en el laboratorio, no mediciones de una app real.</p></div></section>
+<section><h2>Accesibilidad como derecho: la ley y los casos judiciales</h2><div class="prose"><p>Durante años, la accesibilidad de un sitio dependió de la buena voluntad de la empresa. Eso empezó a cambiar con las leyes de derechos de las personas con discapacidad. Aquí se citan como ejemplos, sin ser asesoría legal, y cada país tiene la suya:</p><ul><li><b>Estados Unidos.</b> La Ley de Estadounidenses con Discapacidades (<i>Americans with Disabilities Act</i>, ADA, 1990) prohíbe discriminar a las personas con discapacidad en los lugares de acceso público. La pregunta de los tribunales ha sido si una página o una app cuenta como un «lugar».</li><li><b>Unión Europea.</b> La Directiva 2016/2102 obliga a los sitios y apps del sector público a ser accesibles. La <b>Ley Europea de Accesibilidad</b> (<i>European Accessibility Act</i>, Directiva 2019/882) extiende la obligación a productos y servicios privados, como el comercio electrónico y los servicios bancarios para consumidores, y se aplica desde el 28 de junio de 2025.</li><li><b>Brasil.</b> La Ley Brasileña de Inclusión de 2015 (13.146) dice en su artículo 63 que la accesibilidad es obligatoria en los sitios web de empresas con sede o representación comercial en el país y de los órganos de gobierno. Su reglamentación técnica ha sido discutida y pedida por el Ministerio Público.</li><li><b>En el mundo.</b> La Convención de la ONU de 2006 (artículo 9) obliga a los Estados que la ratificaron, y en varios países de la región hay leyes de inclusión que alcanzan lo digital.</li></ul><p>Los casos judiciales muestran cómo se aplica. Se cuentan con lo que se sabe y con lo que se discutió:</p><p><b>Target (2006 a 2008).</b> La Federación Nacional de Ciegos de Estados Unidos (NFB, <i>National Federation of the Blind</i>) demandó a la cadena Target porque su sitio web no se podía usar con un lector de pantalla. En septiembre de 2006 un tribunal federal de California decidió que se podía seguir adelante con la demanda y en agosto de 2008 hubo un acuerdo: Target pagó un fondo de 6 millones de dólares para las personas del grupo, más los honorarios, se comprometió a hacer accesible su sitio y a capacitar a sus desarrolladores, sin admitir culpa.</p><p><b>Robles contra Domino's (2016 a 2019).</b> Guillermo Robles, un hombre ciego, demandó en 2016 a Domino's Pizza porque no podía pedir una pizza personalizada ni usar los descuentos exclusivos de la web y la app con su lector de pantalla. Un tribunal de primera instancia desestimó el caso; el 15 de enero de 2019, el Tribunal de Apelaciones del Noveno Circuito decidió que la ADA cubre el sitio y la app de Domino's, por su vínculo con los locales físicos de la cadena, y que la empresa tenía aviso desde hacía años de que debía comunicarse de manera efectiva con clientes con discapacidad. La Corte Suprema se negó a revisar el caso el 7 de octubre de 2019, lo que dejó la decisión en pie, y el caso volvió al tribunal de primera instancia. Domino's alegó que no había una regla técnica clara que seguir y que exigirle una concreta sin darle una violaba su derecho a un trato justo; los abogados discrepan sobre cuánto establece el caso, porque es un precedente de un circuito y no una decisión de fondo de la Corte Suprema.</p></div><div class="caso"><b>Un caso real</b><p>Una app de pedir comida a domicilio, como la del curso, fue el escenario de uno de los casos más citados. Del caso quedan tres lecciones para quien escribe una app así. <b>Primera</b>: «es solo una app» no bastó como defensa: la app de una empresa con locales físicos quedó cubierta en ese circuito; la app es la puerta. <b>Segunda</b>: la discusión de la empresa tenía algo de razón (faltaba una regla técnica) y a la vez dejaba sin pizza a un cliente que ya existía. <b>Tercera</b>: el costo de los juicios (años, abogados, reputación) supera con facilidad al de hacer la app accesible desde el principio. Es una razón de conveniencia, y se puede discutir cuánto pesa en cada país; la razón ética es la del modelo social.</p></div><figure class="fig fig-esquema" id="09-diagrama-4"><div class="lienzo"><svg viewBox="0 0 1000 440" style="min-width:860px" role="img" aria-label="Línea del tiempo de leyes y casos de accesibilidad. 1990, Ley de Estadounidenses con Discapacidades. 2006, Convención de la ONU y demanda de la Federación Nacional de Ciegos contra Target. 2008, acuerdo con Target por 6 millones de dólares. 2015, Ley Brasileña de Inclusión. 2016, Directiva europea de accesibilidad web del sector público y demanda de Robles contra Domino's. 2019, fallo del Noveno Circuito en enero, negativa de la Corte Suprema en octubre y Ley Europea de Accesibilidad. después, el caso Robles vuelve a primera instancia. 2025, la Ley Europea de Accesibilidad se aplica desde el 28 de junio." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e094-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e094-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e094-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e094-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e094-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker><marker id="e094-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b t-m" text-anchor="start">LEYES (EN AZUL) Y CASOS (EN ROSA), 1990 A 2025</text>
+<line x1="30" y1="220" x2="970" y2="220" class="ln" style="stroke-width:3;"/>
+<circle cx="80" cy="220" r="7" class="c-red"/>
+<line x1="80" y1="228" x2="80" y2="262" class="ln"/>
+<rect x="10" y="262" width="190" height="100" rx="6" class="c-red"/>
+<text x="105.0" y="282" class="t t-s t-b" text-anchor="middle">1990</text>
+<text x="105.0" y="298" class="t t-xs" text-anchor="middle">ADA, Estados Unidos:</text>
+<text x="105.0" y="314" class="t t-xs" text-anchor="middle">prohíbe discriminar en</text>
+<text x="105.0" y="330" class="t t-xs" text-anchor="middle">lugares de acceso público</text>
+<circle cx="190" cy="220" r="7" class="c-red"/>
+<line x1="190" y1="212" x2="190" y2="178" class="ln"/>
+<rect x="95.0" y="78" width="190" height="100" rx="6" class="c-red"/>
+<text x="190.0" y="98" class="t t-s t-b" text-anchor="middle">2006</text>
+<text x="190.0" y="114" class="t t-xs" text-anchor="middle">Convención de la ONU,</text>
+<text x="190.0" y="130" class="t t-xs" text-anchor="middle">artículo 9: accesibilidad.</text>
+<circle cx="320" cy="220" r="7" class="c-apl"/>
+<line x1="320" y1="228" x2="320" y2="262" class="ln"/>
+<rect x="225.0" y="262" width="190" height="100" rx="6" class="c-apl"/>
+<text x="320.0" y="282" class="t t-s t-b" text-anchor="middle">2006 a 2008</text>
+<text x="320.0" y="298" class="t t-xs" text-anchor="middle">NFB contra Target:</text>
+<text x="320.0" y="314" class="t t-xs" text-anchor="middle">acuerdo por 6 millones</text>
+<text x="320.0" y="330" class="t t-xs" text-anchor="middle">de USD (agosto de 2008)</text>
+<circle cx="400" cy="220" r="7" class="c-red"/>
+<line x1="400" y1="212" x2="400" y2="178" class="ln"/>
+<rect x="305.0" y="78" width="190" height="100" rx="6" class="c-red"/>
+<text x="400.0" y="98" class="t t-s t-b" text-anchor="middle">2015</text>
+<text x="400.0" y="114" class="t t-xs" text-anchor="middle">Ley Brasileña de</text>
+<text x="400.0" y="130" class="t t-xs" text-anchor="middle">Inclusión, art. 63</text>
+<circle cx="510" cy="220" r="7" class="c-apl"/>
+<line x1="510" y1="228" x2="510" y2="262" class="ln"/>
+<rect x="427.0" y="262" width="190" height="100" rx="6" class="c-apl"/>
+<text x="522.0" y="282" class="t t-s t-b" text-anchor="middle">2016</text>
+<text x="522.0" y="298" class="t t-xs" text-anchor="middle">Directiva UE 2016/2102 (sector</text>
+<text x="522.0" y="314" class="t t-xs" text-anchor="middle">público) y demanda de Robles</text>
+<text x="522.0" y="330" class="t t-xs" text-anchor="middle">contra Domino's</text>
+<circle cx="640" cy="220" r="7" class="c-apl"/>
+<line x1="640" y1="212" x2="640" y2="178" class="ln"/>
+<rect x="545.0" y="78" width="190" height="100" rx="6" class="c-apl"/>
+<text x="640.0" y="98" class="t t-s t-b" text-anchor="middle">2019</text>
+<text x="640.0" y="114" class="t t-xs" text-anchor="middle">Noveno Circuito (15 de enero)</text>
+<text x="640.0" y="130" class="t t-xs" text-anchor="middle">y Corte Suprema se niega</text>
+<text x="640.0" y="146" class="t t-xs" text-anchor="middle">a revisar (7 de octubre)</text>
+<circle cx="770" cy="220" r="7" class="c-apl"/>
+<line x1="770" y1="228" x2="770" y2="262" class="ln"/>
+<rect x="675.0" y="262" width="190" height="100" rx="6" class="c-apl"/>
+<text x="770.0" y="282" class="t t-s t-b" text-anchor="middle">Después</text>
+<text x="770.0" y="298" class="t t-xs" text-anchor="middle">El caso Robles</text>
+<text x="770.0" y="314" class="t t-xs" text-anchor="middle">vuelve a primera instancia</text>
+<circle cx="880" cy="220" r="7" class="c-red"/>
+<line x1="880" y1="212" x2="880" y2="178" class="ln"/>
+<rect x="785.0" y="78" width="190" height="100" rx="6" class="c-red"/>
+<text x="880.0" y="98" class="t t-s t-b" text-anchor="middle">2025</text>
+<text x="880.0" y="114" class="t t-xs" text-anchor="middle">Ley Europea de Accesibilidad</text>
+<text x="880.0" y="130" class="t t-xs" text-anchor="middle">(Directiva 2019/882) se aplica</text>
+<text x="880.0" y="146" class="t t-xs" text-anchor="middle">desde el 28 de junio</text>
+<text x="500" y="410" class="t t-xs t-m" text-anchor="middle">Los países tienen leyes distintas: esta es una muestra, no un resumen jurídico.</text>
+</svg></div><figcaption><b>Una línea del tiempo de leyes y casos.</b> 1990, Ley de Estadounidenses con Discapacidades. 2006, Convención de la ONU (y el caso Target, que se resuelve en 2008). 2015, Ley Brasileña de Inclusión. 2016, Directiva europea de accesibilidad web del sector público. 2016 a 2019, Robles contra Domino's: demanda, fallo de apelación (enero de 2019) y negativa de la Corte Suprema (octubre de 2019). 2019, Ley Europea de Accesibilidad, que se aplica desde junio de 2025.</figcaption></figure></section>
+<section><h2>Cuando lo digital es la única puerta: trámites, bancos y salud</h2><div class="prose"><p>Una app de pizza que no funciona para una persona ciega deja a esa persona sin una cena, y puede pedirla por teléfono. Pero cuando lo digital pasa de ser <i>una</i> puerta a ser <i>la única</i>, el mismo defecto cambia de gravedad. Pasa con los trámites del Estado que solo se hacen en línea, con los bancos que cierran sucursales y mueven las operaciones a una app, con la cita médica que solo se pide por un portal. Entonces la exclusión ya no es una incomodidad: es no poder cobrar una pensión, hacer una transferencia o ver a un médico.</p><p>A comienzos de 2022, Carlos San Juan, un médico jubilado de Valencia (España) de 78 años, publicó un video y una petición en línea, «Soy mayor, no idiota», contra la atención de los bancos: cajeros que se ponían en lugar de personas, citas previas por internet, aplicaciones difíciles de usar. Reunió unas 600.000 firmas, que entregó el 8 de febrero de 2022 en el Ministerio de Economía de España. El gobierno prometió un plan y los bancos firmaron un protocolo para reforzar la atención presencial a las personas mayores; el propio San Juan dijo después que el compromiso era voluntario y que faltaba que se cumpliera. El caso muestra dos cosas: que el reclamo no era de «tecnofobia» sino de exclusión que un sistema produce, y que las soluciones voluntarias se desgastan.</p><p>Para quien construye el sistema, la regla práctica es esta: <b>cuanto más única es la puerta, más obligada está a abrir otra</b>. Un canal alternativo (teléfono, ventanilla, un familiar autorizado) no es un lujo ni una señal de atraso; es parte del diseño responsable, sobre todo en el dinero, la salud y los trámites. En el capítulo 12 se vuelve a esta idea al evaluar el rastreo continuo de Reparto Ejemplo: ¿qué pasa con la persona que no puede o no quiere activarlo?</p><p><b>Para el laboratorio.</b> Reparto Ejemplo va a lanzar el viernes una versión nueva. El equipo de producto tiene tiempo para arreglar «8 puntos» de trabajo de un total de 16: te toca decidir <i>cuáles</i>. Antes de empezar, la figura muestra el recorrido del pedido visto por cuatro personas: una con baja visión, una que solo usa el teclado, una que usa un lector de pantalla y una con una conexión lenta.</p></div><figure class="fig fig-flujo" id="09-diagrama-5"><div class="lienzo"><svg viewBox="0 0 940 470" style="min-width:780px" role="img" aria-label="El mismo pedido visto por cuatro personas. En columnas, los pasos: uno, buscar el restaurante; dos, armar el pedido; tres, pagar; cuatro, seguir al repartidor. En filas, cuatro personas. Baja visión: precios en gris de 2,81 a 1 en el paso dos y botón Pagar de 2,45 a 1 que bloquea el paso tres. Solo teclado: tarjetas sin foco y un orden que salta en los pasos uno y dos, y una propina sin foco que bloquea el paso tres. Lector de pantalla: fotos sin texto en el uno, botones más y menos sin nombre que bloquean el dos y un mapa sin texto que bloquea el cuatro. Conexión lenta: 5,2 MB que tardan 41,6 s y bloquean el uno, 16,8 s en el dos y 10,4 s en el cuatro." xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="e095-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="fl-muted"/></marker><marker id="e095-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-apl"/></marker><marker id="e095-enl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-enl"/></marker><marker id="e095-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-red"/></marker><marker id="e095-fis" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-fis"/></marker><marker id="e095-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="k-tra"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b t-m" text-anchor="start">ROSA = BLOQUEA · ÁMBAR = FRUSTRA · VERDE = PUEDE SEGUIR (versión sin arreglar)</text>
+<rect x="170" y="44" width="175" height="34" rx="6" class="caja"/>
+<text x="257.5" y="65.0" class="t t-s t-b" text-anchor="middle">1  Buscar</text>
+<rect x="353" y="44" width="175" height="34" rx="6" class="caja"/>
+<text x="440.5" y="65.0" class="t t-s t-b" text-anchor="middle">2  Armar el pedido</text>
+<line x1="345" y1="61" x2="353" y2="61" class="ln" marker-end="url(#e095-m)"/>
+<rect x="536" y="44" width="175" height="34" rx="6" class="caja"/>
+<text x="623.5" y="65.0" class="t t-s t-b" text-anchor="middle">3  Pagar</text>
+<line x1="528" y1="61" x2="536" y2="61" class="ln" marker-end="url(#e095-m)"/>
+<rect x="719" y="44" width="175" height="34" rx="6" class="caja"/>
+<text x="806.5" y="65.0" class="t t-s t-b" text-anchor="middle">4  Seguir al repartidor</text>
+<line x1="711" y1="61" x2="719" y2="61" class="ln" marker-end="url(#e095-m)"/>
+<rect x="10" y="90" width="152" height="84" rx="6" class="caja"/>
+<text x="86.0" y="136.0" class="t t-s t-b" text-anchor="middle">Baja visión</text>
+<rect x="170" y="90" width="175" height="84" rx="6" class="c-enl"/>
+<text x="257.5" y="114" class="t t-xs t-b" text-anchor="middle">SIGUE</text>
+<text x="257.5" y="129" class="t t-xs" text-anchor="middle">Se ve bien</text>
+<rect x="353" y="90" width="175" height="84" rx="6" class="c-fis"/>
+<text x="440.5" y="114" class="t t-xs t-b" text-anchor="middle">FRUSTRA</text>
+<text x="440.5" y="129" class="t t-xs" text-anchor="middle">Precios en gris</text>
+<text x="440.5" y="144" class="t t-xs" text-anchor="middle">2,81 a 1</text>
+<rect x="536" y="90" width="175" height="84" rx="6" class="c-apl"/>
+<text x="623.5" y="114" class="t t-xs t-b" text-anchor="middle">BLOQUEA</text>
+<text x="623.5" y="129" class="t t-xs" text-anchor="middle">«Pagar» blanco</text>
+<text x="623.5" y="144" class="t t-xs" text-anchor="middle">sobre naranja 2,45 a 1</text>
+<rect x="719" y="90" width="175" height="84" rx="6" class="c-enl"/>
+<text x="806.5" y="114" class="t t-xs t-b" text-anchor="middle">SIGUE</text>
+<text x="806.5" y="129" class="t t-xs" text-anchor="middle">Se ve bien</text>
+<rect x="10" y="184" width="152" height="84" rx="6" class="caja"/>
+<text x="86.0" y="230.0" class="t t-s t-b" text-anchor="middle">Solo teclado</text>
+<rect x="170" y="184" width="175" height="84" rx="6" class="c-fis"/>
+<text x="257.5" y="208" class="t t-xs t-b" text-anchor="middle">FRUSTRA</text>
+<text x="257.5" y="223" class="t t-xs" text-anchor="middle">Tarjetas sin Tab</text>
+<text x="257.5" y="238" class="t t-xs" text-anchor="middle">orden que salta</text>
+<rect x="353" y="184" width="175" height="84" rx="6" class="c-fis"/>
+<text x="440.5" y="208" class="t t-xs t-b" text-anchor="middle">FRUSTRA</text>
+<text x="440.5" y="223" class="t t-xs" text-anchor="middle">Orden de foco</text>
+<text x="440.5" y="238" class="t t-xs" text-anchor="middle">que salta</text>
+<rect x="536" y="184" width="175" height="84" rx="6" class="c-apl"/>
+<text x="623.5" y="208" class="t t-xs t-b" text-anchor="middle">BLOQUEA</text>
+<text x="623.5" y="223" class="t t-xs" text-anchor="middle">Propina sin foco</text>
+<text x="623.5" y="238" class="t t-xs" text-anchor="middle">no se alcanza</text>
+<rect x="719" y="184" width="175" height="84" rx="6" class="c-enl"/>
+<text x="806.5" y="208" class="t t-xs t-b" text-anchor="middle">SIGUE</text>
+<text x="806.5" y="223" class="t t-xs" text-anchor="middle">Sigue</text>
+<rect x="10" y="278" width="152" height="84" rx="6" class="caja"/>
+<text x="86.0" y="324.0" class="t t-s t-b" text-anchor="middle">Lector de pantalla</text>
+<rect x="170" y="278" width="175" height="84" rx="6" class="c-fis"/>
+<text x="257.5" y="302" class="t t-xs t-b" text-anchor="middle">FRUSTRA</text>
+<text x="257.5" y="317" class="t t-xs" text-anchor="middle">Fotos sin texto</text>
+<text x="257.5" y="332" class="t t-xs" text-anchor="middle">«imagen, imagen»</text>
+<rect x="353" y="278" width="175" height="84" rx="6" class="c-apl"/>
+<text x="440.5" y="302" class="t t-xs t-b" text-anchor="middle">BLOQUEA</text>
+<text x="440.5" y="317" class="t t-xs" text-anchor="middle">«+» y «−» sin</text>
+<text x="440.5" y="332" class="t t-xs" text-anchor="middle">nombre</text>
+<rect x="536" y="278" width="175" height="84" rx="6" class="c-enl"/>
+<text x="623.5" y="302" class="t t-xs t-b" text-anchor="middle">SIGUE</text>
+<text x="623.5" y="317" class="t t-xs" text-anchor="middle">Sigue</text>
+<rect x="719" y="278" width="175" height="84" rx="6" class="c-apl"/>
+<text x="806.5" y="302" class="t t-xs t-b" text-anchor="middle">BLOQUEA</text>
+<text x="806.5" y="317" class="t t-xs" text-anchor="middle">Mapa sin texto</text>
+<text x="806.5" y="332" class="t t-xs" text-anchor="middle">de estado</text>
+<rect x="10" y="372" width="152" height="84" rx="6" class="caja"/>
+<text x="86.0" y="418.0" class="t t-s t-b" text-anchor="middle">Conexión lenta</text>
+<rect x="170" y="372" width="175" height="84" rx="6" class="c-apl"/>
+<text x="257.5" y="396" class="t t-xs t-b" text-anchor="middle">BLOQUEA</text>
+<text x="257.5" y="411" class="t t-xs" text-anchor="middle">5,2 MB: 41,6 s</text>
+<text x="257.5" y="426" class="t t-xs" text-anchor="middle">a 1 Mbit/s</text>
+<rect x="353" y="372" width="175" height="84" rx="6" class="c-fis"/>
+<text x="440.5" y="396" class="t t-xs t-b" text-anchor="middle">FRUSTRA</text>
+<text x="440.5" y="411" class="t t-xs" text-anchor="middle">2,1 MB: 16,8 s</text>
+<rect x="536" y="372" width="175" height="84" rx="6" class="c-enl"/>
+<text x="623.5" y="396" class="t t-xs t-b" text-anchor="middle">SIGUE</text>
+<text x="623.5" y="411" class="t t-xs" text-anchor="middle">0,3 MB: 2,4 s</text>
+<rect x="719" y="372" width="175" height="84" rx="6" class="c-fis"/>
+<text x="806.5" y="396" class="t t-xs t-b" text-anchor="middle">FRUSTRA</text>
+<text x="806.5" y="411" class="t t-xs" text-anchor="middle">Mapa 1,3 MB:</text>
+<text x="806.5" y="426" class="t t-xs" text-anchor="middle">10,4 s</text>
+<text x="470" y="466" class="t t-xs t-m" text-anchor="middle">Los pesos y tiempos son los del laboratorio (valores de ejemplo, no una medición de una app real).</text>
+</svg></div><figcaption><b>El mismo pedido visto por cuatro personas.</b> En columnas, los cuatro pasos de un pedido (buscar el restaurante, armar el pedido, pagar y seguir al repartidor) y en filas las cuatro personas. En cada cruce, el defecto que la detiene: texto gris de 2,81 a 1 y botón «Pagar» de 2,45 a 1 (baja visión), tarjetas que no se alcanzan con Tab y una propina sin foco (solo teclado), botones sin nombre y un mapa sin texto (lector de pantalla) y 5,2 MB de fotos sin optimizar (conexión lenta).</figcaption></figure><div class="lab" id="09-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Recorre la app de reparto con cuatro perfiles y decide qué arreglar con un presupuesto limitado</h3></div><p class="hint">Elige un perfil (baja visión, solo teclado, lector de pantalla o conexión lenta) y un paso del pedido: la maqueta cambia para mostrarte lo que esa persona vive. Marca qué defectos corriges: cada uno cuesta puntos y tienes 8 para el viernes. La tabla muestra, por perfil y por paso, dónde la persona se queda bloqueada, dónde se frustra y dónde puede seguir. Abajo, cómo ve la decisión cada uno de los cinco marcos del capítulo 2. No hay una única combinación «correcta»: mira qué ganas y qué dejas sin arreglar.</p><style>
+[id="09-lab-1"] .e9-sub{font:700 .78rem var(--f-display);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+[id="09-lab-1"] .e9-vista{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:14px;align-items:start}
+[id="09-lab-1"] .e9-tel{border:3px solid var(--ink);border-radius:22px;padding:10px 8px 12px;background:var(--card);display:grid;gap:7px;font:500 .8rem var(--f-display);min-height:300px;align-content:start}
+[id="09-lab-1"] .e9-tel.borrosa .e9-pan{filter:blur(1.3px)}
+[id="09-lab-1"] .e9-bar{height:6px;width:40%;margin:0 auto 2px;border-radius:3px;background:var(--line)}
+[id="09-lab-1"] .e9-top{font:700 .85rem var(--f-display);color:var(--accent);text-align:center}
+[id="09-lab-1"] .e9-pan{display:grid;gap:6px}
+[id="09-lab-1"] .e9-el{position:relative;border:1px solid var(--line);border-radius:8px;padding:6px 8px;background:var(--paper);color:var(--ink);display:flex;justify-content:space-between;gap:6px;align-items:center}
+[id="09-lab-1"] .e9-el.bajo{color:#9a9a9a}
+[id="09-lab-1"] .e9-el.btn{background:#f28c38;color:#ffffff;font-weight:700;justify-content:center;border-color:#f28c38}
+[id="09-lab-1"] .e9-el.btn.alto{background:#c2410c;border-color:#c2410c}
+[id="09-lab-1"] .e9-el.foto{min-height:34px;background:var(--grid)}
+[id="09-lab-1"] .e9-el.mapa{min-height:90px;background:var(--grid);justify-content:center;color:var(--muted)}
+[id="09-lab-1"] .e9-el .e9-n{flex:none;min-width:20px;text-align:center;border-radius:10px;font:700 .72rem var(--f-mono);padding:1px 5px;background:var(--accent);color:var(--card)}
+[id="09-lab-1"] .e9-el .e9-n.no{background:var(--warm)}
+[id="09-lab-1"] .e9-lado{display:grid;gap:8px;font:400 .92rem var(--f-body);color:var(--ink)}
+[id="09-lab-1"] .e9-lado h4{margin:0;font:700 .95rem var(--f-display)}
+[id="09-lab-1"] .e9-voz{display:grid;gap:3px;margin:0;padding:0;list-style:none}
+[id="09-lab-1"] .e9-voz li{border-left:3px solid var(--line);padding:2px 8px;font:500 .85rem var(--f-mono)}
+[id="09-lab-1"] .e9-voz li.mal{border-color:var(--warm);color:var(--warm)}
+[id="09-lab-1"] .e9-tiempo{height:16px;border-radius:8px;border:1px solid var(--line);background:var(--paper);overflow:hidden}
+[id="09-lab-1"] .e9-tiempo i{display:block;height:100%;background:var(--good);transition:width .25s}
+[id="09-lab-1"] .e9-tiempo i.f{background:#d99a00}
+[id="09-lab-1"] .e9-tiempo i.b{background:var(--warm)}
+[id="09-lab-1"] .e9-defs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:8px}
+[id="09-lab-1"] .e9-def{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:7px 9px;background:var(--card);font:500 .85rem var(--f-display)}
+[id="09-lab-1"] .e9-def.on{border-color:var(--good);background:var(--good-soft)}
+[id="09-lab-1"] .e9-def input{width:18px;height:18px;accent-color:var(--good)}
+[id="09-lab-1"] .e9-def small{display:block;font:400 .75rem var(--f-body);color:var(--muted)}
+[id="09-lab-1"] .e9-def b{font:700 .8rem var(--f-mono);white-space:nowrap}
+[id="09-lab-1"] .e9-pres{height:14px;border-radius:7px;border:1px solid var(--line);background:var(--paper);overflow:hidden}
+[id="09-lab-1"] .e9-pres i{display:block;height:100%;background:var(--accent);transition:width .25s}
+[id="09-lab-1"] .e9-pres i.sobre{background:var(--warm)}
+[id="09-lab-1"] table.e9-mat{border-collapse:separate;border-spacing:4px;width:100%;table-layout:fixed;font:500 .8rem var(--f-display)}
+[id="09-lab-1"] .e9-mat th{font:700 .72rem var(--f-display);color:var(--muted);text-align:center;padding:2px}
+[id="09-lab-1"] .e9-mat th.fila{text-align:left}
+[id="09-lab-1"] .e9-mat td{text-align:center;border-radius:6px;padding:7px 2px;font-weight:700;font-size:.74rem}
+[id="09-lab-1"] .e9-mat td.s0{background:var(--good-soft);color:var(--good)}
+[id="09-lab-1"] .e9-mat td.s1{background:#fff0d4;color:#8a5200}
+[id="09-lab-1"] .e9-mat td.s2{background:var(--warm-soft);color:var(--warm)}
+[id="09-lab-1"] .e9-marcos{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+[id="09-lab-1"] .e9-marcos li{border:1px solid var(--line);border-radius:8px;padding:6px 10px;font:400 .88rem var(--f-body);background:var(--card)}
+[id="09-lab-1"] .e9-marcos li b{font-family:var(--f-display)}
+@media (prefers-color-scheme:dark){[id="09-lab-1"] .e9-mat td.s1{background:#3a2a12;color:#f0a742}}
+:root[data-theme="dark"] [id="09-lab-1"] .e9-mat td.s1{background:#3a2a12;color:#f0a742}
+:root[data-theme="light"] [id="09-lab-1"] .e9-mat td.s1{background:#fff0d4;color:#8a5200}
+@media (max-width:560px){[id="09-lab-1"] .e9-vista{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){[id="09-lab-1"] .e9-tiempo i,[id="09-lab-1"] .e9-pres i{transition:none}}
+</style>
+<div class="e9-sub">1. Elige un perfil y un paso del pedido</div>
+<div class="btns" id="e9-perfiles" role="group" aria-label="Perfil"></div>
+<div class="opciones"><label>Paso del pedido<select id="e9-paso" aria-label="Paso del pedido"></select></label></div>
+<div class="e9-vista">
+  <div class="e9-tel" id="e9-tel" aria-label="Maqueta de la app de reparto"><div class="e9-bar"></div><div class="e9-top">Reparto Ejemplo</div><div class="e9-pan" id="e9-pan"></div></div>
+  <div class="e9-lado" id="e9-lado" aria-live="polite"></div>
+</div>
+<div class="e9-sub">2. Decide qué corriges: tienes 8 puntos para el viernes</div>
+<div class="e9-defs" id="e9-defs"></div>
+<div class="e9-pres" role="img" aria-label="Presupuesto usado"><i id="e9-presbar" style="width:0%"></i></div>
+<div class="btns">
+  <button type="button" id="e9-g">Quitar más bloqueos por punto</button>
+  <button type="button" id="e9-p">Primero el pago</button>
+  <button type="button" id="e9-r">Reiniciar</button>
+</div>
+<div class="e9-sub">3. Dónde queda cada persona</div>
+<table class="e9-mat" id="e9-mat" aria-label="Estado de cada perfil en cada paso"></table>
+<div class="legend"><span><i style="background:var(--warm)"></i>Bloquea</span><span><i style="background:#d99a00"></i>Frustra</span><span><i style="background:var(--good)"></i>Puede seguir</span></div>
+<div class="readout texto" id="e9-out" aria-live="polite"></div>
+<div class="e9-sub">4. Cómo lo ve cada marco del capítulo 2</div>
+<ul class="e9-marcos" id="e9-marcos"></ul>
+<p class="hint">Los pesos de página y los tiempos son de ejemplo (a 1 Mbit/s: más de 8 s frustra, más de 30 s bloquea). La maqueta simula lo que vive cada persona; no reemplaza probar con personas reales que usen esas ayudas.</p></div><div class="prose"><p>Cuando termines, compara tu decisión con la de los marcos del <a href="02-marcos-eticos.html">capítulo 2, Marcos éticos aplicados</a>. Un <b>consecuencialista</b> (<i>consequentialist</i>, el que mira los resultados) intentará desbloquear al mayor número de combinaciones de perfil y paso. Un <b>deontólogo</b> (<i>deontologist</i>, el que mira los deberes) dirá que ningún perfil debería quedar sin poder pagar, aunque sean pocas personas, porque se trata de un derecho y no de una suma. La <b>ética de la virtud</b> (<i>virtue ethics</i>) preguntará qué haría una profesional diligente. El <b>contractualismo</b> (<i>contractualism</i>) propone el velo de la ignorancia: si no supieras cuál de los cuatro perfiles serías, ¿qué elegirías? Y la <b>ética del cuidado</b> (<i>ethics of care</i>) preguntaría si hablaste con quienes usan la app de esa manera antes de decidir por ellos.</p></div></section>
+<section><h2>Diseñar e implementar la accesibilidad está en Interacción humano-computador y en Páginas web</h2><div class="prose"><p>Este capítulo trata de <i>por qué</i> y de <i>a quién</i>. El <i>cómo</i> tiene sus propios cursos: el diseño inclusivo, la carga cognitiva y las pruebas con personas con discapacidad están en <a href="https://aaramirez.github.io/interaccion-humano-computador/12-accesibilidad-como-diseno.html" target="_blank" rel="noopener">Interacción humano-computador, capítulo 12</a>; el código (HTML semántico, ARIA (<i>Accessible Rich Internet Applications</i>, aplicaciones de internet ricas y accesibles), el foco del teclado, WCAG) está en <a href="https://aaramirez.github.io/frontend/09-accesibilidad.html" target="_blank" rel="noopener">Frontend, capítulo 9</a> y en <a href="https://aaramirez.github.io/paginas-web/temario.html" target="_blank" rel="noopener">Páginas web</a>. Las leyes de datos que tocan a quien no puede dar su consentimiento de la misma manera están en <a href="https://aaramirez.github.io/proteccion-de-datos/" target="_blank" rel="noopener">Protección de datos</a>. El sesgo de los algoritmos hacia grupos concretos está en <a href="https://aaramirez.github.io/ia-responsable/02-sesgo-y-equidad.html" target="_blank" rel="noopener">IA responsable (inteligencia artificial), capítulo 2</a>. Sobre el poder de quien diseña la plataforma, mira el <a href="07-plataformas-y-poder.html">capítulo 7</a>; sobre el trabajo de los repartidores, el <a href="08-trabajo-y-automatizacion.html">capítulo 8</a>; y sobre cómo se documenta una decisión que cuida a todas las partes, el <a href="12-caso-integrador.html">capítulo 12</a>.</p></div></section>
+<section><h2>La idea clave</h2><div class="prose"><p>Diseñar para los extremos mejora el producto para todos. La brecha digital es una escalera con varios peldaños (acceso, habilidades y uso), y sobre ella está el diseño del producto, lo que quien escribe software sí puede cambiar. Con el modelo social, quedar fuera no es defecto de la persona sino de un entorno que alguien decidió. Los tribunales de varios países ya lo tratan como derecho, y cuanto más única es la puerta digital, más obligada está a abrir otra. Excluir casi nunca es una decisión malvada: es una decisión que nadie tomó. Por eso incluir se decide <i>antes</i> de que alguien quede fuera, y se documenta.</p></div></section>
+<section><h2>Pruébate</h2><div class="quiz"><h3>Pruébate</h3><details><summary>¿Cuáles son los tres peldaños de la brecha digital?</summary><p>Acceso (dispositivo, conexión, energía), habilidades (leer, el idioma, la confianza) y uso con resultados (qué se logra con lo digital). Una persona puede estar arriba en uno y abajo en otro.</p></details><details><summary>¿Qué cambia entre el modelo médico y el social cuando una persona con baja visión no puede leer un botón?</summary><p>El médico pone el problema en la persona y busca que se adapte; el social lo pone en el diseño (el contraste, el tamaño) y busca cambiarlo. Pasa la carga de quien ya la lleva a quien decide el diseño.</p></details><details><summary>¿Por qué el argumento «mejora el producto para todos» es útil pero no es la razón de fondo?</summary><p>Porque convence, pero si fuera la única razón, solo se haría accesible lo que beneficie a muchos y quedarían fuera las personas con necesidades menos frecuentes. La razón de fondo es que nadie debe quedar excluido por una decisión de diseño.</p></details><details><summary>¿Qué dijo el Noveno Circuito en Robles contra Domino's y qué limita ese fallo?</summary><p>Dijo, el 15 de enero de 2019, que la ADA cubre el sitio y la app de una empresa que atiende en locales físicos. Es un precedente de un circuito, no una decisión de fondo de la Corte Suprema (que se negó a revisarlo en octubre de 2019).</p></details><details><summary>¿Por qué el mismo defecto es más grave en un banco que en una app de pizza?</summary><p>Porque cuando lo digital es la única puerta, la exclusión impide cobrar, pagar o recibir atención médica. Por eso se exige un canal alternativo.</p></details></div></section>
+<section><h2>Para investigar</h2><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Qué es el criterio de éxito «contraste mínimo» de las WCAG y cómo se calcula la relación de 4,5 a 1?<small>Pista: busca «WCAG contrast ratio formula relative luminance».</small></li><li>¿Qué es un «lector de pantalla» por dentro y por qué necesita un «árbol de accesibilidad»?<small>Pista: busca «accessibility tree browser».</small></li><li>¿Qué cubre la norma europea EN 301 549 y cómo se relaciona con las WCAG?<small>Pista: busca «EN 301 549 harmonised standard».</small></li><li>¿Qué es la lengua de señas y por qué no es una traducción del español escrito?<small>Pista: busca «sign language is not signed spoken language».</small></li><li>¿Qué fue el caso Gil contra Winn-Dixie (2021) y qué decidió sobre las páginas web y la ADA?<small>Pista: busca «Gil v. Winn-Dixie 11th Circuit 2021».</small></li></ol></div></section>
+<section><h2>Para saber más</h2><div class="vids"><span>Para saber más</span><a class="vid" href="https://www.itu.int/en/mediacentre/Pages/PR-2024-11-27-facts-and-figures.aspx" target="_blank" rel="noopener">UIT, «Facts and Figures 2024» <small>las cifras de uso de Internet, urbano y rural, en inglés</small></a><a class="vid" href="https://www.who.int/news-room/fact-sheets/detail/disability-and-health" target="_blank" rel="noopener">OMS, «Disability» <small>cuántas personas viven con una discapacidad, en inglés</small></a><a class="vid" href="https://www.un.org/disabilities/documents/convention/convoptprot-e.pdf" target="_blank" rel="noopener">Naciones Unidas, Convention on the Rights of Persons with Disabilities <small>el texto y el artículo 9</small></a><a class="vid" href="https://www.w3.org/WAI/fundamentals/accessibility-intro/es" target="_blank" rel="noopener">W3C WAI, «Introducción a la accesibilidad web» <small>qué es y por qué importa</small></a><a class="vid" href="https://ssir.org/articles/entry/the_curb_cut_effect" target="_blank" rel="noopener">Stanford Social Innovation Review, «The Curb-Cut Effect» <small>el artículo de Angela Glover Blackwell, en inglés</small></a><a class="vid" href="https://www.scotusblog.com/cases/case-files/dominos-pizza-llc-v-robles/" target="_blank" rel="noopener">SCOTUSblog, «Domino's Pizza LLC v. Robles» <small>el expediente del caso, en inglés</small></a><a class="vid" href="https://rtvc.es/la-campana-soymayornoidiota-registra-600-000-firmas/" target="_blank" rel="noopener">RTVC, «La campaña SoyMayorNoIdiota registra 600.000 firmas» <small>la entrega de firmas, en español</small></a><a class="vid" href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/union-equality-strategy-rights-persons-disabilities-2021-2030/european-accessibility-act_en" target="_blank" rel="noopener">Comisión Europea, «European Accessibility Act» <small>qué cubre y desde cuándo</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function () {
+  var raiz = document.querySelector('[id="09-lab-1"]');
+  var $ = function (id) { return raiz.querySelector('#e9-' + id); };
+  var PERFILES = [['V', 'Baja visión'], ['T', 'Solo teclado'], ['L', 'Lector de pantalla'], ['C', 'Conexión lenta']];
+  var PASOS = ['1. Buscar el restaurante', '2. Armar el pedido', '3. Pagar', '4. Seguir al repartidor'];
+  var PCORTO = ['Buscar', 'Armar', 'Pagar', 'Seguir'];
+  var PRES = 8;
+  // defectos: id, texto, costo, celdas [perfil, paso, severidad], beneficio extra
+  var DEF = [
+    { id: 'd1', t: 'Texto gris claro (2,81 a 1) en precios y dirección', c: 1, cel: [['V', 1, 1], ['V', 2, 1]], ben: 'quien mira la pantalla al sol' },
+    { id: 'd2', t: 'Botón «Pagar» blanco sobre naranja claro (2,45 a 1)', c: 1, cel: [['V', 2, 2]], ben: 'quien paga con prisa o con poco brillo' },
+    { id: 'd3', t: 'Botones «+» y «−» sin nombre accesible', c: 2, cel: [['L', 1, 2]], ben: 'quien usa control por voz' },
+    { id: 'd4', t: 'Selector de propina que no recibe el foco del teclado', c: 3, cel: [['T', 2, 2]], ben: 'quien usa un teclado externo o un interruptor' },
+    { id: 'd5', t: 'Fotos sin comprimir: 5,2 MB en la lista y 24 imágenes', c: 3, cel: [], ben: 'quien tiene datos limitados o poca cobertura' },
+    { id: 'd6', t: 'El estado del repartidor solo está en el mapa, sin texto', c: 2, cel: [['L', 3, 2]], ben: 'quien no puede mirar el mapa mientras camina' },
+    { id: 'd7', t: 'Tarjetas de restaurante que no son enlaces y saltan de orden', c: 3, cel: [['T', 0, 1], ['T', 1, 1]], ben: 'quien navega con teclado por costumbre' },
+    { id: 'd8', t: 'Fotos de restaurantes sin texto alternativo', c: 1, cel: [['L', 0, 1]], ben: 'quien tiene las imágenes apagadas por el plan de datos' }
+  ];
+  var PESO = [[5.2, 0.9], [2.1, 0.5], [0.3, 0.3], [1.3, 0.6]];
+  var VEL = 1;
+  var arreglado = {}, perfil = 'V', paso = 0;
+  function nf(x, d) { return Number(x).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function seg(p) { var n = PESO[p][arreglado.d5 ? 1 : 0] * 8 / VEL; return n; }
+  function sev(pf, p) {
+    var m = 0;
+    DEF.forEach(function (d) {
+      if (arreglado[d.id]) return;
+      d.cel.forEach(function (c) { if (c[0] === pf && c[1] === p && c[2] > m) m = c[2]; });
+    });
+    if (pf === 'C') { var s = seg(p); m = s > 30 ? 2 : (s > 8 ? 1 : 0); }
+    return m;
+  }
+  function puntos() { var t = 0; DEF.forEach(function (d) { if (arreglado[d.id]) t += d.c; }); return t; }
+  function totales(a) {
+    var b = 0, f = 0, porPerf = {};
+    PERFILES.forEach(function (pf) { porPerf[pf[0]] = 0; });
+    var guardado = arreglado; if (a) arreglado = a;
+    PERFILES.forEach(function (pf) { for (var p = 0; p < 4; p++) { var s = sev(pf[0], p); if (s === 2) { b++; porPerf[pf[0]]++; } else if (s === 1) f++; } });
+    arreglado = guardado;
+    return { b: b, f: f, pp: porPerf };
+  }
+  // elementos de cada paso: texto, clase, defecto, voz
+  var ELS = [
+    [{ t: 'Buscar restaurantes', k: 'in', v: 'campo de búsqueda: Buscar restaurantes' },
+     { t: 'Pizzería Bella · 25 min', k: 'foto', d: 'd8', v: 'Pizzería Bella, 25 minutos, enlace', vm: 'imagen, imagen' },
+     { t: 'Sushi Centro · 30 min', k: 'foto', d: 'd8', v: 'Sushi Centro, 30 minutos, enlace', vm: 'imagen, imagen' },
+     { t: 'Tacos El Prado · 20 min', k: 'foto', d: 'd8', v: 'Tacos El Prado, 20 minutos, enlace', vm: 'imagen, imagen' }],
+    [{ t: 'Pizza mediana', k: 'txt', pr: '9,50 USD', d: 'd1', v: 'Pizza mediana, 9,50 dólares' },
+     { t: 'Cantidad:  −  1  +', k: 'cant', d: 'd3', v: 'Disminuir cantidad, botón. Aumentar cantidad, botón', vm: 'botón, botón' },
+     { t: 'Agregar al pedido', k: 'in', v: 'Agregar al pedido, botón' }],
+    [{ t: 'Entrega: Calle 5 #12, Centro', k: 'txt', d: 'd1', v: 'Entrega: Calle 5, número 12, Centro' },
+     { t: 'Propina:  0 · 1 · 2 USD', k: 'prop', d: 'd4', v: 'Propina, grupo de tres opciones' },
+     { t: 'Pagar 14,50 USD', k: 'btn', d: 'd2', v: 'Pagar 14,50 dólares, botón' }],
+    [{ t: 'Mapa con el repartidor', k: 'mapa', d: 'd6', v: 'Tu repartidor llega en 12 minutos', vm: '(el mapa no tiene texto: no se lee nada)' },
+     { t: 'Tu repartidor llega en 12 min', k: 'txtmapa', d: 'd6', v: 'Tu repartidor llega en 12 minutos' }]
+  ];
+  function foco() { // números de Tab por elemento (solo teclado)
+    var r = [], n = 0, lista = ELS[paso];
+    lista.forEach(function (e, i) {
+      var inter = e.k === 'foto' || e.k === 'in' || e.k === 'cant' || e.k === 'btn' || e.k === 'prop';
+      if (!inter) { r[i] = null; return; }
+      if (e.k === 'prop' && !arreglado.d4) { r[i] = 'x'; return; }
+      n++; r[i] = n;
+    });
+    if (!arreglado.d7) {
+      if (paso === 0) { r[0] = 1; r[1] = 3; r[2] = 4; r[3] = 2; }
+      if (paso === 1) { r[1] = 2; r[2] = 1; }
+    }
+    return r;
+  }
+  function pintaTel() {
+    var tel = $('tel'), pan = $('pan');
+    tel.className = 'e9-tel' + (perfil === 'V' ? ' borrosa' : '');
+    var h = '', num = foco();
+    ELS[paso].forEach(function (e, i) {
+      var cls = 'e9-el', malo = e.d && !arreglado[e.d];
+      if (e.k === 'foto') cls += ' foto';
+      if (e.k === 'mapa') cls += ' mapa';
+      if (e.k === 'btn') cls += ' btn' + (arreglado.d2 ? ' alto' : '');
+      if (perfil === 'V' && e.d === 'd1' && malo) cls += ' bajo';
+      var cont = esc(e.t) + (e.pr ? ' · ' + esc(e.pr) : '');
+      var badge = '';
+      if (perfil === 'T' && num[i] !== null) {
+        badge = num[i] === 'x' ? '<span class="e9-n no" title="No recibe el foco">✕</span>' : '<span class="e9-n">' + num[i] + '</span>';
+      }
+      h += '<div class="' + cls + '"><span>' + cont + '</span>' + badge + '</div>';
+    });
+    pan.innerHTML = h;
+  }
+  function pintaLado() {
+    var l = $('lado'), h = '';
+    if (perfil === 'V') {
+      h = '<h4>Baja visión</h4><p>La pantalla se ve borrosa y con poco contraste. ' +
+        (arreglado.d1 && arreglado.d2 ? 'Con los colores corregidos, el texto y el botón se distinguen.' : 'Mira lo que se pierde: ' + (arreglado.d1 ? '' : 'el gris claro (2,81 a 1) casi desaparece; ') + (arreglado.d2 ? '' : 'el botón «Pagar» (2,45 a 1) no se distingue del fondo.')) + '</p>';
+    } else if (perfil === 'T') {
+      h = '<h4>Solo teclado</h4><p>Los números son el orden en que Tab pasa por cada elemento. ' + (paso === 0 ? (arreglado.d7 ? 'Las tarjetas son enlaces y el orden es el de la pantalla.' : 'Las tarjetas no son enlaces y el foco salta de la búsqueda a la tercera tarjeta antes que a la primera.') :
+        paso === 1 ? (arreglado.d7 ? 'El orden sigue la pantalla.' : 'El foco salta: llega al botón de agregar antes que a las cantidades.') :
+          paso === 2 ? (arreglado.d4 ? 'La propina recibe el foco y se puede elegir con las flechas.' : 'La propina no recibe el foco (la ✕): sin ratón no se puede elegir y el pedido no se completa.') : 'El seguimiento no necesita teclado más allá de leer.') + '</p>';
+    } else if (perfil === 'L') {
+      h = '<h4>Lector de pantalla</h4><p>Esto es lo que se oye, en orden:</p><ul class="e9-voz">';
+      ELS[paso].forEach(function (e) {
+        var malo = e.d && !arreglado[e.d] && e.vm;
+        var texto = malo ? e.vm : e.v;
+        h += '<li class="' + (malo ? 'mal' : '') + '">' + esc('«' + texto + '»') + '</li>';
+      });
+      h += '</ul>';
+    } else {
+      var s = seg(paso), pct = Math.min(100, s / 45 * 100), cl = s > 30 ? 'b' : (s > 8 ? 'f' : '');
+      h = '<h4>Conexión lenta (1 Mbit/s)</h4><p>Esta pantalla pesa ' + nf(PESO[paso][arreglado.d5 ? 1 : 0], 1) + ' MB y tarda <b>' + nf(s, 1) + ' s</b> en cargar' +
+        (s > 30 ? ': la persona se rinde antes.' : (s > 8 ? ': molesta, pero llega.' : '.')) + '</p><div class="e9-tiempo" role="img" aria-label="Tiempo de carga"><i class="' + cl + '" style="width:' + pct + '%"></i></div>';
+    }
+    l.innerHTML = h;
+  }
+  function pintaDefs() {
+    var cont = $('defs'); cont.innerHTML = '';
+    DEF.forEach(function (d) {
+      var w = document.createElement('label'); w.className = 'e9-def' + (arreglado[d.id] ? ' on' : '');
+      var ch = document.createElement('input'); ch.type = 'checkbox'; ch.checked = !!arreglado[d.id]; ch.setAttribute('aria-label', 'Corregir: ' + d.t);
+      var tx = document.createElement('span'); tx.innerHTML = esc(d.t) + '<small>También ayuda a: ' + esc(d.ben) + '</small>';
+      var co = document.createElement('b'); co.textContent = d.c + (d.c === 1 ? ' pto' : ' ptos');
+      ch.addEventListener('change', function () { arreglado[d.id] = ch.checked; todo(); });
+      w.appendChild(ch); w.appendChild(tx); w.appendChild(co); cont.appendChild(w);
+    });
+  }
+  function pintaMat() {
+    var h = '<tr><th class="fila"></th>' + PCORTO.map(function (p, i) { return '<th>' + (i + 1) + '. ' + p + '</th>'; }).join('') + '</tr>';
+    var lab = ['', 'Frustra', 'Bloquea'];
+    PERFILES.forEach(function (pf) {
+      h += '<tr><th class="fila">' + pf[1] + '</th>';
+      for (var p = 0; p < 4; p++) { var s = sev(pf[0], p); h += '<td class="s' + s + '">' + (s === 2 ? 'Bloquea' : (s === 1 ? 'Frustra' : 'Sigue')) + '</td>'; }
+      h += '</tr>';
+    });
+    $('mat').innerHTML = h;
+  }
+  function textoMarcos(t) {
+    var inicio = totales({});
+    var gastado = puntos();
+    var peor = '', pm = -1;
+    PERFILES.forEach(function (pf) { if (t.pp[pf[0]] > pm) { pm = t.pp[pf[0]]; peor = pf[1]; } });
+    var pagaBloq = false; PERFILES.forEach(function (pf) { if (sev(pf[0], 2) === 2) pagaBloq = true; });
+    var m = [];
+    m.push(['Consecuencias', 'cuenta el resultado total: quedan ' + nf(t.b) + ' celdas bloqueadas y ' + nf(t.f) + ' frustradas (al empezar eran ' + nf(inicio.b) + ' y ' + nf(inicio.f) + '). ' + (gastado === 0 ? 'Todavía no has cambiado nada.' : 'Con ' + nf(gastado) + ' puntos quitaste ' + nf(inicio.b - t.b) + ' bloqueos: mide la ganancia por punto, no por perfil.')]);
+    m.push(['Deberes', pagaBloq ? 'falla un deber básico: alguien todavía no puede completar el pago. Para este marco el derecho de cada persona a pagar no se negocia con el promedio, aunque sean pocas personas.' : 'se cumple lo mínimo en el pago: ningún perfil queda bloqueado al pagar. Quedan otros pasos por revisar.']);
+    m.push(['Virtud', t.b > 0 ? 'una profesional diligente no esconde lo pendiente: documenta qué bloqueos quedan, para quién y la fecha en que se arreglan, y no los llama «mejoras futuras» sin plazo.' : 'sin bloqueos a la vista, la virtud pregunta si lo probaste con personas reales y no solo con esta tabla.']);
+    m.push(['Contrato (velo de la ignorancia)', 'si no supieras qué perfil vas a ser, cuidarías a la peor situación: hoy es «' + (pm > 0 ? peor : 'ninguno bloqueado') + '»' + (pm > 0 ? ' con ' + nf(pm) + ' ' + (pm === 1 ? 'paso bloqueado' : 'pasos bloqueados') : '') + '.']);
+    m.push(['Cuidado', 'pregunta quién decidió esto sin escuchar a quien lo usa: antes de elegir, ¿hablaste con una persona que use lector de pantalla, solo teclado o una conexión lenta? Esta tabla es un punto de partida, no su voz.']);
+    $('marcos').innerHTML = m.map(function (x) { return '<li><b>' + esc(x[0]) + ':</b> ' + esc(x[1]) + '</li>'; }).join('');
+  }
+  function lectura(t) {
+    var g = puntos(), msg;
+    var ben = [];
+    DEF.forEach(function (d) { if (arreglado[d.id]) ben.push(d.ben); });
+    if (g === 0) msg = 'Sin arreglos: ' + nf(t.b) + ' celdas bloqueadas y ' + nf(t.f) + ' frustradas de 16. Marca lo que corriges: tienes ' + PRES + ' puntos y todo cuesta ' + nf(DEF.reduce(function (a, d) { return a + d.c; }, 0)) + '.';
+    else {
+      msg = 'Usas ' + nf(g) + ' de ' + PRES + ' puntos' + (g > PRES ? ' (te pasas de lo que cabe antes del viernes: qué se sacrifica es tu decisión)' : '') + '. Quedan ' + nf(t.b) + ' celdas bloqueadas y ' + nf(t.f) + ' frustradas. ';
+      var quedan = PERFILES.filter(function (pf) { return t.pp[pf[0]] > 0; }).map(function (pf) { return pf[1].toLowerCase(); });
+      msg += quedan.length ? 'Siguen con algún bloqueo: ' + quedan.join(', ') + '. ' : 'Ningún perfil queda bloqueado. ';
+      if (ben.length) msg += 'Además, lo que corriges ayuda a ' + ben.slice(0, 3).join('; ') + (ben.length > 3 ? ' y más' : '') + ' (el efecto de la curva de la acera).';
+    }
+    $('out').innerHTML = '<span>' + esc(msg) + '</span>';
+  }
+  function todo() {
+    var t = totales();
+    pintaTel(); pintaLado(); pintaMat(); lectura(t); textoMarcos(t);
+    var g = puntos(), b = $('presbar'); b.style.width = Math.min(100, g / PRES * 100) + '%'; b.className = g > PRES ? 'sobre' : '';
+    var cont = $('defs'); Array.prototype.forEach.call(cont.querySelectorAll('.e9-def'), function (w, i) { w.className = 'e9-def' + (arreglado[DEF[i].id] ? ' on' : ''); });
+  }
+  function aplica(ids) { arreglado = {}; ids.forEach(function (i) { arreglado[i] = true; }); pintaDefs(); todo(); }
+  function codicioso() {
+    var ids = [], gasto = 0, usados = {};
+    for (var vuelta = 0; vuelta < DEF.length; vuelta++) {
+      var mejor = null, mv = 0;
+      DEF.forEach(function (d) {
+        if (usados[d.id] || gasto + d.c > PRES) return;
+        var a = {}; ids.forEach(function (i) { a[i] = true; }); var base = totales(a).b + totales(a).f * 0.25; a[d.id] = true;
+        var nu = totales(a).b + totales(a).f * 0.25; var v = (base - nu) / d.c;
+        if (v > mv) { mv = v; mejor = d; }
+      });
+      if (!mejor) break;
+      usados[mejor.id] = true; ids.push(mejor.id); gasto += mejor.c;
+    }
+    return ids;
+  }
+  function primeroPago() {
+    var ids = [], gasto = 0;
+    ['d2', 'd4', 'd1', 'd3', 'd8', 'd6'].forEach(function (id) {
+      var d = DEF.filter(function (x) { return x.id === id; })[0];
+      if (gasto + d.c <= PRES) { ids.push(id); gasto += d.c; }
+    });
+    return ids;
+  }
+  // construir controles
+  PERFILES.forEach(function (pf) {
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = pf[1]; b.setAttribute('aria-pressed', pf[0] === perfil ? 'true' : 'false'); b.dataset.pf = pf[0];
+    b.addEventListener('click', function () {
+      perfil = pf[0];
+      Array.prototype.forEach.call($('perfiles').querySelectorAll('button'), function (x) { x.setAttribute('aria-pressed', x.dataset.pf === perfil ? 'true' : 'false'); });
+      todo();
+    });
+    $('perfiles').appendChild(b);
+  });
+  PASOS.forEach(function (p, i) { var o = document.createElement('option'); o.value = i; o.textContent = p; $('paso').appendChild(o); });
+  $('paso').addEventListener('change', function () { paso = parseInt($('paso').value, 10) || 0; todo(); });
+  $('g').addEventListener('click', function () { aplica(codicioso()); });
+  $('p').addEventListener('click', function () { aplica(primeroPago()); });
+  $('r').addEventListener('click', function () { aplica([]); });
+  pintaDefs(); todo();
+})();
+</script>
+</body>
+</html>
