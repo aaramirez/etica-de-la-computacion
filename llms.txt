@@ -1,0 +1,35 @@
+# Ética y sociedad de la computación
+
+> Marcos éticos aplicados, ética profesional, propiedad intelectual y licencias de software, privacidad y vigilancia, poder de las plataformas, trabajo y automatización, accesibilidad, divulgación de vulnerabilidades y sostenibilidad, con casos reales.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/etica-de-la-computacion/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/etica-de-la-computacion/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/etica-de-la-computacion/temario.md)
+
+## Parte 1 · Cómo razonar
+
+- [01. Por qué ética](https://aaramirez.github.io/etica-de-la-computacion/01-por-que-etica.md)
+- [02. Marcos éticos](https://aaramirez.github.io/etica-de-la-computacion/02-marcos-eticos.md)
+- [03. Ética profesional](https://aaramirez.github.io/etica-de-la-computacion/03-etica-profesional.md)
+
+## Parte 2 · Lo que se crea y de quién es
+
+- [04. Propiedad intelectual y licencias](https://aaramirez.github.io/etica-de-la-computacion/04-propiedad-intelectual-y-licencias.md)
+- [05. Código abierto y bienes comunes](https://aaramirez.github.io/etica-de-la-computacion/05-comunes-digitales.md)
+
+## Parte 3 · Personas y poder
+
+- [06. Privacidad y vigilancia](https://aaramirez.github.io/etica-de-la-computacion/06-privacidad-y-vigilancia.md)
+- [07. Plataformas y poder](https://aaramirez.github.io/etica-de-la-computacion/07-plataformas-y-poder.md)
+- [08. Trabajo y automatización](https://aaramirez.github.io/etica-de-la-computacion/08-trabajo-y-automatizacion.md)
+- [09. Accesibilidad e inclusión](https://aaramirez.github.io/etica-de-la-computacion/09-accesibilidad-e-inclusion.md)
+
+## Parte 4 · Riesgos y responsabilidades
+
+- [10. Seguridad y divulgación](https://aaramirez.github.io/etica-de-la-computacion/10-seguridad-y-divulgacion.md)
+- [11. Sostenibilidad](https://aaramirez.github.io/etica-de-la-computacion/11-sostenibilidad.md)
+- [12. Caso integrador](https://aaramirez.github.io/etica-de-la-computacion/12-caso-integrador.md)
